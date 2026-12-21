@@ -13,6 +13,7 @@ Se implementó la dirección aprobada de las siete pantallas piloto sin copiar e
 - **Sin destello y tema global:** `ThemeManager` se monta en el layout raíz (también cubre `/auth/login`). El layout lee la cookie en servidor y un script mínimo resuelve el tema antes de pintar.
 - **Marca:** icono real SocialMKT en el riel y espacios cuadrados; wordmark blanco/negro según tema; logo nuevo en login y en la vista pública de publicación; en el enlace público oscuro el wordmark es siempre blanco; favicon e iconos PNG generados desde el activo de marca. `/brand/` quedó permitido por el proxy para que los logos carguen sin sesión. Los PNG públicos son derivados optimizados (icono 128×128; wordmarks 600×200, ~73 KB total) a partir de los originales de `brand/socialmkt/`.
 - **Login:** dos columnas aprobadas, tarjeta clara/oscura y panel de marca con gradiente azul/verde y wordmark blanco. Se retiraron el muro de testimonios y la cifra de Postiz.
+- **Idioma, pestaña y favicon:** español por defecto para que `/auth/login` se renderice en español desde el servidor; el selector de idioma existente sigue disponible. Los títulos de las 21 rutas de la app pasaron de Postiz/Gitroom a SocialMKT (por ejemplo `SocialMKT Login`, `SocialMKT Register`, `SocialMKT Calendar`). Los layouts enlazan un favicon nuevo versionado bajo `/brand/socialmkt/favicon.ico?v=socialmkt` (ICO, PNG 32, apple-touch) para evitar la caché de `/favicon.ico`.
 - **Consistencia de tema:** el selector del editor de publicaciones (`EmojiPicker`) ahora usa el tema resuelto, no un `localStorage.mode` inexistente. Los `!important` de botones primarios se retiraron para no pisar los estados `disabled`.
 - **Enlaces públicos que ya usaban el logo:** se actualizaron el logo y los acentos del enlace de conexión; su copy funcional quedó igual. Las demás pantallas fuera del piloto no se rediseñaron.
 
@@ -24,8 +25,9 @@ Se implementó la dirección aprobada de las siete pantallas piloto sin copiar e
 - `apps/frontend/src/components/ui/logo-text.component.tsx`, `ui/icons/index.tsx`
 - `apps/frontend/src/components/billing/embedded.billing.tsx`, `launches/launches.component.tsx`, `platform-analytics/analytics.chart.tsx`, `new-launch/editor.tsx`
 - `apps/frontend/src/components/launches/connect.link.tsx`, `app/(app)/(preview)/p/[id]/page.tsx`
-- `apps/frontend/public/brand/socialmkt/`, `favicon.ico`, `favicon.png`
-- `libraries/react-shared-libraries/src/translation/locales/en/translation.json`, `.../es/translation.json` (claves nuevas del selector; el resto de idiomas usa el fallback inglés)
+- `apps/frontend/public/brand/socialmkt/` (incluye `favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`), `favicon.ico`, `favicon.png`
+- `libraries/react-shared-libraries/src/translation/i18n.config.ts`, `locales/en/translation.json`, `.../es/translation.json`
+- Títulos de rutas en `apps/frontend/src/app/(app)/**/page.tsx` y `layout.tsx` (21 archivos)
 
 ## QA automatizada de interfaz
 
@@ -66,6 +68,17 @@ Evidencia visual seleccionada:
 - [Login claro](capturas/08-claro-login.png)
 - [Login oscuro](capturas/09-oscuro-login.png)
 - [Selector móvil](capturas/11-movil-selector.png)
+
+### Marca, título de pestaña y favicon — 14/14 PASS
+
+Evidencia cruda en `qa-brand-result.json` (script `demo-local/qa/qa-brand.mjs`). Comprueba el HTML servido antes de hidratar y el navegador:
+
+- HTML del servidor para `/auth/login`: `<title>SocialMKT Login</title>`, contiene “Iniciar sesión” y no “Sign In”; sin “Postiz Login”.
+- Los layouts enlazan `/brand/socialmkt/favicon.ico?v=socialmkt`, `favicon-32x32.png?v=socialmkt` y `apple-touch-icon.png`; el `href="/favicon.ico"` antiguo ya no aparece. El ICO nuevo responde `200 image/x-icon` (85 298 bytes).
+- Navegador: pestaña `SocialMKT Login`; login en español sin cookie de idioma; cero errores de consola en esa carga.
+- `/auth`: pestaña `SocialMKT Register` y copy de registro en español.
+- `/launches`: pestaña `SocialMKT Calendar`; `/settings`: pestaña `SocialMKT Settings`.
+- Con cookie `i18next=en` el login cambia a inglés; ver limitación de hidratación abajo.
 
 ## Contraste medido
 
@@ -111,8 +124,8 @@ Dos notas de uso:
 
 ## Hallazgos y pendientes
 
-1. **Aviso de hidratación en `/auth/login` solo en español (preexistente, fuera del tema).** Al cargar el login con `i18next=es`, el HTML del servidor sale en inglés y el cliente lo hidrata en español: React registra `#418` tres veces en la corrida. Con `i18next=en` no hay errores; en `/launches` no hay errores. Es un desajuste de i18n del login, no del selector de tema. Queda pendiente de un cambio específico de traducción.
+1. **Hidratación multilingüe fuera del idioma por defecto (limitación existente).** Con el español por defecto, `/auth/login` coincide servidor/cliente y la corrida completa terminó con **0 errores de consola**. Al forzar `i18next=en` por cookie y recargar, el SSR del login sigue saliendo en español y el cliente lo hidrata en inglés: React registra `#418` una vez y luego el texto queda en inglés. La sincronización SSR por idioma para el login queda pendiente; el selector de idioma existente sigue cambiando el idioma en cliente.
 2. **Acentos antiguos fuera del piloto.** 43 archivos del frontend aún contienen algún hex de acento previo hardcodeado (billing, developer, editor, OAuth, cursor de comentarios, etc.). No estaban en las siete pantallas del piloto y no se reemplazaron en masa para evitar cambios visuales sin QA. Los tokens semánticos ya apuntan a la paleta SocialMKT.
 3. **Tipografía oficial y formatos vectoriales.** Se mantiene Plus Jakarta Sans (fuente local existente) como supuesto de trabajo. Los favicons se generaron desde el PNG de marca porque no hay SVG vectorial; falta que el cliente aporte versión vectorial e idioma/licencia definitivos.
-4. **Traducciones.** Las seis claves nuevas del selector están en inglés y español; el resto de locales usa el fallback inglés.
+4. **Traducciones.** Las seis claves nuevas del selector están en inglés y español. El español es ahora el idioma por defecto/fallback de la app; el resto de locales mantiene sus traducciones existentes y usa español para claves ausentes.
 5. **Alcance de QA.** QA local con el build de producción en el contenedor demo. No se desplegó a un entorno público ni se probaron navegadores distintos de Chromium. Las pantallas fuera del piloto no tienen QA visual de este cambio.

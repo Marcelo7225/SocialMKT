@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-21T12:38:09.118Z",
+  "startedAt": "2026-12-21T13:43:00.359Z",
   "checks": [
     {
       "name": "1. Trigger de tema visible en app",
@@ -800,11 +800,7 @@
       "focused": "Sistema | Sigue la apariencia del sistema"
     }
   },
-  "consoleErrors": [
-    "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at r1 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:37744)\n    at r2 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:38777)\n    at http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:134397\n    at sE (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.j",
-    "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at r1 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:37744)\n    at r2 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:38777)\n    at http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:134397\n    at sE (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.j",
-    "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at r1 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:37744)\n    at r2 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:38777)\n    at http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:134397\n    at sE (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.j"
-  ],
-  "finishedAt": "2026-12-21T12:38:46.592Z",
+  "consoleErrors": [],
+  "finishedAt": "2026-12-21T13:43:36.656Z",
   "failures": []
 }

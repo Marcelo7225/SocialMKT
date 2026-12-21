@@ -1,0 +1,156 @@
+{
+  "rawTitle": "SocialMKT Login",
+  "checks": [
+    {
+      "name": "HTML servidor: título SocialMKT Login",
+      "pass": true,
+      "detail": "SocialMKT Login"
+    },
+    {
+      "name": "HTML servidor: login en español desde el primer render",
+      "pass": true
+    },
+    {
+      "name": "HTML servidor: sin título Postiz",
+      "pass": true
+    },
+    {
+      "name": "HTML servidor: enlace al favicon nuevo versionado",
+      "pass": true
+    },
+    {
+      "name": "HTML servidor: enlace ICO antiguo reemplazado",
+      "pass": true
+    },
+    {
+      "name": "Navegador: título de pestaña SocialMKT Login",
+      "pass": true,
+      "detail": "SocialMKT Login"
+    },
+    {
+      "name": "Navegador: login en español sin cookie de idioma",
+      "pass": true
+    },
+    {
+      "name": "Navegador: favicon nuevo enlazado",
+      "pass": true,
+      "detail": [
+        {
+          "rel": "icon",
+          "href": "/brand/socialmkt/favicon.ico?v=socialmkt",
+          "type": null
+        },
+        {
+          "rel": "icon",
+          "href": "/brand/socialmkt/favicon-32x32.png?v=socialmkt",
+          "type": "image/png"
+        },
+        {
+          "rel": "apple-touch-icon",
+          "href": "/brand/socialmkt/apple-touch-icon.png",
+          "type": null
+        }
+      ]
+    },
+    {
+      "name": "Navegador: favicon nuevo responde image/x-icon",
+      "pass": true,
+      "detail": {
+        "status": 200,
+        "type": "image/x-icon",
+        "size": 85298
+      }
+    },
+    {
+      "name": "Navegador: sin errores de consola en login español",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Navegador: cookie i18next=en mantiene inglés",
+      "pass": true,
+      "detail": {
+        "title": "SocialMKT Login",
+        "english": true,
+        "spanish": false
+      }
+    },
+    {
+      "name": "Pestaña y registro: SocialMKT Register en español",
+      "pass": true,
+      "detail": {
+        "title": "SocialMKT Register",
+        "text": "Registrarse | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Empresa |   | Al registrarte, aceptas nuestros Términos de servicio y Política de privacidad  | Crear cuenta |  | ¿Ya tienes una cuenta? Iniciar sesión"
+      }
+    },
+    {
+      "name": "Pestaña: SocialMKT Calendar en la app",
+      "pass": true,
+      "detail": {
+        "title": "SocialMKT Calendar",
+        "hasTrigger": true
+      }
+    },
+    {
+      "name": "Pestaña: SocialMKT Settings",
+      "pass": true,
+      "detail": {
+        "title": "SocialMKT Settings"
+      }
+    }
+  ],
+  "consoleErrors": [
+    "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at r1 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:37744)\n    at r2 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:38777)\n    at http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:134397\n    at sE (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.j"
+  ],
+  "login": {
+    "title": "SocialMKT Login",
+    "spanish": true,
+    "english": false,
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "/brand/socialmkt/favicon.ico?v=socialmkt",
+        "type": null
+      },
+      {
+        "rel": "icon",
+        "href": "/brand/socialmkt/favicon-32x32.png?v=socialmkt",
+        "type": "image/png"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "/brand/socialmkt/apple-touch-icon.png",
+        "type": null
+      }
+    ]
+  },
+  "icon": {
+    "status": 200,
+    "type": "image/x-icon",
+    "size": 85298
+  },
+  "english": {
+    "title": "SocialMKT Login",
+    "english": true,
+    "spanish": false
+  },
+  "register": {
+    "title": "SocialMKT Register",
+    "text": "Registrarse | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Empresa |   | Al registrarte, aceptas nuestros Términos de servicio y Política de privacidad  | Crear cuenta |  | ¿Ya tienes una cuenta? Iniciar sesión"
+  },
+  "calendar": {
+    "title": "SocialMKT Calendar",
+    "hasTrigger": true
+  },
+  "settings": {
+    "title": "SocialMKT Settings"
+  },
+  "errorCheckpoints": {
+    "loginSpanish": 0,
+    "loginEnglish": 1,
+    "registerSpanish": 1,
+    "calendarSpanish": 1,
+    "settingsSpanish": 1
+  },
+  "failures": []
+}

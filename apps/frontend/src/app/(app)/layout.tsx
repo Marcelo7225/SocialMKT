@@ -22,7 +22,9 @@ import { automationsEnabled } from '@gitroom/helpers/utils/automations.enabled';
 import {
   cookieName,
   fallbackLng,
+  languages,
 } from '@gitroom/react/translation/i18n.config';
+import i18next from '@gitroom/react/translation/i18next';
 import { HtmlComponent } from '@gitroom/frontend/components/layout/html.component';
 import Script from 'next/script';
 import { ChangeDirClient } from '@gitroom/frontend/components/new-layout/change.dir.client';
@@ -30,7 +32,14 @@ import { ThemeManager } from '@gitroom/frontend/components/layout/mode.component
 
 export default async function AppLayout({ children }: { children: ReactNode }) {
   const cookieStore = await cookies();
-  const language = cookieStore.get(cookieName)?.value || fallbackLng;
+  const cookieLanguage = cookieStore.get(cookieName)?.value;
+  const language =
+    cookieLanguage && languages.includes(cookieLanguage)
+      ? cookieLanguage
+      : fallbackLng;
+  if (i18next.resolvedLanguage !== language) {
+    await i18next.changeLanguage(language);
+  }
   const storedMode = cookieStore.get('mode')?.value;
   const modePreference =
     storedMode === 'light' || storedMode === 'dark' || storedMode === 'system'
@@ -43,7 +52,9 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
   return (
     <html>
       <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/brand/socialmkt/favicon.ico?v=socialmkt" sizes="any" />
+        <link rel="icon" type="image/png" href="/brand/socialmkt/favicon-32x32.png?v=socialmkt" sizes="32x32" />
+        <link rel="apple-touch-icon" href="/brand/socialmkt/apple-touch-icon.png" />
         {!!process.env.DATAFAST_WEBSITE_ID && (
           <Script
             data-website-id={process.env.DATAFAST_WEBSITE_ID}

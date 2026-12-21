@@ -80,6 +80,7 @@ La interfaz debe ofrecer tres opciones de tema: **Oscuro**, **Claro** y **Sistem
 ## Decisiones ratificadas y pendientes abiertos
 
 - Ratificado: dirección visual del piloto, selector con Claro/Oscuro/Sistema, Sistema como opción por defecto, login sin testimonios ni la cifra de Postiz, y Plus Jakarta Sans como fuente de trabajo hasta definir la oficial.
+- Idioma de este despliegue: español por defecto en la interfaz y en la pestaña; el selector de idioma existente permite cambiarlo.
 - QA local de contraste y de los tres modos: ejecutada el 2026-12-21; ver [IMPLEMENTACION-QA.md](IMPLEMENTACION-QA.md).
 - Familia tipográfica oficial y licencia.
 - Roles definitivos de cada color en todos los estados (hover, disabled, error, éxito).
