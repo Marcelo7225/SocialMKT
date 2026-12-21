@@ -67,6 +67,16 @@ La identidad recibida incluye un logotipo dibujado; no especifica una familia ti
 - Cualquier contraste final se mide sobre los colores reales implementados; estos ratios parten de los HEX de la hoja.
 - No inventar claims, nombres de funciones ni secciones nuevas.
 
+## Modos de tema requeridos
+
+La interfaz debe ofrecer tres opciones de tema: **Oscuro**, **Claro** y **Sistema**. La opción Sistema sigue la preferencia del sistema operativo (`prefers-color-scheme`) y debe actualizarse si esta cambia. El control debe ser explícito y accesible, con icono y etiqueta para cada opción; no es suficiente el toggle binario actual de sol/luna.
+
+- **Oscuro:** superficies base oscuras (azul marino profundo `#010E57` y neutros oscuros existentes), texto blanco `#FEFEFE`, acciones primarias azul eléctrico `#0142FC`, verde `#01B355` y menta `#2DFBB7` como acentos. El riel de navegación izquierdo usa azul marino profundo con el ícono de SocialMKT.
+- **Claro:** superficies base claras (blanco `#FEFEFE` y neutros claros existentes), texto principal azul marino `#010E57`, acciones primarias azul eléctrico con texto blanco, verde y menta como acentos. El riel de navegación izquierdo conserva el azul marino como ancla de marca. No usar blanco como texto sobre verde o menta.
+- **Sistema:** no tiene una paleta propia; hereda Oscuro o Claro según el sistema operativo. El selector debe mostrar que está siguiendo al sistema.
+- El selector de tema debe presentar las tres opciones: **Claro**, **Oscuro**, **Sistema**. Proponer Sistema como opción por defecto para usuarios nuevos.
+- En todos los modos: logotipo blanco sobre fondos oscuros, logotipo negro sobre fondos claros e ícono de SocialMKT para espacios cuadrados o rieles de marca.
+
 ## Pendiente de ratificación
 
 - Familia tipográfica oficial y licencia.
