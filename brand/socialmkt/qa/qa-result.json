@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-21T13:43:00.359Z",
+  "startedAt": "2026-12-21T13:56:17.883Z",
   "checks": [
     {
       "name": "1. Trigger de tema visible en app",
@@ -801,6 +801,6 @@
     }
   },
   "consoleErrors": [],
-  "finishedAt": "2026-12-21T13:43:36.656Z",
+  "finishedAt": "2026-12-21T13:56:52.758Z",
   "failures": []
 }

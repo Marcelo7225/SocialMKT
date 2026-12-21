@@ -14,6 +14,7 @@ Se implementó la dirección aprobada de las siete pantallas piloto sin copiar e
 - **Marca:** icono real SocialMKT en el riel y espacios cuadrados; wordmark blanco/negro según tema; logo nuevo en login y en la vista pública de publicación; en el enlace público oscuro el wordmark es siempre blanco; favicon e iconos PNG generados desde el activo de marca. `/brand/` quedó permitido por el proxy para que los logos carguen sin sesión. Los PNG públicos son derivados optimizados (icono 128×128; wordmarks 600×200, ~73 KB total) a partir de los originales de `brand/socialmkt/`.
 - **Login:** dos columnas aprobadas, tarjeta clara/oscura y panel de marca con gradiente azul/verde y wordmark blanco. Se retiraron el muro de testimonios y la cifra de Postiz.
 - **Idioma, pestaña y favicon:** español por defecto para que `/auth/login` se renderice en español desde el servidor; el selector de idioma existente sigue disponible. Los títulos de las 21 rutas de la app pasaron de Postiz/Gitroom a SocialMKT (por ejemplo `SocialMKT Login`, `SocialMKT Register`, `SocialMKT Calendar`). Los layouts enlazan un favicon nuevo versionado bajo `/brand/socialmkt/favicon.ico?v=socialmkt` (ICO, PNG 32, apple-touch) para evitar la caché de `/favicon.ico`.
+- **Barrido de nombre:** 820 líneas de copy en 91 archivos (frontend, backend, orquestador, librerías y los 16 JSON de idioma) cambiaron “Postiz”/“Gitroom” por “SocialMKT”. Es un reemplazo de texto: no se tocaron rutas, variables de entorno, paquetes, tablas, colores, flujos ni condiciones. Se excluyeron URLs/dominios, user-agents técnicos, copyright y los testimonios de clientes reales sobre Postiz (ya no visibles tras retirar el muro del login).
 - **Consistencia de tema:** el selector del editor de publicaciones (`EmojiPicker`) ahora usa el tema resuelto, no un `localStorage.mode` inexistente. Los `!important` de botones primarios se retiraron para no pisar los estados `disabled`.
 - **Enlaces públicos que ya usaban el logo:** se actualizaron el logo y los acentos del enlace de conexión; su copy funcional quedó igual. Las demás pantallas fuera del piloto no se rediseñaron.
 
@@ -80,6 +81,15 @@ Evidencia cruda en `qa-brand-result.json` (script `demo-local/qa/qa-brand.mjs`).
 - `/launches`: pestaña `SocialMKT Calendar`; `/settings`: pestaña `SocialMKT Settings`.
 - Con cookie `i18next=en` el login cambia a inglés; ver limitación de hidratación abajo.
 
+### Barrido de nombre — 23/23 PASS
+
+Evidencia cruda en `qa-name-sweep-result.json` (script `demo-local/qa/qa-name-sweep.mjs`). Se recorrió el navegador en español y se leyó `document.body.innerText` de login, registro, calendario, ajustes, analíticas, automatizaciones, agentes, medios, facturación, plugs, terceros y el compositor de publicación.
+
+- **0 coincidencias visibles** de `Postiz` o `Gitroom` en todas las vistas comprobadas.
+- Títulos de pestaña de las vistas cargadas: comienzan por `SocialMKT`.
+- **0 errores de consola**. La QA funcional completa volvió a pasar **32/32**.
+- Algunas rutas de la cuenta demo redirigieron a Calendario o Ajustes; no se forzó acceso a vistas no disponibles para esa cuenta.
+
 ## Contraste medido
 
 **Método:** luminancia relativa sRGB y fórmula WCAG 2.1. Umbral 4.5:1 para texto normal y 3:1 para indicadores de foco no textuales. Se usaron valores computados reales de la app (`qa-result.json`), no solo la paleta. **30 pares, 0 fallas.** El detalle está en `contraste.json` y `contraste-tabla.md`.
@@ -129,3 +139,4 @@ Dos notas de uso:
 3. **Tipografía oficial y formatos vectoriales.** Se mantiene Plus Jakarta Sans (fuente local existente) como supuesto de trabajo. Los favicons se generaron desde el PNG de marca porque no hay SVG vectorial; falta que el cliente aporte versión vectorial e idioma/licencia definitivos.
 4. **Traducciones.** Las seis claves nuevas del selector están en inglés y español. El español es ahora el idioma por defecto/fallback de la app; el resto de locales mantiene sus traducciones existentes y usa español para claves ausentes.
 5. **Alcance de QA.** QA local con el build de producción en el contenedor demo. No se desplegó a un entorno público ni se probaron navegadores distintos de Chromium. Las pantallas fuera del piloto no tienen QA visual de este cambio.
+6. **Backend/orquestador no recompilados en el demo.** Las cadenas fuente ya usan SocialMKT, pero `pnpm run build:backend` falla con 3 errores TypeScript en líneas que este cambio no tocó (`ioRedis.get` en `no.auth.integrations.controller.ts` y `getAutoLinkPreview`/`updateAutoLinkPreview` en `organization.service.ts`). Se restauró el `dist` original del backend desde la imagen para mantener el demo operativo; los correos/mensajes del backend aún no reflejan el renombre hasta resolver esos errores ajenos al nombre.

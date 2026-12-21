@@ -1,0 +1,196 @@
+{
+  "pages": [
+    {
+      "name": "Login (público)",
+      "url": "http://localhost:4007/auth/login",
+      "title": "SocialMKT Login",
+      "matches": 0,
+      "samples": [],
+      "heading": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña?"
+    },
+    {
+      "name": "Registro (público)",
+      "url": "http://localhost:4007/auth",
+      "title": "SocialMKT Register",
+      "matches": 0,
+      "samples": [],
+      "heading": "Registrarse | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Empresa |   | Al registrarte, aceptas nuestros Términos de servicio y Política de privacidad  | C"
+    },
+    {
+      "name": "Calendario",
+      "url": "http://localhost:4007/launches?startDate=2026-12-14&endDate=2026-12-20&display=week",
+      "title": "SocialMKT Calendar",
+      "matches": 0,
+      "samples": [],
+      "heading": "Calendario | Agent | Analíticas | Medios | Configuración | Calendario | Canales | Agregar canal | Crear publicación | SocialMKT en Instagram | SocialMKT en LinkedIn | SocialMKT en X | "
+    },
+    {
+      "name": "Ajustes",
+      "url": "http://localhost:4007/settings",
+      "title": "SocialMKT Settings",
+      "matches": 0,
+      "samples": [],
+      "heading": "Calendario | Agent | Analíticas | Medios | Configuración | Configuración | Configuración global | Agentes / Dev | Equipos | Webhooks | Publicación automática | Conjuntos | Firmas | Integ"
+    },
+    {
+      "name": "Analíticas",
+      "url": "http://localhost:4007/analytics",
+      "title": "SocialMKT Analytics",
+      "matches": 0,
+      "samples": [],
+      "heading": "Calendario | Agent | Analíticas | Medios | Configuración | Analíticas | Canales | SocialMKT en Instagram | SocialMKT en X | SocialMKT en YouTube | SocialMKT en Instagram | dic 14 - d"
+    },
+    {
+      "name": "Automatizaciones",
+      "url": "http://localhost:4007/launches",
+      "title": "SocialMKT Calendar",
+      "matches": 0,
+      "samples": [],
+      "heading": "Calendario | Agent | Analíticas | Medios | Configuración | Calendario | Canales | Agregar canal | Crear publicación | SocialMKT en Instagram | SocialMKT en LinkedIn | SocialMKT en X | "
+    },
+    {
+      "name": "Agentes",
+      "url": "http://localhost:4007/agents/new",
+      "title": "SocialMKT - Agent",
+      "matches": 0,
+      "samples": [],
+      "heading": "Calendario | Agent | Analíticas | Medios | Configuración | Agent | Seleccionar canales | SocialMKT en Instagram | SocialMKT en LinkedIn | SocialMKT en X | SocialMKT en YouTube | Hola"
+    },
+    {
+      "name": "Medios",
+      "url": "http://localhost:4007/media",
+      "title": "SocialMKT Media",
+      "matches": 0,
+      "samples": [],
+      "heading": "Calendario | Agent | Analíticas | Medios | Configuración | Medios | Aún no tienes ningún medio | Select or upload pictures (maximum 1 GB per upload). | También puedes arrastrar"
+    },
+    {
+      "name": "Facturación",
+      "url": "http://localhost:4007/launches",
+      "title": "SocialMKT Calendar",
+      "matches": 0,
+      "samples": [],
+      "heading": "Calendario | Agent | Analíticas | Medios | Configuración | Calendario | Canales | Agregar canal | Crear publicación | SocialMKT en Instagram | SocialMKT en LinkedIn | SocialMKT en X | "
+    },
+    {
+      "name": "Plugs",
+      "url": "http://localhost:4007/settings?tab=plugs",
+      "title": "SocialMKT Settings",
+      "matches": 0,
+      "samples": [],
+      "heading": "Calendario | Agent | Analíticas | Medios | Configuración | Configuración | Configuración global | Agentes / Dev | Equipos | Webhooks | Publicación automática | Conjuntos | Firmas | Integ"
+    },
+    {
+      "name": "Terceros",
+      "url": "http://localhost:4007/settings?tab=integrations",
+      "title": "SocialMKT Settings",
+      "matches": 0,
+      "samples": [],
+      "heading": "Calendario | Agent | Analíticas | Medios | Configuración | Configuración | Configuración global | Agentes / Dev | Equipos | Webhooks | Publicación automática | Conjuntos | Firmas | Integ"
+    },
+    {
+      "name": "Compositor de publicación",
+      "url": "http://localhost:4007/launches?startDate=2026-12-14&endDate=2026-12-20&display=week",
+      "title": "SocialMKT Calendar",
+      "matches": 0,
+      "samples": [],
+      "heading": "Crear publicación | Suelta tus archivos aquí para subirlos |  |  |  |  | Agregar comentario / publicación | Vista previa de la publicación | Comienza a escribir tu publicación "
+    }
+  ],
+  "checks": [
+    {
+      "name": "Login visible en español",
+      "pass": true
+    },
+    {
+      "name": "Login sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Registro sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Calendario sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Calendario con título SocialMKT",
+      "pass": true
+    },
+    {
+      "name": "Ajustes sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Ajustes con título SocialMKT",
+      "pass": true
+    },
+    {
+      "name": "Analíticas sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Analíticas con título SocialMKT",
+      "pass": true
+    },
+    {
+      "name": "Automatizaciones sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Automatizaciones con título SocialMKT",
+      "pass": true
+    },
+    {
+      "name": "Agentes sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Agentes con título SocialMKT",
+      "pass": true
+    },
+    {
+      "name": "Medios sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Medios con título SocialMKT",
+      "pass": true
+    },
+    {
+      "name": "Facturación sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Facturación con título SocialMKT",
+      "pass": true
+    },
+    {
+      "name": "Plugs sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Plugs con título SocialMKT",
+      "pass": true
+    },
+    {
+      "name": "Terceros sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Terceros con título SocialMKT",
+      "pass": true
+    },
+    {
+      "name": "Compositor sin nombre antiguo",
+      "pass": true
+    },
+    {
+      "name": "Sin errores de consola en español por defecto",
+      "pass": true
+    }
+  ],
+  "consoleErrors": [],
+  "failures": []
+}
