@@ -1,0 +1,75 @@
+---
+name: SocialMKT
+version: "0.1"
+colors:
+  primary: "#0142FC"
+  secondary: "#01B355"
+  tertiary: "#2DFBB7"
+  neutral: "#FEFEFE"
+  brand-navy: "#010E57"
+rounded:
+  sm: "8px"
+  md: "12px"
+  lg: "16px"
+typography:
+  display:
+    fontFamily: "Plus Jakarta Sans"
+    fontWeight: 700
+    fontSize: "2rem"
+    lineHeight: 1.2
+    letterSpacing: "-0.02em"
+  body-md:
+    fontFamily: "Plus Jakarta Sans"
+    fontWeight: 500
+    fontSize: "1rem"
+    lineHeight: 1.5
+    letterSpacing: "normal"
+  label-sm:
+    fontFamily: "Plus Jakarta Sans"
+    fontWeight: 600
+    fontSize: "0.875rem"
+    lineHeight: 1.25
+    letterSpacing: "normal"
+---
+
+# SocialMKT — sistema visual de trabajo para Postiz
+
+Borrador v0.1 para el piloto con Stitch. Debe ratificarse antes de llevarlo a producción. No es un manual de marca oficial ni inventa una tipografía de marca.
+
+## Principio estructural
+
+El rediseño es visual, no de layout: se conservan la navegación, la jerarquía de componentes, las posiciones, los textos, los flujos y el comportamiento existentes de Postiz. Stitch debe aplicar únicamente color, tipografía de interfaz, tratamiento del logo y detalles visuales asociados.
+
+## Paleta medida
+
+Valores tomados de la hoja de identidad `referencia/socialmkt-identidad.png` el 2026-12-20:
+
+| Rol de trabajo | HEX medido | Uso propuesto |
+|---|---|---|
+| Azul eléctrico | `#0142FC` | Acción primaria, enlaces y foco. Con blanco `#FEFEFE` tiene contraste 6.49:1. |
+| Verde | `#01B355` | Acento y elementos no textuales. **No usar blanco encima para texto normal:** el contraste es 2.75:1. Con azul marino da 6.32:1. |
+| Menta | `#2DFBB7` | Resaltados y superficies de apoyo con texto azul marino: 13.01:1. |
+| Azul marino profundo | `#010E57` | Fondo oscuro, titulares y texto de marca. Con blanco: 17.37:1. |
+| Blanco | `#FEFEFE` | Superficies claras y tinta del logotipo blanco. |
+
+La hoja contiene gradientes azul/verde y pequeñas variaciones dentro de las muestras. Para interfaz se usan los valores representativos de arriba, no cada píxel del gradiente. Reservar los gradientes para acentos de marca, no para fondos de texto ni controles densos.
+
+## Tipografía de trabajo
+
+La identidad recibida incluye un logotipo dibujado; no especifica una familia tipográfica para la interfaz. Hasta que el cliente ratifique una fuente de marca, el piloto usa **Plus Jakarta Sans**, la fuente local ya cargada por Postiz (pesos 500–700). No afirmar que Plus Jakarta Sans sea la tipografía oficial de SocialMKT.
+
+## Reglas visuales para Stitch
+
+- Aplicar la paleta y la tipografía de trabajo sin cambiar estructura, rejilla, espaciado, número de componentes, copy ni flujos.
+- Mantener el fondo oscuro y los tokens semánticos que ya usa Postiz; introducir la identidad de forma controlada en marca, acciones primarias, enlaces, foco y acentos.
+- No poner texto blanco pequeño sobre verde ni sobre menta. Preferir azul marino sobre menta y blanco sobre azul eléctrico o azul marino.
+- Sustituir la marca por los activos SocialMKT: logotipo blanco en superficies oscuras, negro en superficies claras, ícono para espacios cuadrados.
+- Cualquier contraste final se mide sobre los colores reales implementados; estos ratios parten de los HEX de la hoja.
+- No inventar claims, nombres de funciones ni secciones nuevas.
+
+## Pendiente de ratificación
+
+- Familia tipográfica oficial y licencia.
+- Roles definitivos de cada color en todos los estados (hover, disabled, error, éxito).
+- Versión vectorial/SVG de los logos y set de favicon a tamaños pequeños.
+- Contraste y QA visual en las pantallas reales de Postiz antes de producción.
