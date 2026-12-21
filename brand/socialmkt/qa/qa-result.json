@@ -1,0 +1,810 @@
+{
+  "startedAt": "2026-12-21T12:38:09.118Z",
+  "checks": [
+    {
+      "name": "1. Trigger de tema visible en app",
+      "pass": true
+    },
+    {
+      "name": "1. Oscuro explícito aplica clase dark",
+      "pass": true,
+      "detail": {
+        "preference": "dark",
+        "bodyClass": "euIdgW_className text-primary !bg-primary dark"
+      }
+    },
+    {
+      "name": "1. Riel navy con gradiente aplicado",
+      "pass": true,
+      "detail": {
+        "bg": "linear-gradient(rgb(1, 19, 110) 0%, rgb(1, 14, 87) 100%)"
+      }
+    },
+    {
+      "name": "1. Botón primario deshabilitado conserva su estado visual",
+      "pass": true,
+      "detail": {
+        "backgroundColor": "rgb(49, 48, 48)",
+        "color": "rgb(153, 153, 153)"
+      }
+    },
+    {
+      "name": "2. Popover con role=menu y 3 opciones",
+      "pass": true,
+      "detail": {
+        "label": "Selector de tema",
+        "items": [
+          "Claro",
+          "Oscuro",
+          "Sistema | Sigue la apariencia del sistema"
+        ]
+      }
+    },
+    {
+      "name": "2. Oscuro marcada y enfocada al abrir",
+      "pass": true,
+      "detail": {
+        "focused": "Oscuro"
+      }
+    },
+    {
+      "name": "2. Seleccionar Sistema guarda mode=system",
+      "pass": true,
+      "detail": "system"
+    },
+    {
+      "name": "2. Sistema con SO oscuro resuelve dark",
+      "pass": true,
+      "detail": "euIdgW_className text-primary !bg-primary dark"
+    },
+    {
+      "name": "2. Sistema marcada al reabrir",
+      "pass": true
+    },
+    {
+      "name": "2. Escape cierra y devuelve foco al trigger",
+      "pass": true,
+      "detail": {
+        "expanded": "false",
+        "focus": "smk-theme-trigger"
+      }
+    },
+    {
+      "name": "3. Sistema + SO claro → light sin recargar",
+      "pass": true,
+      "detail": {
+        "preference": "system",
+        "bodyClass": "euIdgW_className text-primary !bg-primary light",
+        "colorScheme": "light"
+      }
+    },
+    {
+      "name": "3. Sistema + SO oscuro → dark sin recargar",
+      "pass": true
+    },
+    {
+      "name": "4. ArrowDown abre el menú y enfoca Sistema",
+      "pass": true,
+      "detail": {
+        "focused": "Sistema | Sigue la apariencia del sistema"
+      }
+    },
+    {
+      "name": "4. ArrowUp mueve el foco a la opción anterior",
+      "pass": true,
+      "detail": {
+        "focused": "Oscuro"
+      }
+    },
+    {
+      "name": "5. Claro explícito gana con SO oscuro",
+      "pass": true,
+      "detail": {
+        "preference": "light",
+        "bodyClass": "euIdgW_className text-primary !bg-primary light"
+      }
+    },
+    {
+      "name": "5. Selector claro muestra Claro marcada y enfocada",
+      "pass": true,
+      "detail": {
+        "focused": "Claro"
+      }
+    },
+    {
+      "name": "5. Claro persiste tras recarga",
+      "pass": true,
+      "detail": {
+        "preference": "light",
+        "bodyClass": "euIdgW_className text-primary !bg-primary light"
+      }
+    },
+    {
+      "name": "6. Mes claro mantiene modo light",
+      "pass": true
+    },
+    {
+      "name": "6. Badge de hoy claro usa menta/navy",
+      "pass": true,
+      "detail": [
+        {
+          "tag": "DIV",
+          "cls": "h-[24px] min-w-[24px] px-[5px] mobile:h-[20px] mobile:min-w-[20px] mobile:px-[4px] rounded-[6px] flex items-center justify-center bg-newTabl",
+          "color": "rgb(1, 14, 87)",
+          "backgroundColor": "rgb(45, 251, 183)",
+          "borderColor": "rgb(1, 14, 87)",
+          "text": "21"
+        }
+      ]
+    },
+    {
+      "name": "6. Mes oscuro cambia con el selector",
+      "pass": true
+    },
+    {
+      "name": "6. Badge de hoy oscuro usa menta/navy",
+      "pass": true,
+      "detail": [
+        {
+          "tag": "DIV",
+          "cls": "h-[24px] min-w-[24px] px-[5px] mobile:h-[20px] mobile:min-w-[20px] mobile:px-[4px] rounded-[6px] flex items-center justify-center bg-newTabl",
+          "color": "rgb(1, 14, 87)",
+          "backgroundColor": "rgb(45, 251, 183)",
+          "borderColor": "rgb(1, 14, 87)",
+          "text": "21"
+        }
+      ]
+    },
+    {
+      "name": "7. Login claro aplica clase light",
+      "pass": true,
+      "detail": {
+        "bodyClass": "euIdgW_className text-primary !bg-primary light"
+      }
+    },
+    {
+      "name": "7. Login claro muestra wordmark SocialMKT cargado",
+      "pass": true,
+      "detail": [
+        {
+          "src": "/brand/socialmkt/socialmkt-horizontal-negro.png",
+          "natural": [
+            600,
+            200
+          ],
+          "css": [
+            99,
+            33
+          ]
+        },
+        {
+          "src": "/brand/socialmkt/socialmkt-horizontal-blanco.png",
+          "natural": [
+            600,
+            200
+          ],
+          "css": [
+            300,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "name": "7. Login sin claim 20,000+ / Entrepreneurs",
+      "pass": true,
+      "detail": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña?"
+    },
+    {
+      "name": "7. Login oscuro aplica clase dark",
+      "pass": true,
+      "detail": {
+        "bodyClass": "euIdgW_className text-primary !bg-primary dark"
+      }
+    },
+    {
+      "name": "7. Login oscuro muestra wordmark blanco cargado",
+      "pass": true,
+      "detail": [
+        {
+          "src": "/brand/socialmkt/socialmkt-horizontal-blanco.png",
+          "natural": [
+            600,
+            200
+          ],
+          "css": [
+            99,
+            33
+          ]
+        },
+        {
+          "src": "/brand/socialmkt/socialmkt-horizontal-blanco.png",
+          "natural": [
+            600,
+            200
+          ],
+          "css": [
+            300,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "name": "8. Sin cookie de modo, Sistema resuelve light",
+      "pass": true,
+      "detail": {
+        "preference": null,
+        "bodyClass": "euIdgW_className text-primary !bg-primary light",
+        "note": "preferencia implícita por defecto: system"
+      }
+    },
+    {
+      "name": "8. Sin cookie, cambio de SO a dark se refleja sin recargar",
+      "pass": true,
+      "detail": {
+        "preference": null,
+        "bodyClass": "euIdgW_className text-primary !bg-primary dark"
+      }
+    },
+    {
+      "name": "9. Primer acceso a la app sin cookie usa Sistema",
+      "pass": true,
+      "detail": {
+        "preference": null,
+        "bodyClass": "euIdgW_className text-primary !bg-primary dark"
+      }
+    },
+    {
+      "name": "9. Sistema aparece marcada por defecto",
+      "pass": true,
+      "detail": {
+        "checked": [
+          "false",
+          "false",
+          "true"
+        ]
+      }
+    },
+    {
+      "name": "9. Selector abierto en móvil dentro del viewport",
+      "pass": true,
+      "detail": [
+        48,
+        71,
+        248,
+        140
+      ]
+    },
+    {
+      "name": "10. Cookie mode inválida no se inyecta en el script de tema",
+      "pass": true,
+      "detail": {
+        "executed": false,
+        "injectedInThemeScript": false,
+        "bodyClass": "euIdgW_className text-primary !bg-primary dark"
+      }
+    }
+  ],
+  "captures": [
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\01-oscuro-semana.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\02-selector-oscuro.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\03-selector-sistema.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\04-sistema-so-claro.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\05b-selector-claro.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\05-claro-semana.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\06-claro-mes.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\07-oscuro-mes.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\08-claro-login.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\09-oscuro-login.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\10-sistema-por-defecto-claro.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\11-movil-selector.png"
+  ],
+  "samples": {
+    "darkWeek": {
+      "bodyClass": "euIdgW_className text-primary !bg-primary dark",
+      "bodyBg": "rgb(14, 14, 14)",
+      "activeNav": {
+        "color": "rgb(1, 14, 87)",
+        "backgroundColor": "rgb(254, 254, 254)",
+        "borderColor": "rgb(1, 14, 87)"
+      },
+      "inactiveNav": {
+        "color": "rgb(194, 206, 232)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(194, 206, 232)"
+      },
+      "railBackgroundImage": "linear-gradient(rgb(1, 19, 110) 0%, rgb(1, 14, 87) 100%)",
+      "primaryButton": {
+        "color": "rgb(254, 254, 254)",
+        "backgroundColor": "rgb(1, 66, 252)",
+        "borderColor": "rgb(254, 254, 254)"
+      },
+      "todayCount": 0,
+      "today": [],
+      "card": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(44, 43, 43)",
+        "borderColor": "rgb(255, 255, 255)"
+      },
+      "brandImage": {
+        "src": "/brand/socialmkt/socialmkt-icono.png",
+        "natural": [
+          128,
+          128
+        ],
+        "css": [
+          60,
+          60
+        ]
+      }
+    },
+    "disabledButton": {
+      "backgroundColor": "rgb(49, 48, 48)",
+      "color": "rgb(153, 153, 153)"
+    },
+    "menuDark": {
+      "label": "Selector de tema",
+      "role": "menu",
+      "rect": [
+        872,
+        83,
+        248,
+        141
+      ],
+      "items": [
+        {
+          "text": "Claro",
+          "color": "rgb(194, 206, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "checked": "false",
+          "tabIndex": -1,
+          "rect": [
+            879,
+            90,
+            234,
+            34
+          ]
+        },
+        {
+          "text": "Oscuro",
+          "color": "rgb(254, 254, 254)",
+          "backgroundColor": "rgba(1, 66, 252, 0.22)",
+          "borderColor": "rgba(1, 66, 252, 0.6)",
+          "checked": "true",
+          "tabIndex": 0,
+          "rect": [
+            879,
+            127,
+            234,
+            36
+          ]
+        },
+        {
+          "text": "Sistema | Sigue la apariencia del sistema",
+          "color": "rgb(194, 206, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "checked": "false",
+          "tabIndex": -1,
+          "rect": [
+            879,
+            166,
+            234,
+            51
+          ]
+        }
+      ],
+      "focused": "Oscuro"
+    },
+    "menuSystem": {
+      "label": "Selector de tema",
+      "role": "menu",
+      "rect": [
+        872,
+        83,
+        248,
+        140
+      ],
+      "items": [
+        {
+          "text": "Claro",
+          "color": "rgb(194, 206, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "checked": "false",
+          "tabIndex": -1,
+          "rect": [
+            879,
+            90,
+            234,
+            34
+          ]
+        },
+        {
+          "text": "Oscuro",
+          "color": "rgb(194, 206, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "checked": "false",
+          "tabIndex": -1,
+          "rect": [
+            879,
+            127,
+            234,
+            34
+          ]
+        },
+        {
+          "text": "Sistema | Sigue la apariencia del sistema",
+          "color": "rgb(254, 254, 254)",
+          "backgroundColor": "rgba(1, 66, 252, 0.22)",
+          "borderColor": "rgba(1, 66, 252, 0.6)",
+          "checked": "true",
+          "tabIndex": 0,
+          "rect": [
+            879,
+            165,
+            234,
+            51
+          ]
+        }
+      ],
+      "focused": "Sistema | Sigue la apariencia del sistema"
+    },
+    "menuLight": {
+      "label": "Selector de tema",
+      "role": "menu",
+      "rect": [
+        872,
+        83,
+        248,
+        141
+      ],
+      "items": [
+        {
+          "text": "Claro",
+          "color": "rgb(1, 14, 87)",
+          "backgroundColor": "rgb(230, 237, 255)",
+          "borderColor": "rgba(1, 66, 252, 0.4)",
+          "checked": "true",
+          "tabIndex": 0,
+          "rect": [
+            879,
+            90,
+            234,
+            36
+          ]
+        },
+        {
+          "text": "Oscuro",
+          "color": "rgb(75, 88, 124)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "checked": "false",
+          "tabIndex": -1,
+          "rect": [
+            879,
+            129,
+            234,
+            34
+          ]
+        },
+        {
+          "text": "Sistema | Sigue la apariencia del sistema",
+          "color": "rgb(75, 88, 124)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "checked": "false",
+          "tabIndex": -1,
+          "rect": [
+            879,
+            166,
+            234,
+            51
+          ]
+        }
+      ],
+      "focused": "Claro"
+    },
+    "lightWeek": {
+      "bodyClass": "euIdgW_className text-primary !bg-primary light",
+      "bodyBg": "rgb(238, 242, 247)",
+      "activeNav": {
+        "color": "rgb(1, 14, 87)",
+        "backgroundColor": "rgb(254, 254, 254)",
+        "borderColor": "rgb(1, 14, 87)"
+      },
+      "inactiveNav": {
+        "color": "rgb(194, 206, 232)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(194, 206, 232)"
+      },
+      "railBackgroundImage": "linear-gradient(rgb(1, 19, 110) 0%, rgb(1, 14, 87) 100%)",
+      "primaryButton": {
+        "color": "rgb(254, 254, 254)",
+        "backgroundColor": "rgb(1, 66, 252)",
+        "borderColor": "rgb(254, 254, 254)"
+      },
+      "todayCount": 0,
+      "today": [],
+      "card": {
+        "color": "rgb(1, 14, 87)",
+        "backgroundColor": "rgb(239, 243, 250)",
+        "borderColor": "rgb(220, 227, 240)"
+      },
+      "brandImage": {
+        "src": "/brand/socialmkt/socialmkt-icono.png",
+        "natural": [
+          128,
+          128
+        ],
+        "css": [
+          60,
+          60
+        ]
+      }
+    },
+    "lightMonth": {
+      "bodyClass": "euIdgW_className text-primary !bg-primary light",
+      "bodyBg": "rgb(238, 242, 247)",
+      "activeNav": {
+        "color": "rgb(1, 14, 87)",
+        "backgroundColor": "rgb(254, 254, 254)",
+        "borderColor": "rgb(1, 14, 87)"
+      },
+      "inactiveNav": {
+        "color": "rgb(194, 206, 232)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(194, 206, 232)"
+      },
+      "railBackgroundImage": "linear-gradient(rgb(1, 19, 110) 0%, rgb(1, 14, 87) 100%)",
+      "primaryButton": {
+        "color": "rgb(254, 254, 254)",
+        "backgroundColor": "rgb(1, 66, 252)",
+        "borderColor": "rgb(254, 254, 254)"
+      },
+      "todayCount": 1,
+      "today": [
+        {
+          "tag": "DIV",
+          "cls": "h-[24px] min-w-[24px] px-[5px] mobile:h-[20px] mobile:min-w-[20px] mobile:px-[4px] rounded-[6px] flex items-center justify-center bg-newTabl",
+          "color": "rgb(1, 14, 87)",
+          "backgroundColor": "rgb(45, 251, 183)",
+          "borderColor": "rgb(1, 14, 87)",
+          "text": "21"
+        }
+      ],
+      "card": {
+        "color": "rgb(1, 14, 87)",
+        "backgroundColor": "rgb(239, 243, 250)",
+        "borderColor": "rgb(220, 227, 240)"
+      },
+      "brandImage": {
+        "src": "/brand/socialmkt/socialmkt-icono.png",
+        "natural": [
+          128,
+          128
+        ],
+        "css": [
+          60,
+          60
+        ]
+      }
+    },
+    "darkMonth": {
+      "bodyClass": "euIdgW_className text-primary !bg-primary dark",
+      "bodyBg": "rgb(14, 14, 14)",
+      "activeNav": {
+        "color": "rgb(1, 14, 87)",
+        "backgroundColor": "rgb(254, 254, 254)",
+        "borderColor": "rgb(1, 14, 87)"
+      },
+      "inactiveNav": {
+        "color": "rgb(194, 206, 232)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(194, 206, 232)"
+      },
+      "railBackgroundImage": "linear-gradient(rgb(1, 19, 110) 0%, rgb(1, 14, 87) 100%)",
+      "primaryButton": {
+        "color": "rgb(254, 254, 254)",
+        "backgroundColor": "rgb(1, 66, 252)",
+        "borderColor": "rgb(254, 254, 254)"
+      },
+      "todayCount": 1,
+      "today": [
+        {
+          "tag": "DIV",
+          "cls": "h-[24px] min-w-[24px] px-[5px] mobile:h-[20px] mobile:min-w-[20px] mobile:px-[4px] rounded-[6px] flex items-center justify-center bg-newTabl",
+          "color": "rgb(1, 14, 87)",
+          "backgroundColor": "rgb(45, 251, 183)",
+          "borderColor": "rgb(1, 14, 87)",
+          "text": "21"
+        }
+      ],
+      "card": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(44, 43, 43)",
+        "borderColor": "rgb(255, 255, 255)"
+      },
+      "brandImage": {
+        "src": "/brand/socialmkt/socialmkt-icono.png",
+        "natural": [
+          128,
+          128
+        ],
+        "css": [
+          60,
+          60
+        ]
+      }
+    },
+    "lightLogin": {
+      "bodyClass": "euIdgW_className text-primary !bg-primary light",
+      "authBackground": "rgb(238, 242, 247)",
+      "authText": "rgb(1, 14, 87)",
+      "visibleLogo": [
+        {
+          "src": "/brand/socialmkt/socialmkt-horizontal-negro.png",
+          "natural": [
+            600,
+            200
+          ],
+          "css": [
+            99,
+            33
+          ]
+        },
+        {
+          "src": "/brand/socialmkt/socialmkt-horizontal-blanco.png",
+          "natural": [
+            600,
+            200
+          ],
+          "css": [
+            300,
+            100
+          ]
+        }
+      ],
+      "input": {
+        "color": "rgb(1, 14, 87)",
+        "backgroundColor": "rgb(246, 248, 251)",
+        "borderColor": "rgb(1, 14, 87)",
+        "placeholder": {
+          "color": "rgb(95, 112, 136)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(95, 112, 136)"
+        }
+      },
+      "submit": {
+        "color": "rgb(254, 254, 254)",
+        "backgroundColor": "rgb(1, 66, 252)",
+        "borderColor": "rgb(254, 254, 254)"
+      },
+      "google": {
+        "color": "rgb(1, 14, 87)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(1, 14, 87)"
+      },
+      "hasClaim": false,
+      "mentionsPostiz": false,
+      "visibleTextStart": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña?"
+    },
+    "darkLogin": {
+      "bodyClass": "euIdgW_className text-primary !bg-primary dark",
+      "authBackground": "rgb(14, 14, 14)",
+      "authText": "rgb(255, 255, 255)",
+      "visibleLogo": [
+        {
+          "src": "/brand/socialmkt/socialmkt-horizontal-blanco.png",
+          "natural": [
+            600,
+            200
+          ],
+          "css": [
+            99,
+            33
+          ]
+        },
+        {
+          "src": "/brand/socialmkt/socialmkt-horizontal-blanco.png",
+          "natural": [
+            600,
+            200
+          ],
+          "css": [
+            300,
+            100
+          ]
+        }
+      ],
+      "input": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(255, 255, 255)",
+        "placeholder": {
+          "color": "rgb(148, 163, 184)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgb(148, 163, 184)"
+        }
+      },
+      "submit": {
+        "color": "rgb(254, 254, 254)",
+        "backgroundColor": "rgb(1, 66, 252)",
+        "borderColor": "rgb(254, 254, 254)"
+      },
+      "google": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(255, 255, 255)"
+      },
+      "hasClaim": false,
+      "mentionsPostiz": false,
+      "visibleTextStart": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña?"
+    },
+    "mobileMenu": {
+      "label": "Selector de tema",
+      "role": "menu",
+      "rect": [
+        48,
+        71,
+        248,
+        140
+      ],
+      "items": [
+        {
+          "text": "Claro",
+          "color": "rgb(194, 206, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "checked": "false",
+          "tabIndex": -1,
+          "rect": [
+            55,
+            78,
+            234,
+            34
+          ]
+        },
+        {
+          "text": "Oscuro",
+          "color": "rgb(194, 206, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "checked": "false",
+          "tabIndex": -1,
+          "rect": [
+            55,
+            115,
+            234,
+            34
+          ]
+        },
+        {
+          "text": "Sistema | Sigue la apariencia del sistema",
+          "color": "rgb(254, 254, 254)",
+          "backgroundColor": "rgba(1, 66, 252, 0.22)",
+          "borderColor": "rgba(1, 66, 252, 0.6)",
+          "checked": "true",
+          "tabIndex": 0,
+          "rect": [
+            55,
+            153,
+            234,
+            51
+          ]
+        }
+      ],
+      "focused": "Sistema | Sigue la apariencia del sistema"
+    }
+  },
+  "consoleErrors": [
+    "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at r1 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:37744)\n    at r2 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:38777)\n    at http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:134397\n    at sE (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.j",
+    "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at r1 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:37744)\n    at r2 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:38777)\n    at http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:134397\n    at sE (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.j",
+    "Error: Minified React error #418; visit https://react.dev/errors/418?args[]=text&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings.\n    at r1 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:37744)\n    at r2 (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:38777)\n    at http://localhost:4007/_next/static/chunks/2cvd0assw1giz.js:2:134397\n    at sE (http://localhost:4007/_next/static/chunks/2cvd0assw1giz.j"
+  ],
+  "finishedAt": "2026-12-21T12:38:46.592Z",
+  "failures": []
+}

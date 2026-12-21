@@ -1,0 +1,283 @@
+{
+  "standard": "WCAG 2.1 AA: 4.5:1 texto normal, 3:1 indicadores de foco no textuales",
+  "measured": "Contrast ratios computed with sRGB relative luminance from the deployed values and qa-result.json computed styles",
+  "checkedPairs": 30,
+  "failedPairs": 0,
+  "rows": [
+    {
+      "name": "Texto principal oscuro / fondo",
+      "fg": "#FFFFFF",
+      "bg": "#0E0E0E",
+      "ratio": 19.3,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Texto sobre superficie oscura",
+      "fg": "#FFFFFF",
+      "bg": "#1A1919",
+      "ratio": 17.54,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Texto tabular oscuro",
+      "fg": "#9C9C9C",
+      "bg": "#1A1919",
+      "ratio": 6.39,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Texto tabular oscuro / cabecera",
+      "fg": "#9C9C9C",
+      "bg": "#1E1D1D",
+      "ratio": 6.13,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Placeholder oscuro",
+      "fg": "#94A3B8",
+      "bg": "#1A1919",
+      "ratio": 6.84,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Navegación inactiva del riel (pie)",
+      "fg": "#C2CEE8",
+      "bg": "#010E57",
+      "ratio": 11.06,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Navegación inactiva del riel (tope)",
+      "fg": "#C2CEE8",
+      "bg": "#01136E",
+      "ratio": 10.07,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Navegación activa: navy sobre blanco",
+      "fg": "#010E57",
+      "bg": "#FEFEFE",
+      "ratio": 17.33,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Botón primario: blanco sobre azul",
+      "fg": "#FEFEFE",
+      "bg": "#0142FC",
+      "ratio": 6.54,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Badge Hoy oscuro: navy sobre menta",
+      "fg": "#010E57",
+      "bg": "#2DFBB7",
+      "ratio": 12.98,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Badge Hoy oscuro: menta sobre cabecera",
+      "fg": "#2DFBB7",
+      "bg": "#1E1D1D",
+      "ratio": 12.49,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Texto principal claro / fondo",
+      "fg": "#010E57",
+      "bg": "#EEF2F7",
+      "ratio": 15.54,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Texto sobre superficie clara",
+      "fg": "#010E57",
+      "bg": "#FEFEFE",
+      "ratio": 17.33,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Texto tabular claro",
+      "fg": "#4B587C",
+      "bg": "#F4F6FA",
+      "ratio": 6.5,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Texto secundario claro",
+      "fg": "#4B587C",
+      "bg": "#FEFEFE",
+      "ratio": 6.97,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Placeholder claro (ajustado)",
+      "fg": "#5F7088",
+      "bg": "#F6F8FB",
+      "ratio": 4.75,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Enlace claro: azul sobre blanco",
+      "fg": "#0142FC",
+      "bg": "#FEFEFE",
+      "ratio": 6.54,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Botón primario claro: blanco sobre azul",
+      "fg": "#FEFEFE",
+      "bg": "#0142FC",
+      "ratio": 6.54,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Badge Hoy claro: navy sobre menta",
+      "fg": "#010E57",
+      "bg": "#2DFBB7",
+      "ratio": 12.98,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Popover oscuro: texto normal",
+      "fg": "#C2CEE8",
+      "bg": "#141824",
+      "ratio": 11.2,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Popover oscuro: hover",
+      "fg": "#FEFEFE",
+      "bg": "#1D2335",
+      "ratio": 15.49,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Popover claro: texto normal",
+      "fg": "#4B587C",
+      "bg": "#FEFEFE",
+      "ratio": 6.97,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Popover claro: opción seleccionada",
+      "fg": "#010E57",
+      "bg": "#E6EDFF",
+      "ratio": 14.91,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Popover claro: subtexto seleccionado",
+      "fg": "#4B587C",
+      "bg": "#E6EDFF",
+      "ratio": 6.0,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Foco oscuro: menta vs superficie",
+      "fg": "#2DFBB7",
+      "bg": "#1A1919",
+      "ratio": 13.03,
+      "threshold": 3.0,
+      "kind": "no-texto",
+      "pass": true
+    },
+    {
+      "name": "Foco oscuro: menta vs fondo",
+      "fg": "#2DFBB7",
+      "bg": "#0E0E0E",
+      "ratio": 14.34,
+      "threshold": 3.0,
+      "kind": "no-texto",
+      "pass": true
+    },
+    {
+      "name": "Foco claro: azul vs blanco",
+      "fg": "#0142FC",
+      "bg": "#FEFEFE",
+      "ratio": 6.54,
+      "threshold": 3.0,
+      "kind": "no-texto",
+      "pass": true
+    },
+    {
+      "name": "Foco claro: azul vs campo",
+      "fg": "#0142FC",
+      "bg": "#F6F8FB",
+      "ratio": 6.19,
+      "threshold": 3.0,
+      "kind": "no-texto",
+      "pass": true
+    },
+    {
+      "name": "Popover oscuro: selección (texto blanco)",
+      "fg": "#FEFEFE",
+      "bg": "#102154",
+      "ratio": 15.23,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    },
+    {
+      "name": "Popover oscuro: selección (subtexto)",
+      "fg": "#C2CEE8",
+      "bg": "#102154",
+      "ratio": 9.72,
+      "threshold": 4.5,
+      "kind": "normal",
+      "pass": true
+    }
+  ],
+  "notes": [
+    "El texto blanco sobre verde #01B355 no se usa como texto normal: su relación es 2.75:1. El verde se reserva para el punto de Hoy (no textual) y los acentos.",
+    "La tarjeta principal usa superficies neutras; el navy #010E57 se reserva para el riel, texto de marca y fondos de marca.",
+    "El outline de foco usa var(--new-table-text-focused): menta #2DFBB7 en oscuro y azul #0142FC en claro."
+  ]
+}

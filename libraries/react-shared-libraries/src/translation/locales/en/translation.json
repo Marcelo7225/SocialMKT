@@ -1189,5 +1189,11 @@
   "link_preview_cards": "Link Preview Cards",
   "auto_link_preview": "Automatic link preview cards",
   "auto_link_preview_description": "Facebook and LinkedIn posts without media get a link preview card for the first link in their text. Each channel shows the link in its Link preview URL setting, where you can change it or clear it for no card. Applies to posts created in the editor, the public API and MCP.",
-  "auto_link_preview_note": "Filled automatically from the first link in the post. Change it for another card, or clear it for no card."
+  "auto_link_preview_note": "Filled automatically from the first link in the post. Change it for another card, or clear it for no card.",
+  "theme_switch": "Change theme",
+  "theme_selector": "Theme selector",
+  "theme_light": "Light",
+  "theme_dark": "Dark",
+  "theme_system": "System",
+  "theme_system_hint": "Follows your system appearance"
 }

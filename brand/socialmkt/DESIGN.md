@@ -1,6 +1,6 @@
 ---
 name: SocialMKT
-version: "0.1"
+version: "0.2"
 colors:
   primary: "#0142FC"
   secondary: "#01B355"
@@ -34,7 +34,7 @@ typography:
 
 # SocialMKT — sistema visual de trabajo para Postiz
 
-Borrador v0.1 para el piloto con Stitch. Debe ratificarse antes de llevarlo a producción. No es un manual de marca oficial ni inventa una tipografía de marca.
+Sistema de trabajo del piloto SocialMKT. La dirección visual fue aprobada por Marcelo Ortega el 2026-12-21 y se implementó en la rama `feat/socialmkt-ui`. Evidencia y resultados en [IMPLEMENTACION-QA.md](IMPLEMENTACION-QA.md). No es un manual de marca oficial ni inventa una tipografía de marca.
 
 ## Principio estructural
 
@@ -77,9 +77,11 @@ La interfaz debe ofrecer tres opciones de tema: **Oscuro**, **Claro** y **Sistem
 - El selector de tema debe presentar las tres opciones: **Claro**, **Oscuro**, **Sistema**. Proponer Sistema como opción por defecto para usuarios nuevos.
 - En todos los modos: logotipo blanco sobre fondos oscuros, logotipo negro sobre fondos claros e ícono de SocialMKT para espacios cuadrados o rieles de marca.
 
-## Pendiente de ratificación
+## Decisiones ratificadas y pendientes abiertos
 
+- Ratificado: dirección visual del piloto, selector con Claro/Oscuro/Sistema, Sistema como opción por defecto, login sin testimonios ni la cifra de Postiz, y Plus Jakarta Sans como fuente de trabajo hasta definir la oficial.
+- QA local de contraste y de los tres modos: ejecutada el 2026-12-21; ver [IMPLEMENTACION-QA.md](IMPLEMENTACION-QA.md).
 - Familia tipográfica oficial y licencia.
 - Roles definitivos de cada color en todos los estados (hover, disabled, error, éxito).
 - Versión vectorial/SVG de los logos y set de favicon a tamaños pequeños.
-- Contraste y QA visual en las pantallas reales de Postiz antes de producción.
+- QA en otros navegadores y despliegue fuera del entorno demo local.

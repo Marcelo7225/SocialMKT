@@ -3,7 +3,7 @@
 import { FC, useEffect, useMemo, useRef } from 'react';
 import DrawChart from 'chart.js/auto';
 import dayjs from 'dayjs';
-import useCookie from 'react-use-cookie';
+import { useResolvedTheme } from '@gitroom/frontend/components/layout/mode.component';
 import { useT } from '@gitroom/react/translation/get.transation.service.client';
 import {
   AnalyticsMetric,
@@ -17,7 +17,7 @@ export const AnalyticsChart: FC<{
   className?: string;
 }> = ({ metric, className }) => {
   const t = useT();
-  const [mode] = useCookie('mode', 'dark');
+  const mode = useResolvedTheme();
   const ref = useRef<HTMLCanvasElement>(null);
 
   const points = useMemo(

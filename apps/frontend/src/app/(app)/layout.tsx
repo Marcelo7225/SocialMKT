@@ -26,10 +26,17 @@ import {
 import { HtmlComponent } from '@gitroom/frontend/components/layout/html.component';
 import Script from 'next/script';
 import { ChangeDirClient } from '@gitroom/frontend/components/new-layout/change.dir.client';
+import { ThemeManager } from '@gitroom/frontend/components/layout/mode.component';
 
 export default async function AppLayout({ children }: { children: ReactNode }) {
   const cookieStore = await cookies();
   const language = cookieStore.get(cookieName)?.value || fallbackLng;
+  const storedMode = cookieStore.get('mode')?.value;
+  const modePreference =
+    storedMode === 'light' || storedMode === 'dark' || storedMode === 'system'
+      ? storedMode
+      : 'system';
+  const initialTheme = modePreference === 'light' ? 'light' : 'dark';
   const Plausible = !!process.env.STRIPE_PUBLISHABLE_KEY
     ? PlausibleProvider
     : Fragment;
@@ -48,8 +55,16 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
       </head>
       <ChangeDirClient />
       <body
-        className={clsx(jakartaSans.className, 'dark text-primary !bg-primary')}
+        className={clsx(jakartaSans.className, initialTheme, 'text-primary !bg-primary')}
+        suppressHydrationWarning
       >
+        <script
+          id="socialmkt-theme-init"
+          dangerouslySetInnerHTML={{
+            __html: `(() => { try { const stored = ${JSON.stringify(modePreference)}; const resolved = stored === 'system' ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : stored; document.body.classList.remove('dark', 'light'); document.body.classList.add(resolved); document.documentElement.style.colorScheme = resolved; } catch (error) {} })();`,
+          }}
+        />
+        <ThemeManager initialPreference={modePreference} />
         <VariableContextComponent
           storageProvider={
             process.env.STORAGE_PROVIDER! as 'local' | 'cloudflare'

@@ -1,0 +1,118 @@
+# SocialMKT — implementación del piloto y QA
+
+**Fecha:** 2026-12-21  
+**Rama:** `feat/socialmkt-ui`  
+**Estado:** piloto visual aprobado por Marcelo Ortega e implementado en la app web de Postiz (frontend).
+
+Se implementó la dirección aprobada de las siete pantallas piloto sin copiar el HTML estático de Stitch ni cambiar la estructura del calendario. La copy del login es la existente en Postiz, traducida por su i18n; no se añadieron claims.
+
+## Alcance implementado
+
+- **Tema:** tokens SocialMKT en `apps/frontend/src/app/colors.scss` y `global.scss`: azul eléctrico `#0142FC`, azul marino `#010E57`, menta `#2DFBB7`, superficies claras y neutras oscuras. El riel izquierdo usa el gradiente navy aprobado; las acciones primarias y los badges de Hoy usan los acentos del piloto. Se conservaron los colores de previews de redes y proveedores.
+- **Selector de tema:** `Claro`, `Oscuro` y `Sistema`, con icono, etiqueta y descripción. `Sistema` sigue `prefers-color-scheme` en vivo; la preferencia se guarda en la cookie `mode` existente (`dark`, `light`, `system`). Sin cookie, el comportamiento efectivo es Sistema. El control se maneja con botones `menuitemradio`, flechas, Home/End, Escape, clic exterior y devuelve el foco al botón.
+- **Sin destello y tema global:** `ThemeManager` se monta en el layout raíz (también cubre `/auth/login`). El layout lee la cookie en servidor y un script mínimo resuelve el tema antes de pintar.
+- **Marca:** icono real SocialMKT en el riel y espacios cuadrados; wordmark blanco/negro según tema; logo nuevo en login y en la vista pública de publicación; en el enlace público oscuro el wordmark es siempre blanco; favicon e iconos PNG generados desde el activo de marca. `/brand/` quedó permitido por el proxy para que los logos carguen sin sesión. Los PNG públicos son derivados optimizados (icono 128×128; wordmarks 600×200, ~73 KB total) a partir de los originales de `brand/socialmkt/`.
+- **Login:** dos columnas aprobadas, tarjeta clara/oscura y panel de marca con gradiente azul/verde y wordmark blanco. Se retiraron el muro de testimonios y la cifra de Postiz.
+- **Consistencia de tema:** el selector del editor de publicaciones (`EmojiPicker`) ahora usa el tema resuelto, no un `localStorage.mode` inexistente. Los `!important` de botones primarios se retiraron para no pisar los estados `disabled`.
+- **Enlaces públicos que ya usaban el logo:** se actualizaron el logo y los acentos del enlace de conexión; su copy funcional quedó igual. Las demás pantallas fuera del piloto no se rediseñaron.
+
+### Archivos principales
+
+- `apps/frontend/src/app/colors.scss`, `global.scss`, `(app)/layout.tsx`, `(app)/auth/layout.tsx`, `proxy.ts`
+- `apps/frontend/src/components/layout/mode.component.tsx`
+- `apps/frontend/src/components/new-layout/layout.component.tsx`, `logo.tsx`, `menu-item.tsx` (sin cambios)
+- `apps/frontend/src/components/ui/logo-text.component.tsx`, `ui/icons/index.tsx`
+- `apps/frontend/src/components/billing/embedded.billing.tsx`, `launches/launches.component.tsx`, `platform-analytics/analytics.chart.tsx`, `new-launch/editor.tsx`
+- `apps/frontend/src/components/launches/connect.link.tsx`, `app/(app)/(preview)/p/[id]/page.tsx`
+- `apps/frontend/public/brand/socialmkt/`, `favicon.ico`, `favicon.png`
+- `libraries/react-shared-libraries/src/translation/locales/en/translation.json`, `.../es/translation.json` (claves nuevas del selector; el resto de idiomas usa el fallback inglés)
+
+## QA automatizada de interfaz
+
+**Ambiente:** app de producción compilada dentro del contenedor demo de Postiz, `http://localhost:4007`, sobre datos sintéticos. Sin canales sociales reales.  
+**Método:** Chrome headless por CDP, sesión demo, interfaz en español. Vista inicial 1280×1024; prueba móvil 390×844. Capturas en `capturas/`. Datos crudos de la corrida en `qa-result.json`; script reproducible en `demo-local/qa/qa-full.mjs` (fuera del repo).
+
+**Resultado: 32/32 comprobaciones PASS.**
+
+| Comprobación | Resultado |
+|---|---|
+| Oscuro explícito: clase `dark`, riel navy, botón `#0142FC`, botón con texto `#FEFEFE` | PASS |
+| Selector: `role=menu`, tres `menuitemradio` (Claro, Oscuro, Sistema), foco inicial en la opción marcada | PASS |
+| Botón primario con clases de `disabled`: conserva fondo `rgb(49,48,48)` y texto `rgb(153,153,153)` | PASS |
+| Elegir Sistema guarda `mode=system`; con SO oscuro resuelve `dark` | PASS |
+| Abrir con Sistema: opción marcada y descripción visible | PASS |
+| Escape cierra el menú y devuelve foco al trigger | PASS |
+| Sistema cambia a claro al cambiar el SO, sin recargar; vuelve a oscuro sin recargar | PASS |
+| Teclado: ArrowDown abre y enfoca Sistema; ArrowUp pasa a Oscuro | PASS |
+| Claro explícito gana aunque el SO esté oscuro; persiste tras recarga | PASS |
+| Mes claro y mes oscuro conservan su tema; badge de Hoy es menta `#2DFBB7` con texto navy `#010E57` en ambos | PASS |
+| Login claro: clase `light`, wordmark negro cargado (natural 600×200, CSS 99×33) | PASS |
+| Login oscuro: clase `dark`, wordmark blanco cargado; panel de marca blanco 300×100 | PASS |
+| Login: sin `20,000`/`Entrepreneurs`; texto visible en español; ambos logos con `naturalWidth > 0` | PASS |
+| Sin cookie de modo: resuelve `light` con SO claro y `dark` con SO oscuro sin recargar | PASS |
+| Primer acceso a la app sin cookie: opción `Sistema` marcada por defecto en el menú | PASS |
+| Vista móvil 390×844: menú dentro del viewport (`x=48`, ancho `248`) | PASS |
+| Cookie `mode` inválida con payload de cierre de `<script>`: no se ejecuta ni aparece en el script; se normaliza a Sistema | PASS |
+
+Evidencia visual seleccionada:
+
+- [Semana oscura](capturas/01-oscuro-semana.png)
+- [Selector con Sistema](capturas/03-selector-sistema.png)
+- [Sistema siguiendo SO claro](capturas/04-sistema-so-claro.png)
+- [Semana clara](capturas/05-claro-semana.png)
+- [Selector en claro](capturas/05b-selector-claro.png)
+- [Mes claro](capturas/06-claro-mes.png)
+- [Mes oscuro](capturas/07-oscuro-mes.png)
+- [Login claro](capturas/08-claro-login.png)
+- [Login oscuro](capturas/09-oscuro-login.png)
+- [Selector móvil](capturas/11-movil-selector.png)
+
+## Contraste medido
+
+**Método:** luminancia relativa sRGB y fórmula WCAG 2.1. Umbral 4.5:1 para texto normal y 3:1 para indicadores de foco no textuales. Se usaron valores computados reales de la app (`qa-result.json`), no solo la paleta. **30 pares, 0 fallas.** El detalle está en `contraste.json` y `contraste-tabla.md`.
+
+| Par | Primer plano | Fondo | Ratio | Umbral | Resultado |
+|---|---|---|---:|---:|---|
+| Texto principal oscuro / fondo | `#FFFFFF` | `#0E0E0E` | **19.3:1** | 4.5:1 | OK |
+| Texto sobre superficie oscura | `#FFFFFF` | `#1A1919` | **17.54:1** | 4.5:1 | OK |
+| Texto tabular oscuro | `#9C9C9C` | `#1A1919` | **6.39:1** | 4.5:1 | OK |
+| Texto tabular oscuro / cabecera | `#9C9C9C` | `#1E1D1D` | **6.13:1** | 4.5:1 | OK |
+| Placeholder oscuro | `#94A3B8` | `#1A1919` | **6.84:1** | 4.5:1 | OK |
+| Navegación inactiva del riel (pie) | `#C2CEE8` | `#010E57` | **11.06:1** | 4.5:1 | OK |
+| Navegación inactiva del riel (tope) | `#C2CEE8` | `#01136E` | **10.07:1** | 4.5:1 | OK |
+| Navegación activa: navy sobre blanco | `#010E57` | `#FEFEFE` | **17.33:1** | 4.5:1 | OK |
+| Botón primario: blanco sobre azul | `#FEFEFE` | `#0142FC` | **6.54:1** | 4.5:1 | OK |
+| Badge Hoy oscuro: navy sobre menta | `#010E57` | `#2DFBB7` | **12.98:1** | 4.5:1 | OK |
+| Badge Hoy oscuro: menta sobre cabecera | `#2DFBB7` | `#1E1D1D` | **12.49:1** | 4.5:1 | OK |
+| Texto principal claro / fondo | `#010E57` | `#EEF2F7` | **15.54:1** | 4.5:1 | OK |
+| Texto sobre superficie clara | `#010E57` | `#FEFEFE` | **17.33:1** | 4.5:1 | OK |
+| Texto tabular claro | `#4B587C` | `#F4F6FA` | **6.5:1** | 4.5:1 | OK |
+| Texto secundario claro | `#4B587C` | `#FEFEFE` | **6.97:1** | 4.5:1 | OK |
+| Placeholder claro (ajustado) | `#5F7088` | `#F6F8FB` | **4.75:1** | 4.5:1 | OK |
+| Enlace claro: azul sobre blanco | `#0142FC` | `#FEFEFE` | **6.54:1** | 4.5:1 | OK |
+| Botón primario claro: blanco sobre azul | `#FEFEFE` | `#0142FC` | **6.54:1** | 4.5:1 | OK |
+| Badge Hoy claro: navy sobre menta | `#010E57` | `#2DFBB7` | **12.98:1** | 4.5:1 | OK |
+| Popover oscuro: texto normal | `#C2CEE8` | `#141824` | **11.2:1** | 4.5:1 | OK |
+| Popover oscuro: hover | `#FEFEFE` | `#1D2335` | **15.49:1** | 4.5:1 | OK |
+| Popover claro: texto normal | `#4B587C` | `#FEFEFE` | **6.97:1** | 4.5:1 | OK |
+| Popover claro: opción seleccionada | `#010E57` | `#E6EDFF` | **14.91:1** | 4.5:1 | OK |
+| Popover claro: subtexto seleccionado | `#4B587C` | `#E6EDFF` | **6.0:1** | 4.5:1 | OK |
+| Foco oscuro: menta vs superficie | `#2DFBB7` | `#1A1919` | **13.03:1** | 3.0:1 | OK |
+| Foco oscuro: menta vs fondo | `#2DFBB7` | `#0E0E0E` | **14.34:1** | 3.0:1 | OK |
+| Foco claro: azul vs blanco | `#0142FC` | `#FEFEFE` | **6.54:1** | 3.0:1 | OK |
+| Foco claro: azul vs campo | `#0142FC` | `#F6F8FB` | **6.19:1** | 3.0:1 | OK |
+| Popover oscuro: selección (texto blanco) | `#FEFEFE` | `#102154` | **15.23:1** | 4.5:1 | OK |
+| Popover oscuro: selección (subtexto) | `#C2CEE8` | `#102154` | **9.72:1** | 4.5:1 | OK |
+
+Dos notas de uso:
+
+- El texto blanco normal sobre verde `#01B355` queda en 2.75:1; **no se usa**. El verde se reserva para el punto de Hoy (no textual) y acentos. Sobre menta se usa navy.
+- El foco usa el acento del tema (`--new-table-text-focused`): menta en oscuro y azul en claro. Así cumple 3:1 también sobre fondos oscuros.
+
+## Hallazgos y pendientes
+
+1. **Aviso de hidratación en `/auth/login` solo en español (preexistente, fuera del tema).** Al cargar el login con `i18next=es`, el HTML del servidor sale en inglés y el cliente lo hidrata en español: React registra `#418` tres veces en la corrida. Con `i18next=en` no hay errores; en `/launches` no hay errores. Es un desajuste de i18n del login, no del selector de tema. Queda pendiente de un cambio específico de traducción.
+2. **Acentos antiguos fuera del piloto.** 43 archivos del frontend aún contienen algún hex de acento previo hardcodeado (billing, developer, editor, OAuth, cursor de comentarios, etc.). No estaban en las siete pantallas del piloto y no se reemplazaron en masa para evitar cambios visuales sin QA. Los tokens semánticos ya apuntan a la paleta SocialMKT.
+3. **Tipografía oficial y formatos vectoriales.** Se mantiene Plus Jakarta Sans (fuente local existente) como supuesto de trabajo. Los favicons se generaron desde el PNG de marca porque no hay SVG vectorial; falta que el cliente aporte versión vectorial e idioma/licencia definitivos.
+4. **Traducciones.** Las seis claves nuevas del selector están en inglés y español; el resto de locales usa el fallback inglés.
+5. **Alcance de QA.** QA local con el build de producción en el contenedor demo. No se desplegó a un entorno público ni se probaron navegadores distintos de Chromium. Las pantallas fuera del piloto no tienen QA visual de este cambio.

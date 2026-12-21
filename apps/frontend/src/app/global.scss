@@ -876,3 +876,258 @@ html[dir='rtl'] [dir='ltr'] {
 .preview-comment-cursor {
   cursor: url("data:image/svg+xml,%3Csvg xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22 width%3D%2228%22 height%3D%2228%22 viewBox%3D%220 0 28 28%22%3E%3Cg fill%3D%22none%22 stroke-linecap%3D%22round%22 stroke-linejoin%3D%22round%22%3E%3Cpath d%3D%22M3 4h6M3 24h6M6 4v20%22 stroke%3D%22%23fff%22 stroke-width%3D%224%22%2F%3E%3Cpath d%3D%22M3 4h6M3 24h6M6 4v20%22 stroke%3D%22%23000%22 stroke-width%3D%221.6%22%2F%3E%3Cpath d%3D%22M14 4h10a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-6l-4 3v-3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z%22 fill%3D%22%23612bd3%22 stroke%3D%22%23fff%22 stroke-width%3D%221.5%22%2F%3E%3Cpath d%3D%22M17 8h6M17 11h4%22 stroke%3D%22%23fff%22 stroke-width%3D%221.5%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 6 14, text;
 }
+
+/* SocialMKT brand layer — values taken from the approved pilot (brand/socialmkt/DESIGN.md). */
+:root {
+  --smk-navy: #010E57;
+  --smk-navy-top: #01136E;
+  --smk-blue: #0142FC;
+  --smk-mint: #2DFBB7;
+  --smk-rail-text: #C2CEE8;
+}
+
+.smk-rail {
+  background: linear-gradient(180deg, var(--smk-navy-top) 0%, var(--smk-navy) 100%) !important;
+  border: 1px solid rgba(45, 251, 183, 0.14);
+  box-shadow: inset 0 2px 0 0 var(--smk-blue);
+}
+
+.light .smk-rail {
+  border-color: rgba(1, 66, 252, 0.25);
+}
+
+#left-menu .text-textItemBlur {
+  color: var(--smk-rail-text);
+}
+
+#left-menu .text-textItemBlur:hover {
+  color: var(--smk-navy);
+}
+
+#left-menu .bg-boxFocused {
+  background-color: #FEFEFE !important;
+  color: var(--smk-navy) !important;
+  box-shadow: 0 2px 10px rgba(1, 66, 252, 0.25);
+}
+
+.bg-btnPrimary:not(:disabled),
+button.bg-forth:not(:disabled) {
+  background-color: var(--smk-blue);
+  color: #FEFEFE;
+}
+
+.bg-btnPrimary:not(:disabled):hover,
+button.bg-forth:not(:disabled):hover {
+  background-color: var(--color-seventh);
+}
+
+.dark .bg-newTableTextFocused {
+  background-color: var(--smk-mint) !important;
+  color: var(--smk-navy) !important;
+}
+
+.light .bg-newTableTextFocused:not(.rounded-full) {
+  background-color: var(--smk-mint) !important;
+  color: var(--smk-navy) !important;
+}
+
+.light .bg-newTableTextFocused.rounded-full {
+  background-color: var(--color-custom45) !important;
+}
+
+.light .bg-newColColor {
+  background-color: #EFF3FA !important;
+  color: #010E57 !important;
+  border: 1px solid #DCE3F0;
+}
+
+.smk-auth input::placeholder {
+  color: #94A3B8 !important;
+}
+
+.light .smk-auth input {
+  background-color: #F6F8FB !important;
+  color: #010E57 !important;
+}
+
+.light .smk-auth input::placeholder {
+  color: #5F7088 !important;
+}
+
+.light .smk-auth .bg-white {
+  background-color: #F6F8FB !important;
+  color: #010E57 !important;
+  border: 1px solid #D6DCE8 !important;
+}
+
+.light .smk-auth a.underline {
+  color: #0142FC !important;
+}
+
+/* Theme selector: Claro / Oscuro / Sistema. */
+.smk-theme {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.smk-theme-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.dark .smk-theme-trigger:hover,
+.dark .smk-theme-trigger[aria-expanded='true'] {
+  background-color: rgba(1, 66, 252, 0.22);
+  border-color: rgba(1, 66, 252, 0.65);
+  color: #FEFEFE;
+}
+
+.light .smk-theme-trigger:hover,
+.light .smk-theme-trigger[aria-expanded='true'] {
+  background-color: #E6EDFF;
+  border-color: rgba(1, 66, 252, 0.45);
+  color: #010E57;
+}
+
+.smk-theme-popover {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 14px);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 248px;
+  padding: 6px;
+  border-radius: 12px;
+}
+
+.dark .smk-theme-popover {
+  background: #141824;
+  border: 1px solid rgba(1, 66, 252, 0.45);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(254, 254, 254, 0.06);
+}
+
+.light .smk-theme-popover {
+  background: #FEFEFE;
+  border: 1px solid rgba(1, 66, 252, 0.3);
+  box-shadow: 0 18px 44px rgba(1, 14, 87, 0.18), 0 0 0 1px rgba(1, 14, 87, 0.04);
+}
+
+.smk-theme-opt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+}
+
+.dark .smk-theme-opt {
+  color: #C2CEE8;
+}
+
+.light .smk-theme-opt {
+  color: #4B587C;
+}
+
+.dark .smk-theme-opt:hover {
+  background: #1D2335;
+  color: #FEFEFE;
+}
+
+.light .smk-theme-opt:hover {
+  background: #F4F7FC;
+  color: #010E57;
+}
+
+.smk-theme-opt[aria-checked='true'],
+.dark .smk-theme-opt[aria-checked='true'] {
+  align-items: flex-start;
+  background: rgba(1, 66, 252, 0.22);
+  border-color: rgba(1, 66, 252, 0.6);
+  color: #FEFEFE;
+}
+
+.light .smk-theme-opt[aria-checked='true'] {
+  background: #E6EDFF;
+  border-color: rgba(1, 66, 252, 0.4);
+  color: #010E57;
+}
+
+.smk-theme-opt-icon {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.smk-theme-opt[aria-checked='true'] .smk-theme-opt-icon,
+.smk-theme-opt[aria-checked='true'] .smk-theme-opt-check {
+  margin-top: 2px;
+}
+
+.smk-theme-opt-copy {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.smk-theme-opt-title {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.smk-theme-opt-sub {
+  margin-top: 2px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.dark .smk-theme-opt-sub {
+  color: #C2CEE8;
+}
+
+.light .smk-theme-opt-sub {
+  color: #4B587C;
+}
+
+.smk-theme-opt-check {
+  display: flex;
+  flex-shrink: 0;
+  margin-top: 1px;
+  color: var(--new-table-text-focused);
+}
+
+/* Restore visible keyboard focus (the legacy reset removes outlines from every element). */
+body a:focus-visible,
+body button:focus-visible,
+body input:focus-visible,
+body textarea:focus-visible,
+body select:focus-visible,
+body summary:focus-visible,
+body [tabindex]:focus-visible {
+  outline: 2px solid var(--new-table-text-focused) !important;
+  outline-offset: 2px;
+}
