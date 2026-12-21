@@ -1193,5 +1193,17 @@
   "theme_light": "Claro",
   "theme_dark": "Oscuro",
   "theme_system": "Sistema",
-  "theme_system_hint": "Sigue la apariencia del sistema"
+  "theme_system_hint": "Sigue la apariencia del sistema",
+  "socialmkt_proof_region": "Ejemplos de uso y prestaciones de SocialMKT",
+  "socialmkt_proof_title": "Tu contenido, en orden.",
+  "socialmkt_proof_subtitle": "Organiza, programa y analiza lo que publicas desde un solo lugar.",
+  "socialmkt_proof_examples": "Ejemplos de uso",
+  "socialmkt_proof_feature_calendar": "Calendario unificado",
+  "socialmkt_proof_feature_calendar_desc": "Semana y mes en una vista.",
+  "socialmkt_proof_feature_schedule": "Programación por canal",
+  "socialmkt_proof_feature_schedule_desc": "Elige dónde y cuándo se publica.",
+  "socialmkt_proof_feature_ai": "Borradores con IA",
+  "socialmkt_proof_feature_ai_desc": "Ideas y texto para arrancar.",
+  "socialmkt_proof_feature_analytics": "Analíticas",
+  "socialmkt_proof_feature_analytics_desc": "Revisa qué contenido funciona mejor."
 }

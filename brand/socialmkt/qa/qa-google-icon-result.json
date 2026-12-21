@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "name": "Login: icono de Google 24×24 CSS (+14,3%)",
+      "pass": true
+    },
+    {
+      "name": "Registro: icono de Google 24×24 CSS (+14,3%)",
+      "pass": true
+    },
+    {
+      "name": "Sin errores de consola",
+      "pass": true
+    }
+  ],
+  "screens": [
+    {
+      "name": "Login",
+      "icon": {
+        "width": 24,
+        "height": 24,
+        "attrWidth": "24px",
+        "attrHeight": "24px",
+        "provider": "Google"
+      }
+    },
+    {
+      "name": "login-shot",
+      "image": "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\17-login-google-24.png"
+    },
+    {
+      "name": "Registro",
+      "icon": {
+        "width": 24,
+        "height": 24,
+        "attrWidth": "24px",
+        "attrHeight": "24px",
+        "provider": "Google"
+      }
+    },
+    {
+      "name": "registro-shot",
+      "image": "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\16-registro-google-24.png"
+    }
+  ],
+  "consoleErrors": [],
+  "failures": []
+}

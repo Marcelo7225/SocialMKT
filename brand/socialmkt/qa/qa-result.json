@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-21T13:56:17.883Z",
+  "startedAt": "2026-12-21T20:30:06.042Z",
   "checks": [
     {
       "name": "1. Trigger de tema visible en app",
@@ -173,8 +173,8 @@
             200
           ],
           "css": [
-            99,
-            33
+            216,
+            72
           ]
         },
         {
@@ -184,8 +184,8 @@
             200
           ],
           "css": [
-            300,
-            100
+            216,
+            72
           ]
         }
       ]
@@ -193,7 +193,7 @@
     {
       "name": "7. Login sin claim 20,000+ / Entrepreneurs",
       "pass": true,
-      "detail": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña?"
+      "detail": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña? |  | Tu contenido, en orden. |  | Organiza, programa y analiza lo que publicas"
     },
     {
       "name": "7. Login oscuro aplica clase dark",
@@ -213,8 +213,8 @@
             200
           ],
           "css": [
-            99,
-            33
+            216,
+            72
           ]
         },
         {
@@ -224,8 +224,8 @@
             200
           ],
           "css": [
-            300,
-            100
+            216,
+            72
           ]
         }
       ]
@@ -652,8 +652,8 @@
             200
           ],
           "css": [
-            99,
-            33
+            216,
+            72
           ]
         },
         {
@@ -663,8 +663,8 @@
             200
           ],
           "css": [
-            300,
-            100
+            216,
+            72
           ]
         }
       ],
@@ -690,7 +690,7 @@
       },
       "hasClaim": false,
       "mentionsPostiz": false,
-      "visibleTextStart": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña?"
+      "visibleTextStart": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña? |  | Tu contenido, en orden. |  | Organiza, programa y analiza lo que publicas"
     },
     "darkLogin": {
       "bodyClass": "euIdgW_className text-primary !bg-primary dark",
@@ -704,8 +704,8 @@
             200
           ],
           "css": [
-            99,
-            33
+            216,
+            72
           ]
         },
         {
@@ -715,8 +715,8 @@
             200
           ],
           "css": [
-            300,
-            100
+            216,
+            72
           ]
         }
       ],
@@ -742,7 +742,7 @@
       },
       "hasClaim": false,
       "mentionsPostiz": false,
-      "visibleTextStart": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña?"
+      "visibleTextStart": "Iniciar sesión | Continuar con | Google | O | Correo electrónico |   | Contraseña |   | Iniciar sesión |  | ¿No tienes una cuenta? Registrarse |  | ¿Olvidaste tu contraseña? |  | Tu contenido, en orden. |  | Organiza, programa y analiza lo que publicas"
     },
     "mobileMenu": {
       "label": "Selector de tema",
@@ -801,6 +801,6 @@
     }
   },
   "consoleErrors": [],
-  "finishedAt": "2026-12-21T13:56:52.758Z",
+  "finishedAt": "2026-12-21T20:30:43.590Z",
   "failures": []
 }

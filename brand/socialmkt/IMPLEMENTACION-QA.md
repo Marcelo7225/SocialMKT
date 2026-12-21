@@ -12,9 +12,10 @@ Se implementó la dirección aprobada de las siete pantallas piloto sin copiar e
 - **Selector de tema:** `Claro`, `Oscuro` y `Sistema`, con icono, etiqueta y descripción. `Sistema` sigue `prefers-color-scheme` en vivo; la preferencia se guarda en la cookie `mode` existente (`dark`, `light`, `system`). Sin cookie, el comportamiento efectivo es Sistema. El control se maneja con botones `menuitemradio`, flechas, Home/End, Escape, clic exterior y devuelve el foco al botón.
 - **Sin destello y tema global:** `ThemeManager` se monta en el layout raíz (también cubre `/auth/login`). El layout lee la cookie en servidor y un script mínimo resuelve el tema antes de pintar.
 - **Marca:** icono real SocialMKT en el riel y espacios cuadrados; wordmark blanco/negro según tema; logo nuevo en login y en la vista pública de publicación; en el enlace público oscuro el wordmark es siempre blanco; favicon e iconos PNG generados desde el activo de marca. `/brand/` quedó permitido por el proxy para que los logos carguen sin sesión. Los PNG públicos son derivados optimizados (icono 128×128; wordmarks 600×200, ~73 KB total) a partir de los originales de `brand/socialmkt/`.
-- **Login:** dos columnas aprobadas, tarjeta clara/oscura y panel de marca con gradiente azul/verde y wordmark blanco. Se retiraron el muro de testimonios y la cifra de Postiz.
+- **Login:** dos columnas: tarjeta clara/oscura y panel navy más oscuro con destello azul eléctrico (`rgba(1,66,252,.9)`) y destello fucsia (`rgba(252,105,255,.45)`); ya no usa el fondo azul/verde anterior. El wordmark de la tarjeta y el del panel miden ambos **216×72**. El icono de Google pasó de 21 a **24 px** (+14,3%). Se retiró la cifra de Postiz y el antiguo muro de testimonios.
+- **Muro del login:** 10 perfiles de ejemplo con retratos de 128×128 y 4 tarjetas de prestaciones reales (calendario unificado, programación por canal, borradores con IA y analíticas), intercaladas en dos columnas de marquesina continua. La única etiqueta visible es **“Ejemplos de uso”**. La animación corre sola, se pausa al pasar el mouse por el muro y queda quieta con `prefers-reduced-motion`; por decisión del cliente no hay botón pausa/play.
 - **Idioma, pestaña y favicon:** español por defecto para que `/auth/login` se renderice en español desde el servidor; el selector de idioma existente sigue disponible. Los títulos de las 21 rutas de la app pasaron de Postiz/Gitroom a SocialMKT (por ejemplo `SocialMKT Login`, `SocialMKT Register`, `SocialMKT Calendar`). Los layouts enlazan un favicon nuevo versionado bajo `/brand/socialmkt/favicon.ico?v=socialmkt` (ICO, PNG 32, apple-touch) para evitar la caché de `/favicon.ico`.
-- **Barrido de nombre:** 820 líneas de copy en 91 archivos (frontend, backend, orquestador, librerías y los 16 JSON de idioma) cambiaron “Postiz”/“Gitroom” por “SocialMKT”. Es un reemplazo de texto: no se tocaron rutas, variables de entorno, paquetes, tablas, colores, flujos ni condiciones. Se excluyeron URLs/dominios, user-agents técnicos, copyright y los testimonios de clientes reales sobre Postiz (ya no visibles tras retirar el muro del login).
+- **Barrido de nombre:** 820 líneas de copy en 91 archivos (frontend, backend, orquestador, librerías y los 16 JSON de idioma) cambiaron “Postiz”/“Gitroom” por “SocialMKT”. Es un reemplazo de texto: no se tocaron rutas, variables de entorno, paquetes, tablas, colores, flujos ni condiciones. Se excluyeron URLs/dominios, user-agents técnicos, copyright y los testimonios de clientes reales sobre Postiz; no se reetiquetaron ni se reutilizan en el muro de ejemplos del login.
 - **Consistencia de tema:** el selector del editor de publicaciones (`EmojiPicker`) ahora usa el tema resuelto, no un `localStorage.mode` inexistente. Los `!important` de botones primarios se retiraron para no pisar los estados `disabled`.
 - **Enlaces públicos que ya usaban el logo:** se actualizaron el logo y los acentos del enlace de conexión; su copy funcional quedó igual. Las demás pantallas fuera del piloto no se rediseñaron.
 
@@ -24,6 +25,8 @@ Se implementó la dirección aprobada de las siete pantallas piloto sin copiar e
 - `apps/frontend/src/components/layout/mode.component.tsx`
 - `apps/frontend/src/components/new-layout/layout.component.tsx`, `logo.tsx`, `menu-item.tsx` (sin cambios)
 - `apps/frontend/src/components/ui/logo-text.component.tsx`, `ui/icons/index.tsx`
+- `apps/frontend/src/components/auth/testimonial.component.tsx`, `auth/testimonial.tsx` (el antiguo queda sin uso), `auth/providers/google.provider.tsx`
+- `apps/frontend/public/brand/socialmkt/people/` (10 retratos de ejemplo, 128×128)
 - `apps/frontend/src/components/billing/embedded.billing.tsx`, `launches/launches.component.tsx`, `platform-analytics/analytics.chart.tsx`, `new-launch/editor.tsx`
 - `apps/frontend/src/components/launches/connect.link.tsx`, `app/(app)/(preview)/p/[id]/page.tsx`
 - `apps/frontend/public/brand/socialmkt/` (incluye `favicon.ico`, `favicon-32x32.png`, `apple-touch-icon.png`), `favicon.ico`, `favicon.png`
@@ -49,9 +52,9 @@ Se implementó la dirección aprobada de las siete pantallas piloto sin copiar e
 | Teclado: ArrowDown abre y enfoca Sistema; ArrowUp pasa a Oscuro | PASS |
 | Claro explícito gana aunque el SO esté oscuro; persiste tras recarga | PASS |
 | Mes claro y mes oscuro conservan su tema; badge de Hoy es menta `#2DFBB7` con texto navy `#010E57` en ambos | PASS |
-| Login claro: clase `light`, wordmark negro cargado (natural 600×200, CSS 99×33) | PASS |
-| Login oscuro: clase `dark`, wordmark blanco cargado; panel de marca blanco 300×100 | PASS |
-| Login: sin `20,000`/`Entrepreneurs`; texto visible en español; ambos logos con `naturalWidth > 0` | PASS |
+| Login claro: clase `light`, wordmark negro cargado (natural 600×200, CSS 216×72) | PASS |
+| Login oscuro: clase `dark`, wordmark blanco cargado (natural 600×200, CSS 216×72) | PASS |
+| Login: sin `20,000`/`Entrepreneurs`; texto visible en español; ambos logos miden 216×72 y tienen `naturalWidth > 0` | PASS |
 | Sin cookie de modo: resuelve `light` con SO claro y `dark` con SO oscuro sin recargar | PASS |
 | Primer acceso a la app sin cookie: opción `Sistema` marcada por defecto en el menú | PASS |
 | Vista móvil 390×844: menú dentro del viewport (`x=48`, ancho `248`) | PASS |
@@ -89,6 +92,23 @@ Evidencia cruda en `qa-name-sweep-result.json` (script `demo-local/qa/qa-name-sw
 - Títulos de pestaña de las vistas cargadas: comienzan por `SocialMKT`.
 - **0 errores de consola**. La QA funcional completa volvió a pasar **32/32**.
 - Algunas rutas de la cuenta demo redirigieron a Calendario o Ajustes; no se forzó acceso a vistas no disponibles para esa cuenta.
+
+### Muro de ejemplos y prestaciones — 23/23 PASS
+
+Evidencia cruda en `qa-proof-wall-result.json` (script local `demo-local/qa/qa-proof-wall.mjs`). Medido en Chrome headless sobre el build de producción:
+
+- **Contenido:** 10 ejemplos visibles (sin duplicar para lector de pantalla), con retratos únicos de 128×128 cargados; 4 tarjetas de prestaciones reales intercaladas. La única etiqueta visible es **“Ejemplos de uso”**; “ficticio” no aparece en el texto visible.
+- **Movimiento:** la marquesina cambia de `transform` entre mediciones; al pasar el mouse se detiene y conserva la posición; al salir se reanuda. Con `prefers-reduced-motion: reduce` queda pausada y vuelve a animarse al retirarlo. No existe botón pausa/play.
+- **Layout:** dos columnas a 1280×1024 y una columna a 1024×768; sin desborde horizontal ni vertical en esos viewports. A 1024 el panel se limita a la altura del viewport y la tarjeta reduce su relleno vertical para que el logo grande quepa sin scroll.
+- **Marca:** ambos wordmarks miden **216×72** en claro, oscuro y 1024 px. El fondo computado incluye los destellos azul `rgba(1,66,252,.9)` y fucsia `rgba(252,105,255,.45)` sobre la base navy `rgb(2,11,61) → rgb(1,14,87) → rgb(2,7,38)`.
+- **Contraste del muro:** textos sobre tarjetas sólidas: `#FEFEFE`/`#071444` **17.46:1**, `#C2CEE8`/`#071444` **11.14:1**, `#F2F6FF`/`#071444` **16.27:1**, `#FEFEFE`/`#06164F` **16.85:1**, `#C2CEE8`/`#06164F` **10.76:1** y menta `#2DFBB7`/`#06164F` **12.62:1**.
+- La QA funcional general volvió a pasar **32/32**, sin errores de consola.
+
+Capturas: [muro oscuro](capturas/12-login-oscuro-muro.png), [pausa con hover](capturas/13-login-oscuro-muro-hover.png), [muro claro](capturas/14-login-claro-muro.png), [muro a 1024 px](capturas/15-login-muro-1024.png).
+
+### Icono de Google — 3/3 PASS
+
+Evidencia cruda en `qa-google-icon-result.json` (script local `demo-local/qa/qa-google-icon.mjs`). En login y registro el SVG de Google mide **24×24 px CSS** y sus atributos `width`/`height` son `24px` (antes 21 px; +14,3 %). Sin errores de consola. Captura: [registro con Google a 24 px](capturas/16-registro-google-24.png).
 
 ## Contraste medido
 
@@ -137,6 +157,7 @@ Dos notas de uso:
 1. **Hidratación multilingüe fuera del idioma por defecto (limitación existente).** Con el español por defecto, `/auth/login` coincide servidor/cliente y la corrida completa terminó con **0 errores de consola**. Al forzar `i18next=en` por cookie y recargar, el SSR del login sigue saliendo en español y el cliente lo hidrata en inglés: React registra `#418` una vez y luego el texto queda en inglés. La sincronización SSR por idioma para el login queda pendiente; el selector de idioma existente sigue cambiando el idioma en cliente.
 2. **Acentos antiguos fuera del piloto.** 43 archivos del frontend aún contienen algún hex de acento previo hardcodeado (billing, developer, editor, OAuth, cursor de comentarios, etc.). No estaban en las siete pantallas del piloto y no se reemplazaron en masa para evitar cambios visuales sin QA. Los tokens semánticos ya apuntan a la paleta SocialMKT.
 3. **Tipografía oficial y formatos vectoriales.** Se mantiene Plus Jakarta Sans (fuente local existente) como supuesto de trabajo. Los favicons se generaron desde el PNG de marca porque no hay SVG vectorial; falta que el cliente aporte versión vectorial e idioma/licencia definitivos.
-4. **Traducciones.** Las seis claves nuevas del selector están en inglés y español. El español es ahora el idioma por defecto/fallback de la app; el resto de locales mantiene sus traducciones existentes y usa español para claves ausentes.
+4. **Traducciones.** Las claves nuevas del selector de tema y del muro están en inglés y español. El español es ahora el idioma por defecto/fallback de la app; el resto de locales mantiene sus traducciones existentes y usa español para claves ausentes.
 5. **Alcance de QA.** QA local con el build de producción en el contenedor demo. No se desplegó a un entorno público ni se probaron navegadores distintos de Chromium. Las pantallas fuera del piloto no tienen QA visual de este cambio.
 6. **Backend/orquestador no recompilados en el demo.** Las cadenas fuente ya usan SocialMKT, pero `pnpm run build:backend` falla con 3 errores TypeScript en líneas que este cambio no tocó (`ioRedis.get` en `no.auth.integrations.controller.ts` y `getAutoLinkPreview`/`updateAutoLinkPreview` en `organization.service.ts`). Se restauró el `dist` original del backend desde la imagen para mantener el demo operativo; los correos/mensajes del backend aún no reflejan el renombre hasta resolver esos errores ajenos al nombre.
+7. **Pausa sin botón.** Por decisión expresa del cliente se retiró el botón pausa/play: la marquesina se pausa con hover y con `prefers-reduced-motion`. No hay un control persistente activable por teclado; si se requiere cumplimiento estricto de WCAG 2.2.2, conviene reponer un control de pausa visible.

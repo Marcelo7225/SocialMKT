@@ -1131,3 +1131,268 @@ body [tabindex]:focus-visible {
   outline: 2px solid var(--new-table-text-focused) !important;
   outline-offset: 2px;
 }
+
+/* SocialMKT login proof wall: real capabilities + labelled example use cases. */
+.smk-auth-showcase {
+  min-height: 0;
+  max-height: calc(100vh - 24px);
+}
+
+.smk-proof {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 760px;
+  height: 100%;
+  min-height: 0;
+  margin: 0 auto;
+  padding: 32px 32px 24px;
+  color: #FEFEFE;
+}
+
+.smk-proof-head {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.smk-proof-logo {
+  display: block;
+  width: 216px;
+  height: auto;
+}
+
+.smk-auth-logo img {
+  width: 216px !important;
+  height: auto !important;
+}
+
+.smk-proof-intro {
+  flex-shrink: 0;
+  max-width: 480px;
+  margin-top: 24px;
+}
+
+.smk-proof-title {
+  color: #FEFEFE;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+}
+
+.smk-proof-subtitle {
+  margin-top: 8px;
+  color: #FEFEFE;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.smk-proof-label {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-self: flex-start;
+  align-items: center;
+  gap: 7px;
+  margin-top: 20px;
+  padding: 5px 9px;
+  border: 1px solid rgba(45, 251, 183, 0.48);
+  border-radius: 999px;
+  background: rgba(1, 14, 87, 0.42);
+  color: #FEFEFE;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+.smk-proof-label-dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: #2DFBB7;
+}
+
+.smk-proof-marquee {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
+  margin-top: 14px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    #000 9%,
+    #000 92%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0,
+    #000 9%,
+    #000 92%,
+    transparent 100%
+  );
+}
+
+.smk-proof-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  height: 100%;
+}
+
+.smk-proof-column {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.smk-proof-track {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 12px;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.smk-proof-track--up {
+  animation-name: marquee-up;
+  animation-duration: 64s;
+}
+
+.smk-proof-track--down {
+  animation-name: marquee-down;
+  animation-duration: 68s;
+}
+
+.smk-proof-marquee:hover .smk-proof-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .smk-proof-track {
+    animation-play-state: paused !important;
+  }
+}
+
+.smk-proof-card {
+  flex-shrink: 0;
+  padding: 15px 16px;
+  border: 1px solid rgba(254, 254, 254, 0.18);
+  border-radius: 16px;
+  background: #071444;
+  color: #FEFEFE;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+.smk-proof-card--feature {
+  border-color: rgba(45, 251, 183, 0.5);
+  background: #06164F;
+}
+
+.smk-proof-example-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.smk-proof-avatar {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border: 1px solid rgba(254, 254, 254, 0.35);
+  border-radius: 999px;
+  object-fit: cover;
+  background: #010E57;
+}
+
+.smk-proof-name {
+  color: #FEFEFE;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.smk-proof-role {
+  margin-top: 2px;
+  color: #C2CEE8;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.smk-proof-quote {
+  margin: 9px 0 0;
+  color: #F2F6FF;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.52;
+}
+
+.smk-proof-quote p {
+  margin: 0;
+}
+
+.smk-proof-feature-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.smk-proof-feature-icon {
+  display: flex;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background: rgba(45, 251, 183, 0.17);
+  color: #2DFBB7;
+}
+
+.smk-proof-feature-title {
+  color: #FEFEFE;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.smk-proof-feature-desc {
+  margin-top: 3px;
+  color: #C2CEE8;
+  font-size: 11.5px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+@media (max-width: 1279px) {
+  .smk-proof {
+    padding: 24px;
+  }
+
+  .smk-proof-title {
+    font-size: 26px;
+  }
+
+  .smk-proof-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .smk-proof-column--secondary {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) and (max-height: 820px) {
+  .smk-auth > .smk-auth-card {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+}

@@ -1,0 +1,756 @@
+{
+  "checks": [
+    {
+      "name": "Muro visible en login oscuro",
+      "pass": true,
+      "detail": [
+        624,
+        12,
+        644,
+        1000
+      ]
+    },
+    {
+      "name": "Los dos logos del login miden igual (216×72)",
+      "pass": true,
+      "detail": [
+        {
+          "kind": "tarjeta",
+          "width": 216,
+          "height": 72,
+          "natural": [
+            600,
+            200
+          ]
+        },
+        {
+          "kind": "panel",
+          "width": 216,
+          "height": 72,
+          "natural": [
+            600,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Etiqueta única \"Ejemplos de uso\" visible y sin palabra ficticio",
+      "pass": true
+    },
+    {
+      "name": "10 ejemplos visibles sin duplicados accesibles",
+      "pass": true,
+      "detail": [
+        "Valentina R.",
+        "Andrés M.",
+        "Camila P.",
+        "Daniel G.",
+        "Lucía T.",
+        "Ricardo A.",
+        "Mariana S.",
+        "Felipe C.",
+        "Laura V.",
+        "Santiago B."
+      ]
+    },
+    {
+      "name": "4 tarjetas de prestaciones visibles",
+      "pass": true,
+      "detail": [
+        "Calendario unificado | Semana y mes en una vista.",
+        "Programación por canal | Elige dónde y cuándo se publica.",
+        "Borradores con IA | Ideas y texto para arrancar.",
+        "Analíticas | Revisa qué contenido funciona mejor."
+      ]
+    },
+    {
+      "name": "10 avatares únicos cargados (128 px)",
+      "pass": true,
+      "detail": [
+        {
+          "file": "valentina.png",
+          "naturalWidth": 128
+        },
+        {
+          "file": "andres.png",
+          "naturalWidth": 128
+        },
+        {
+          "file": "camila.png",
+          "naturalWidth": 128
+        },
+        {
+          "file": "daniel.png",
+          "naturalWidth": 128
+        },
+        {
+          "file": "lucia.png",
+          "naturalWidth": 128
+        },
+        {
+          "file": "ricardo.png",
+          "naturalWidth": 128
+        },
+        {
+          "file": "mariana.png",
+          "naturalWidth": 128
+        },
+        {
+          "file": "felipe.png",
+          "naturalWidth": 128
+        },
+        {
+          "file": "laura.png",
+          "naturalWidth": 128
+        },
+        {
+          "file": "santiago.png",
+          "naturalWidth": 128
+        }
+      ]
+    },
+    {
+      "name": "Sin desbordamiento horizontal ni vertical a 1280×1024",
+      "pass": true,
+      "detail": {
+        "viewport": [
+          1280,
+          1024
+        ]
+      }
+    },
+    {
+      "name": "Dos columnas visibles a 1280",
+      "pass": true,
+      "detail": "block"
+    },
+    {
+      "name": "Fondo navy con destello azul y fucsia",
+      "pass": true,
+      "detail": "radial-gradient(circle at 16% 16%, rgba(1, 66, 252, 0.9) 0%, rgba(1, 66, 252, 0) 55%), radial-gradient(circle at 86% 84%, rgba(252, 105, 255, 0.45) 0%, rgba(252, 105, 255, 0) 55%), linear-gradient(150deg, rgb(2, 11, 61) 0%, rgb(1, 14, 87) 48%, rgb(2, 7, 38) 100%)"
+    },
+    {
+      "name": "Marquesina animada activa",
+      "pass": true,
+      "detail": {
+        "name": "marquee-up",
+        "state": "running"
+      }
+    },
+    {
+      "name": "La marquesina se mueve realmente",
+      "pass": true,
+      "detail": {
+        "before": "matrix(1, 0, 0, 1, 0, -14.6672)",
+        "after": "matrix(1, 0, 0, 1, 0, -29.8894)"
+      }
+    },
+    {
+      "name": "Sin botón de pausa/play",
+      "pass": true
+    },
+    {
+      "name": "Al pasar el mouse por el muro se pausa",
+      "pass": true,
+      "detail": "paused"
+    },
+    {
+      "name": "La pausa por hover mantiene la posición",
+      "pass": true
+    },
+    {
+      "name": "Al salir del muro se reanuda solo",
+      "pass": true,
+      "detail": "running"
+    },
+    {
+      "name": "Muro visible en login claro",
+      "pass": true,
+      "detail": [
+        624,
+        12,
+        644,
+        1000
+      ]
+    },
+    {
+      "name": "Logos iguales también en tema claro",
+      "pass": true,
+      "detail": [
+        {
+          "kind": "tarjeta",
+          "width": 216,
+          "height": 72,
+          "natural": [
+            600,
+            200
+          ]
+        },
+        {
+          "kind": "panel",
+          "width": 216,
+          "height": 72,
+          "natural": [
+            600,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Claro conserva etiqueta y no muestra ficticio",
+      "pass": true
+    },
+    {
+      "name": "prefers-reduced-motion pausa la animación",
+      "pass": true,
+      "detail": {
+        "state": "paused"
+      }
+    },
+    {
+      "name": "Al quitar movimiento reducido vuelve a animarse",
+      "pass": true,
+      "detail": "running"
+    },
+    {
+      "name": "A 1024 el muro usa una columna y cabe sin scroll",
+      "pass": true,
+      "detail": {
+        "secondary": "none",
+        "viewport": [
+          1024,
+          768
+        ],
+        "overflowX": false,
+        "overflowY": false
+      }
+    },
+    {
+      "name": "Logos siguen iguales a 1024",
+      "pass": true,
+      "detail": [
+        {
+          "kind": "tarjeta",
+          "width": 216,
+          "height": 72,
+          "natural": [
+            600,
+            200
+          ]
+        },
+        {
+          "kind": "panel",
+          "width": 216,
+          "height": 72,
+          "natural": [
+            600,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sin errores de consola",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "captures": [
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\12-login-oscuro-muro.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\13-login-oscuro-muro-hover.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\14-login-claro-muro.png",
+    "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\15-login-muro-1024.png"
+  ],
+  "dark": {
+    "title": "SocialMKT Login",
+    "language": null,
+    "examplesLabel": true,
+    "noFicticio": true,
+    "visibleCards": 14,
+    "examples": 10,
+    "features": 4,
+    "featureTitles": [
+      "Calendario unificado | Semana y mes en una vista.",
+      "Programación por canal | Elige dónde y cuándo se publica.",
+      "Borradores con IA | Ideas y texto para arrancar.",
+      "Analíticas | Revisa qué contenido funciona mejor."
+    ],
+    "names": [
+      "Valentina R.",
+      "Andrés M.",
+      "Camila P.",
+      "Daniel G.",
+      "Lucía T.",
+      "Ricardo A.",
+      "Mariana S.",
+      "Felipe C.",
+      "Laura V.",
+      "Santiago B."
+    ],
+    "avatars": [
+      {
+        "file": "valentina.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "andres.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "camila.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "daniel.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "lucia.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "ricardo.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "mariana.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "felipe.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "laura.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "santiago.png",
+        "naturalWidth": 128
+      }
+    ],
+    "logoRects": [
+      {
+        "kind": "tarjeta",
+        "width": 216,
+        "height": 72,
+        "natural": [
+          600,
+          200
+        ]
+      },
+      {
+        "kind": "panel",
+        "width": 216,
+        "height": 72,
+        "natural": [
+          600,
+          200
+        ]
+      }
+    ],
+    "proof": [
+      624,
+      12,
+      644,
+      1000
+    ],
+    "marquee": [
+      656,
+      261,
+      580,
+      727
+    ],
+    "label": [
+      656,
+      222,
+      121,
+      25
+    ],
+    "secondaryDisplay": "block",
+    "motionButtons": [],
+    "animationName": "marquee-up",
+    "animationPlayState": "running",
+    "transform": "matrix(1, 0, 0, 1, 0, -14.3926)",
+    "showcaseBg": "radial-gradient(circle at 16% 16%, rgba(1, 66, 252, 0.9) 0%, rgba(1, 66, 252, 0) 55%), radial-gradient(circle at 86% 84%, rgba(252, 105, 255, 0.45) 0%, rgba(252, 105, 255, 0) 55%), linear-gradient(150deg, rgb(2, 11, 61) 0%, rgb(1, 14, 87) 48%, rgb(2, 7, 38) 100%)",
+    "viewport": [
+      1280,
+      1024
+    ],
+    "scrollHeight": 1024,
+    "bodyScrollHeight": 1024,
+    "leftCard": null,
+    "overflowX": false,
+    "overflowY": false
+  },
+  "light": {
+    "title": "SocialMKT Login",
+    "language": null,
+    "examplesLabel": true,
+    "noFicticio": true,
+    "visibleCards": 14,
+    "examples": 10,
+    "features": 4,
+    "featureTitles": [
+      "Calendario unificado | Semana y mes en una vista.",
+      "Programación por canal | Elige dónde y cuándo se publica.",
+      "Borradores con IA | Ideas y texto para arrancar.",
+      "Analíticas | Revisa qué contenido funciona mejor."
+    ],
+    "names": [
+      "Valentina R.",
+      "Andrés M.",
+      "Camila P.",
+      "Daniel G.",
+      "Lucía T.",
+      "Ricardo A.",
+      "Mariana S.",
+      "Felipe C.",
+      "Laura V.",
+      "Santiago B."
+    ],
+    "avatars": [
+      {
+        "file": "valentina.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "andres.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "camila.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "daniel.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "lucia.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "ricardo.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "mariana.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "felipe.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "laura.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "santiago.png",
+        "naturalWidth": 128
+      }
+    ],
+    "logoRects": [
+      {
+        "kind": "tarjeta",
+        "width": 216,
+        "height": 72,
+        "natural": [
+          600,
+          200
+        ]
+      },
+      {
+        "kind": "panel",
+        "width": 216,
+        "height": 72,
+        "natural": [
+          600,
+          200
+        ]
+      }
+    ],
+    "proof": [
+      624,
+      12,
+      644,
+      1000
+    ],
+    "marquee": [
+      656,
+      261,
+      580,
+      727
+    ],
+    "label": [
+      656,
+      222,
+      121,
+      25
+    ],
+    "secondaryDisplay": "block",
+    "motionButtons": [],
+    "animationName": "marquee-up",
+    "animationPlayState": "running",
+    "transform": "matrix(1, 0, 0, 1, 0, -36.8096)",
+    "showcaseBg": "radial-gradient(circle at 16% 16%, rgba(1, 66, 252, 0.9) 0%, rgba(1, 66, 252, 0) 55%), radial-gradient(circle at 86% 84%, rgba(252, 105, 255, 0.45) 0%, rgba(252, 105, 255, 0) 55%), linear-gradient(150deg, rgb(2, 11, 61) 0%, rgb(1, 14, 87) 48%, rgb(2, 7, 38) 100%)",
+    "viewport": [
+      1280,
+      1024
+    ],
+    "scrollHeight": 1024,
+    "bodyScrollHeight": 1024,
+    "leftCard": null,
+    "overflowX": false,
+    "overflowY": false
+  },
+  "reduced": {
+    "title": "SocialMKT Login",
+    "language": null,
+    "examplesLabel": true,
+    "noFicticio": true,
+    "visibleCards": 14,
+    "examples": 10,
+    "features": 4,
+    "featureTitles": [
+      "Calendario unificado | Semana y mes en una vista.",
+      "Programación por canal | Elige dónde y cuándo se publica.",
+      "Borradores con IA | Ideas y texto para arrancar.",
+      "Analíticas | Revisa qué contenido funciona mejor."
+    ],
+    "names": [
+      "Valentina R.",
+      "Andrés M.",
+      "Camila P.",
+      "Daniel G.",
+      "Lucía T.",
+      "Ricardo A.",
+      "Mariana S.",
+      "Felipe C.",
+      "Laura V.",
+      "Santiago B."
+    ],
+    "avatars": [
+      {
+        "file": "valentina.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "andres.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "camila.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "daniel.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "lucia.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "ricardo.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "mariana.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "felipe.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "laura.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "santiago.png",
+        "naturalWidth": 128
+      }
+    ],
+    "logoRects": [
+      {
+        "kind": "tarjeta",
+        "width": 216,
+        "height": 72,
+        "natural": [
+          600,
+          200
+        ]
+      },
+      {
+        "kind": "panel",
+        "width": 216,
+        "height": 72,
+        "natural": [
+          600,
+          200
+        ]
+      }
+    ],
+    "proof": [
+      624,
+      12,
+      644,
+      1000
+    ],
+    "marquee": [
+      656,
+      261,
+      580,
+      727
+    ],
+    "label": [
+      656,
+      222,
+      121,
+      25
+    ],
+    "secondaryDisplay": "block",
+    "motionButtons": [],
+    "animationName": "marquee-up",
+    "animationPlayState": "paused",
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "showcaseBg": "radial-gradient(circle at 16% 16%, rgba(1, 66, 252, 0.9) 0%, rgba(1, 66, 252, 0) 55%), radial-gradient(circle at 86% 84%, rgba(252, 105, 255, 0.45) 0%, rgba(252, 105, 255, 0) 55%), linear-gradient(150deg, rgb(2, 11, 61) 0%, rgb(1, 14, 87) 48%, rgb(2, 7, 38) 100%)",
+    "viewport": [
+      1280,
+      1024
+    ],
+    "scrollHeight": 1024,
+    "bodyScrollHeight": 1024,
+    "leftCard": null,
+    "overflowX": false,
+    "overflowY": false
+  },
+  "small": {
+    "title": "SocialMKT Login",
+    "language": null,
+    "examplesLabel": true,
+    "noFicticio": true,
+    "visibleCards": 14,
+    "examples": 10,
+    "features": 4,
+    "featureTitles": [
+      "Calendario unificado | Semana y mes en una vista.",
+      "Programación por canal | Elige dónde y cuándo se publica.",
+      "Borradores con IAIdeas y texto para arrancar.",
+      "AnalíticasRevisa qué contenido funciona mejor."
+    ],
+    "names": [
+      "Valentina R.",
+      "Andrés M.",
+      "Camila P.",
+      "Daniel G.",
+      "Lucía T.",
+      "Ricardo A.",
+      "Mariana S.",
+      "Felipe C.",
+      "Laura V.",
+      "Santiago B."
+    ],
+    "avatars": [
+      {
+        "file": "valentina.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "andres.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "camila.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "daniel.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "lucia.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "ricardo.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "mariana.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "felipe.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "laura.png",
+        "naturalWidth": 128
+      },
+      {
+        "file": "santiago.png",
+        "naturalWidth": 128
+      }
+    ],
+    "logoRects": [
+      {
+        "kind": "tarjeta",
+        "width": 216,
+        "height": 72,
+        "natural": [
+          600,
+          200
+        ]
+      },
+      {
+        "kind": "panel",
+        "width": 216,
+        "height": 72,
+        "natural": [
+          600,
+          200
+        ]
+      }
+    ],
+    "proof": [
+      624,
+      12,
+      388,
+      744
+    ],
+    "marquee": [
+      648,
+      268,
+      340,
+      464
+    ],
+    "label": [
+      648,
+      229,
+      121,
+      25
+    ],
+    "secondaryDisplay": "none",
+    "motionButtons": [],
+    "animationName": "marquee-up",
+    "animationPlayState": "running",
+    "transform": "matrix(1, 0, 0, 1, 0, -33.9403)",
+    "showcaseBg": "radial-gradient(circle at 16% 16%, rgba(1, 66, 252, 0.9) 0%, rgba(1, 66, 252, 0) 55%), radial-gradient(circle at 86% 84%, rgba(252, 105, 255, 0.45) 0%, rgba(252, 105, 255, 0) 55%), linear-gradient(150deg, rgb(2, 11, 61) 0%, rgb(1, 14, 87) 48%, rgb(2, 7, 38) 100%)",
+    "viewport": [
+      1024,
+      768
+    ],
+    "scrollHeight": 768,
+    "bodyScrollHeight": 768,
+    "leftCard": null,
+    "overflowX": false,
+    "overflowY": false
+  },
+  "consoleErrors": [],
+  "failures": []
+}

@@ -1195,5 +1195,17 @@
   "theme_light": "Light",
   "theme_dark": "Dark",
   "theme_system": "System",
-  "theme_system_hint": "Follows your system appearance"
+  "theme_system_hint": "Follows your system appearance",
+  "socialmkt_proof_region": "SocialMKT example use cases and capabilities",
+  "socialmkt_proof_title": "Your content, in order.",
+  "socialmkt_proof_subtitle": "Organize, schedule and analyze what you publish from one place.",
+  "socialmkt_proof_examples": "Example use cases",
+  "socialmkt_proof_feature_calendar": "Unified calendar",
+  "socialmkt_proof_feature_calendar_desc": "Week and month at a glance.",
+  "socialmkt_proof_feature_schedule": "Per-channel scheduling",
+  "socialmkt_proof_feature_schedule_desc": "Choose where and when it goes live.",
+  "socialmkt_proof_feature_ai": "AI drafts",
+  "socialmkt_proof_feature_ai_desc": "Ideas and copy to get started.",
+  "socialmkt_proof_feature_analytics": "Analytics",
+  "socialmkt_proof_feature_analytics_desc": "See which content works best."
 }
