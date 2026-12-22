@@ -13,8 +13,8 @@ import {
   isTimezone,
 } from '@gitroom/frontend/components/layout/set.timezone';
 const dateMetrics = [
-  { label: 'AM:PM', value: 'US' },
-  { label: '24 hours', value: 'GLOBAL' },
+  { labelKey: 'date_metrics_ampm', fallback: '12-hour (AM/PM)', value: 'US' },
+  { labelKey: 'date_metrics_24h', fallback: '24-hour', value: 'GLOBAL' },
 ];
 
 // the list has names that aren't IANA timezones (Europe/Zaporizhzhia)
@@ -57,20 +57,24 @@ const MetricComponent = () => {
     []
   );
   return (
-    <div className="my-[16px] mt-[16px] bg-sixth border-fifth border rounded-[4px] p-[24px] flex flex-col gap-[24px]">
-      <div className="mt-[4px]">Date Metrics</div>
+    <div className="my-[16px] mt-[16px] rounded-[12px] border border-newTableBorder bg-newTableHeader p-[20px] flex flex-col gap-[24px]">
+      <div className="text-[16px] font-[600] leading-[1.4]">
+        {t('date_metrics', 'Date format')}
+      </div>
       <Select name="metric" disableForm={true} label="" onChange={changeMetric} value={currentMetric ? 'US' : 'GLOBAL'}>
         {dateMetrics.map((metric) => (
           <option
             key={metric.value}
             value={metric.value}
           >
-            {metric.label}
+            {t(metric.labelKey, metric.fallback)}
           </option>
         ))}
       </Select>
 
-      <div className="mt-[4px]">{t('timezone', 'Timezone')}</div>
+      <div className="text-[16px] font-[600] leading-[1.4]">
+        {t('timezone', 'Timezone')}
+      </div>
       <Select
         name="timezone"
         disableForm={true}

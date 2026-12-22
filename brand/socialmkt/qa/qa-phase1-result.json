@@ -1,0 +1,429 @@
+{
+  "checks": [
+    {
+      "name": "Riel: todas las etiquetas caben sin truncarse",
+      "pass": true,
+      "detail": [
+        {
+          "label": "Calendario",
+          "fontSize": "9px",
+          "fontWeight": "600",
+          "scrollWidth": 64,
+          "clientWidth": 64,
+          "truncated": false
+        },
+        {
+          "label": "Agent",
+          "fontSize": "9px",
+          "fontWeight": "600",
+          "scrollWidth": 64,
+          "clientWidth": 64,
+          "truncated": false
+        },
+        {
+          "label": "Analíticas",
+          "fontSize": "9px",
+          "fontWeight": "600",
+          "scrollWidth": 64,
+          "clientWidth": 64,
+          "truncated": false
+        },
+        {
+          "label": "Medios",
+          "fontSize": "9px",
+          "fontWeight": "600",
+          "scrollWidth": 64,
+          "clientWidth": 64,
+          "truncated": false
+        },
+        {
+          "label": "Configuración",
+          "fontSize": "9px",
+          "fontWeight": "600",
+          "scrollWidth": 64,
+          "clientWidth": 64,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "name": "Riel: etiquetas visibles a 9px/600",
+      "pass": true
+    },
+    {
+      "name": "Título contextual Canales: 18px/600",
+      "pass": true,
+      "detail": {
+        "text": "Canales",
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "color": "rgb(1, 14, 87)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(1, 14, 87)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 196,
+        "height": 27,
+        "scrollWidth": 196,
+        "clientWidth": 196
+      }
+    },
+    {
+      "name": "Botón Agregar canal: 14px/600",
+      "pass": true,
+      "detail": {
+        "text": "Agregar canal",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "rgb(1, 14, 87)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(1, 14, 87)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 93,
+        "height": 21,
+        "scrollWidth": 93,
+        "clientWidth": 93
+      }
+    },
+    {
+      "name": "Botón Crear publicación: 14px/600",
+      "pass": true,
+      "detail": {
+        "text": "Crear publicación",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "rgb(254, 254, 254)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(254, 254, 254)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 158,
+        "height": 21,
+        "scrollWidth": 158,
+        "clientWidth": 158
+      }
+    },
+    {
+      "name": "Título de página se mantiene en 24px/600",
+      "pass": true,
+      "detail": {
+        "text": "Calendario",
+        "fontSize": "24px",
+        "fontWeight": "600",
+        "color": "rgb(1, 14, 87)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(1, 14, 87)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 127,
+        "height": 36,
+        "scrollWidth": 127,
+        "clientWidth": 127
+      }
+    },
+    {
+      "name": "Analíticas light: nuevo empty state traducido",
+      "pass": true,
+      "detail": {
+        "title": true,
+        "desc": true,
+        "old": false,
+        "pageTitle": "SocialMKT Analytics"
+      }
+    },
+    {
+      "name": "Analíticas light: CTA primaria azul 14px/600",
+      "pass": true,
+      "detail": {
+        "text": "Reconectar canal",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "rgb(254, 254, 254)",
+        "background": "rgb(1, 66, 252)",
+        "borderColor": "rgb(254, 254, 254)",
+        "borderRadius": "8px",
+        "padding": "0px 16px",
+        "width": 172,
+        "height": 36,
+        "scrollWidth": 172,
+        "clientWidth": 172
+      }
+    },
+    {
+      "name": "Analíticas light: icono usa token adaptativo",
+      "pass": true,
+      "detail": {
+        "text": "",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(1, 66, 252)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(1, 66, 252)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 24,
+        "height": 24,
+        "scrollWidth": 24,
+        "clientWidth": 24
+      }
+    },
+    {
+      "name": "Analíticas dark: nuevo empty state traducido",
+      "pass": true,
+      "detail": {
+        "title": true,
+        "desc": true,
+        "old": false,
+        "pageTitle": "SocialMKT Analytics"
+      }
+    },
+    {
+      "name": "Analíticas dark: CTA primaria azul 14px/600",
+      "pass": true,
+      "detail": {
+        "text": "Reconectar canal",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "rgb(254, 254, 254)",
+        "background": "rgb(1, 66, 252)",
+        "borderColor": "rgb(254, 254, 254)",
+        "borderRadius": "8px",
+        "padding": "0px 16px",
+        "width": 172,
+        "height": 36,
+        "scrollWidth": 172,
+        "clientWidth": 172
+      }
+    },
+    {
+      "name": "Analíticas dark: icono usa token adaptativo",
+      "pass": true,
+      "detail": {
+        "text": "",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(45, 251, 183)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(45, 251, 183)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 24,
+        "height": 24,
+        "scrollWidth": 24,
+        "clientWidth": 24
+      }
+    },
+    {
+      "name": "Ajustes: sin rótulos ingleses detectados",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Ajustes: título de sección 18px/600",
+      "pass": true,
+      "detail": {
+        "text": "Configuración global",
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "color": "rgb(1, 14, 87)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(1, 14, 87)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 867,
+        "height": 27,
+        "scrollWidth": 867,
+        "clientWidth": 867
+      }
+    },
+    {
+      "name": "Ajustes: panel Notificaciones con radio 12 y padding 20",
+      "pass": true,
+      "detail": {
+        "text": "Notificaciones por correo\nPublicaciones exitosas\nRecibe un correo cuando una publicación s",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(1, 14, 87)",
+        "background": "rgb(244, 246, 250)",
+        "borderColor": "rgb(226, 231, 240)",
+        "borderRadius": "12px",
+        "padding": "20px",
+        "width": 867,
+        "height": 339,
+        "scrollWidth": 865,
+        "clientWidth": 865
+      }
+    },
+    {
+      "name": "Ajustes: título de panel 16px/600",
+      "pass": true,
+      "detail": {
+        "text": "Notificaciones por correo",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "color": "rgb(1, 14, 87)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(1, 14, 87)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 825,
+        "height": 22,
+        "scrollWidth": 825,
+        "clientWidth": 825
+      }
+    },
+    {
+      "name": "Ajustes: switch encendido usa azul primario",
+      "pass": true,
+      "detail": {
+        "text": "",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "color": "rgb(254, 254, 254)",
+        "background": "rgb(1, 66, 252)",
+        "borderColor": "rgb(226, 231, 240)",
+        "borderRadius": "100px",
+        "padding": "4px",
+        "width": 57,
+        "height": 34,
+        "scrollWidth": 55,
+        "clientWidth": 55
+      }
+    },
+    {
+      "name": "Medios: usa icono oficial SocialMKT cargado a 96×96",
+      "pass": true,
+      "detail": {
+        "found": true,
+        "count": 2,
+        "src": "/brand/socialmkt/socialmkt-icono.png",
+        "natural": [
+          128,
+          128
+        ],
+        "rendered": [
+          96,
+          96
+        ],
+        "es": true,
+        "drag": true,
+        "old": false
+      }
+    },
+    {
+      "name": "Medios: empty state en español",
+      "pass": true,
+      "detail": {
+        "found": true,
+        "count": 2,
+        "src": "/brand/socialmkt/socialmkt-icono.png",
+        "natural": [
+          128,
+          128
+        ],
+        "rendered": [
+          96,
+          96
+        ],
+        "es": true,
+        "drag": true,
+        "old": false
+      }
+    },
+    {
+      "name": "Medios: botón Subir 14px/600",
+      "pass": true,
+      "detail": {
+        "text": "Subir",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "rgb(1, 14, 87)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(1, 14, 87)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 0,
+        "height": 0,
+        "scrollWidth": 0,
+        "clientWidth": 0
+      }
+    },
+    {
+      "name": "Agent: placeholder en español",
+      "pass": true,
+      "detail": {
+        "placeholder": "Escribe un mensaje…",
+        "old": false
+      }
+    },
+    {
+      "name": "Agent: CTA Iniciar un nuevo chat 14px/600",
+      "pass": true,
+      "detail": {
+        "text": "Iniciar un nuevo chat",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "color": "rgb(254, 254, 254)",
+        "background": "rgba(0, 0, 0, 0)",
+        "borderColor": "rgb(254, 254, 254)",
+        "borderRadius": "0px",
+        "padding": "0px",
+        "width": 158,
+        "height": 21,
+        "scrollWidth": 158,
+        "clientWidth": 158
+      }
+    },
+    {
+      "name": "Sin errores de consola en las vistas comprobadas",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "results": [],
+  "labels": [
+    {
+      "label": "Calendario",
+      "fontSize": "9px",
+      "fontWeight": "600",
+      "scrollWidth": 64,
+      "clientWidth": 64,
+      "truncated": false
+    },
+    {
+      "label": "Agent",
+      "fontSize": "9px",
+      "fontWeight": "600",
+      "scrollWidth": 64,
+      "clientWidth": 64,
+      "truncated": false
+    },
+    {
+      "label": "Analíticas",
+      "fontSize": "9px",
+      "fontWeight": "600",
+      "scrollWidth": 64,
+      "clientWidth": 64,
+      "truncated": false
+    },
+    {
+      "label": "Medios",
+      "fontSize": "9px",
+      "fontWeight": "600",
+      "scrollWidth": 64,
+      "clientWidth": 64,
+      "truncated": false
+    },
+    {
+      "label": "Configuración",
+      "fontSize": "9px",
+      "fontWeight": "600",
+      "scrollWidth": 64,
+      "clientWidth": 64,
+      "truncated": false
+    }
+  ],
+  "consoleErrors": [],
+  "failures": []
+}

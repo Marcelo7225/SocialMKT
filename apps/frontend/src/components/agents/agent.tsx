@@ -116,7 +116,7 @@ export const AgentList: FC<{ onChange: (arr: any[]) => void }> = ({
     >
       <div className="absolute top-0 start-0 w-full h-full p-[20px] mobile:p-[12px] mobile:static mobile:h-auto overflow-auto scrollbar scrollbar-thumb-fifth scrollbar-track-newBgColor">
         <div className="flex items-center mobile:hidden">
-          <h2 className="group-[.sidebar]:hidden flex-1 text-[20px] font-[500] mb-[15px]">
+          <h2 className="group-[.sidebar]:hidden flex-1 text-[18px] font-[600] mb-[15px]">
             {t('select_channels', 'Select Channels')}
           </h2>
           <div
@@ -282,7 +282,7 @@ const Threads: FC = () => {
                 strokeLinejoin="round"
               />
             </svg>
-            <div className="flex-1 text-start text-[16px] group-[.sidebar]:hidden">
+            <div className="flex-1 text-start text-[14px] font-[600] group-[.sidebar]:hidden">
               {t('start_a_new_chat', 'Start a new chat')}
             </div>
           </Link>

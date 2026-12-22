@@ -38,8 +38,8 @@ const EmptyState: FC<{ onRefresh: () => void }> = ({ onRefresh }) => {
   const t = useT();
 
   return (
-    <div className="flex flex-col items-center justify-center py-[48px] px-[24px] bg-newTableHeader border border-newTableBorder rounded-[12px]">
-      <div className="w-[48px] h-[48px] mb-[16px] rounded-full bg-[#612bd3]/10 flex items-center justify-center">
+    <div className="flex flex-col items-center justify-center rounded-[12px] border border-newTableBorder bg-newTableHeader px-[24px] py-[40px] text-center">
+      <div className="w-[48px] h-[48px] mb-[14px] rounded-full bg-[#0142FC]/10 flex items-center justify-center">
         <svg
           width="24"
           height="24"
@@ -47,21 +47,25 @@ const EmptyState: FC<{ onRefresh: () => void }> = ({ onRefresh }) => {
           fill="none"
           stroke="currentColor"
           strokeWidth="2"
-          className="text-[#612bd3]"
+          className="text-newTableTextFocused"
         >
           <path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
           <path d="M12 8v4l2 2" />
         </svg>
       </div>
-      <p className="text-[15px] text-newTableText text-center mb-[12px]">
+      <div className="text-[18px] font-[600] leading-[1.35]">
+        {t('analytics_empty_title', 'No analytics for this channel yet')}
+      </div>
+      <p className="mt-[6px] mb-[18px] max-w-[460px] text-[14px] leading-[1.5] text-newTableText">
         {t(
-          'no_analytics_to_show_for_this_channel',
-          'No analytics to show for this channel. If you expected to see data, try reconnecting the channel.'
+          'analytics_empty_description',
+          'If you expected to see data, try reconnecting the channel.'
         )}
       </p>
       <button
+        type="button"
         onClick={onRefresh}
-        className="inline-flex items-center gap-[6px] px-[16px] py-[8px] text-[14px] font-medium text-white bg-[#612bd3] hover:bg-[#5023b8] rounded-[8px] transition-colors"
+        className="inline-flex h-[36px] items-center justify-center gap-[6px] rounded-[8px] bg-btnPrimary px-[16px] text-[14px] font-[600] text-white transition-colors hover:bg-[#0135CC]"
       >
         <svg
           width="16"

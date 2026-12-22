@@ -107,7 +107,7 @@ const EmailNotificationsComponent = () => {
 
   if (isLoading) {
     return (
-      <div className="my-[16px] mt-[16px] bg-sixth border-fifth border rounded-[4px] p-[24px]">
+      <div className="my-[16px] mt-[16px] rounded-[12px] border border-newTableBorder bg-newTableHeader p-[20px]">
         <div className="animate-pulse">
           {t('loading', 'Loading...')}
         </div>
@@ -116,8 +116,8 @@ const EmailNotificationsComponent = () => {
   }
 
   return (
-    <div className="my-[16px] mt-[16px] bg-sixth border-fifth border rounded-[4px] p-[24px] flex flex-col gap-[24px]">
-      <div className="mt-[4px]">
+    <div className="my-[16px] mt-[16px] rounded-[12px] border border-newTableBorder bg-newTableHeader p-[20px] flex flex-col gap-[24px]">
+      <div className="text-[16px] font-[600] leading-[1.4]">
         {t('email_notifications', 'Email Notifications')}
       </div>
       <div className="flex items-center justify-between">
@@ -125,7 +125,7 @@ const EmailNotificationsComponent = () => {
           <div className="text-[14px]">
             {t('success_emails', 'Success Emails')}
           </div>
-          <div className="text-[12px] text-customColor18">
+          <div className="text-[13px] leading-[1.45] text-newTableText">
             {t(
               'success_emails_description',
               'Receive email notifications when posts are published successfully'
@@ -143,7 +143,7 @@ const EmailNotificationsComponent = () => {
           <div className="text-[14px]">
             {t('failure_emails', 'Failure Emails')}
           </div>
-          <div className="text-[12px] text-customColor18">
+          <div className="text-[13px] leading-[1.45] text-newTableText">
             {t(
               'failure_emails_description',
               'Receive email notifications when posts fail to publish'
@@ -161,7 +161,7 @@ const EmailNotificationsComponent = () => {
           <div className="text-[14px]">
             {t('streak_emails', 'Streak Reminder Emails')}
           </div>
-          <div className="text-[12px] text-customColor18">
+          <div className="text-[13px] leading-[1.45] text-newTableText">
             {t(
               'streak_emails_description',
               'Receive email reminders when your posting streak is about to end'
@@ -179,7 +179,7 @@ const EmailNotificationsComponent = () => {
           <div className="text-[14px]">
             {t('info_emails', 'Channel Status Emails')}
           </div>
-          <div className="text-[12px] text-customColor18">
+          <div className="text-[13px] leading-[1.45] text-newTableText">
             {t(
               'info_emails_description',
               'Receive email notifications when a channel needs to be reconnected or is disabled, including for each post that could not be published because of it'

@@ -155,7 +155,7 @@ export const PlatformAnalytics = () => {
       >
         <div className="flex gap-[12px] flex-col">
           <div className="flex items-center mobile:hidden">
-            <h2 className="group-[.sidebar]:hidden flex-1 text-[20px] font-[500]">
+            <h2 className="group-[.sidebar]:hidden flex-1 text-[18px] font-[600]">
               {t('channels')}
             </h2>
             <div

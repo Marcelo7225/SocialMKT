@@ -54,6 +54,9 @@ export const AnalyticsChart: FC<{
     const dark = mode === 'dark';
     const text = dark ? '#999999' : '#777b7f';
     const grid = dark ? '#2b2b2b' : '#e7e9eb';
+    const accent = dark ? '#2DFBB7' : '#0142FC';
+    const accentFill = dark ? 'rgba(45, 251, 183, 0.15)' : 'rgba(1, 66, 252, 0.15)';
+    const accentFillEnd = dark ? 'rgba(45, 251, 183, 0)' : 'rgba(1, 66, 252, 0)';
 
     const chart = new DrawChart(ref.current, {
       type: 'line',
@@ -63,7 +66,7 @@ export const AnalyticsChart: FC<{
           {
             label: metric.label,
             data: points.map((point) => point.value),
-            borderColor: '#612bd3',
+            borderColor: accent,
             borderWidth: 2,
             // the fill fades over the chart area, known once the chart is laid out
             backgroundColor(context) {
@@ -77,15 +80,15 @@ export const AnalyticsChart: FC<{
                 0,
                 chartArea.bottom
               );
-              gradient.addColorStop(0, 'rgba(97, 43, 211, 0.15)');
-              gradient.addColorStop(1, 'rgba(97, 43, 211, 0)');
+              gradient.addColorStop(0, accentFill);
+              gradient.addColorStop(1, accentFillEnd);
               return gradient;
             },
             fill: true,
             tension: 0.3,
             pointRadius: 0,
             pointHoverRadius: 4,
-            pointHoverBackgroundColor: '#612bd3',
+            pointHoverBackgroundColor: accent,
             pointHoverBorderColor: dark ? '#1e1d1d' : '#ffffff',
             pointHoverBorderWidth: 2,
           },

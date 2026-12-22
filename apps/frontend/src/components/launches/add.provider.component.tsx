@@ -67,7 +67,7 @@ export const AddProviderButton: FC<{
             />
           </svg>
         </div>
-        <div className="text-start text-[14px] group-[.sidebar]:hidden">
+        <div className="text-start text-[14px] font-[600] group-[.sidebar]:hidden">
           {t('add_channel', 'Add Channel')}
         </div>
       </button>
