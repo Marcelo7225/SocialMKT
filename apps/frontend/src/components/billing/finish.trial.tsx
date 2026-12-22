@@ -119,7 +119,10 @@ export const FinishTrial: FC<{ close: () => void }> = (props) => {
                 {finished && (
                   <div className="flex flex-col">
                     <div>
-                      Your trial has ended and your plan's first payment was charged.
+                      {t(
+                        'trial_ended_first_payment',
+                        "Your trial has ended and your plan's first payment was charged."
+                      )}
                     </div>
                     <div className="flex gap-[10px] mt-[20px]">
                       {closeButton}

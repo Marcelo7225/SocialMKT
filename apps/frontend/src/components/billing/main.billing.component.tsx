@@ -400,13 +400,18 @@ const Accept: FC<{ resolve: (res: boolean) => void }> = ({ resolve }) => {
     });
 
     resolve(true);
-    toaster.show('50% discount applied successfully');
+    toaster.show(
+      t('billing_discount_applied', '50% discount applied successfully')
+    );
   }, []);
 
   return (
     <div>
       <div className="mb-[20px]">
-        Would you accept 50% discount for 3 months instead? 🙏🏻
+        {t(
+          'billing_discount_question',
+          'Would you accept 50% discount for 3 months instead? 🙏🏻'
+        )}
       </div>
       <div className="mb-[20px] text-[14px] text-textItemBlur">
         {t(
@@ -416,10 +421,13 @@ const Accept: FC<{ resolve: (res: boolean) => void }> = ({ resolve }) => {
       </div>
       <div className="flex gap-[10px]">
         <Button loading={loading} onClick={apply}>
-          Apply 50% discount for 3 months
+          {t(
+            'billing_discount_apply',
+            'Apply 50% discount for 3 months'
+          )}
         </Button>
         <Button onClick={() => resolve(false)} className="!bg-red-800">
-          Cancel my subscription
+          {t('cancel_my_subscription', 'Cancel my subscription')}
         </Button>
       </div>
     </div>

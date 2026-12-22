@@ -9,12 +9,14 @@ import React, {
   useCallback,
   useContext,
   useEffect,
+  useId,
   useMemo,
 } from 'react';
 import { Button } from '@gitroom/react/form/button';
 import { useHotkeys } from 'react-hotkeys-hook';
 import clsx from 'clsx';
 import { EventEmitter } from 'events';
+import { useT } from '@gitroom/react/translation/get.transation.service.client';
 
 interface OpenModalInterface {
   title?: any;
@@ -102,6 +104,8 @@ export const Component: FC<{
   isLast: boolean;
   modal: { id: string } & OpenModalInterface;
 }> = memo(({ isLast, modal, closeModal, zIndex }) => {
+  const t = useT();
+  const titleId = useId();
   const decision = useDecisionModal();
   const closeModalFunction = useCallback(async () => {
     if (modal.askClose) {
@@ -203,10 +207,14 @@ export const Component: FC<{
             )}
           >
             <div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby={modal.title ? titleId : undefined}
               className={clsx(
                 !modal.removeLayout &&
                   'gap-[40px] p-[32px] mobile:gap-[24px] mobile:p-[16px]',
-                'bg-newBgColorInner mx-auto flex flex-col w-fit rounded-[24px] mobile:rounded-[16px] relative mobile:!max-w-full',
+                'relative mx-auto flex w-fit flex-col rounded-[20px] bg-newBgColorInner shadow-[0_24px_80px_-24px_rgba(1,14,87,0.35)] mobile:rounded-[16px] mobile:!max-w-full',
+                !modal.destructive && 'border border-newTableBorder',
                 modal.destructive && 'border-2 border-red-700',
                 modal.size ? '' : 'min-w-[600px] mobile:min-w-0 mobile:w-full',
                 modal.fullScreen && 'h-full'
@@ -221,14 +229,15 @@ export const Component: FC<{
               onClick={(e) => e.stopPropagation()}
             >
               <div className="flex items-center">
-                <div className="text-[24px] mobile:text-[20px] mobile:pe-[28px] font-[600] flex-1">
+                <div id={titleId} className="flex-1 text-[20px] font-[600] leading-[1.3] mobile:pe-[28px] mobile:text-[18px]">
                   {modal.title}
                 </div>
                 {typeof modal.withCloseButton === 'undefined' ||
                 modal.withCloseButton ? (
                   <div className="cursor-pointer">
                     <button
-                      className="outline-none absolute end-[20px] top-[20px] mobile:end-[12px] mobile:top-[12px] mantine-UnstyledButton-root mantine-ActionIcon-root hover:bg-tableBorder cursor-pointer mantine-Modal-close mantine-1dcetaa"
+                      aria-label={t('close', 'Close')}
+                      className="absolute end-[16px] top-[16px] flex h-[32px] w-[32px] cursor-pointer items-center justify-center rounded-[10px] text-newTableText outline-none transition-colors hover:bg-boxHover hover:text-newTextColor focus-visible:ring-2 focus-visible:ring-btnPrimary mobile:end-[12px] mobile:top-[12px]"
                       type="button"
                       onClick={closeModalFunction}
                     >

@@ -82,7 +82,7 @@ export const CustomSelect: FC<{
   return (
     <div className={clsx('flex flex-col gap-[6px] relative', className)}>
       {!!label && (
-        <div className={`text-[14px]`}>
+        <div className="text-[13px] font-[600] leading-[1.4]">
           <TranslatedLabel
             label={label}
             translationKey={translationKey}
@@ -92,7 +92,7 @@ export const CustomSelect: FC<{
       )}
       <div
         className={clsx(
-          'bg-input h-[44px] border-fifth border rounded-[4px] text-inputText placeholder-inputText items-center justify-center flex'
+          'flex h-[44px] items-center justify-center rounded-[10px] border border-newTableBorder bg-newBgColorInner text-newTextColor transition-colors hover:border-newTableTextFocused'
         )}
         onClick={changeOpen}
       >
@@ -142,14 +142,14 @@ export const CustomSelect: FC<{
         <div
           className={clsx(
             label && !removeError && '-mt-[23px]',
-            'z-[100] absolute w-full top-[100%] start-0 flex items-center rounded-bl-[4px] rounded-br-[4px] flex-col bg-fifth gap-[1px] border-l border-r border-b border-fifth overflow-hidden'
+            'absolute start-0 top-[100%] z-[100] flex w-full flex-col items-center gap-[1px] overflow-hidden rounded-b-[10px] border-x border-b border-newTableBorder bg-newTableBorder'
           )}
         >
           {options.map((option) => (
             <div
               key={option.value}
               onClick={setOption(option)}
-              className="px-[16px] py-[8px] bg-input w-full flex gap-[8px] hover:bg-customColor3 select-none cursor-pointer"
+              className="flex w-full cursor-pointer select-none gap-[8px] bg-newBgColorInner px-[16px] py-[8px] hover:bg-boxHover"
             >
               {!!option.icon && (
                 <div className="flex justify-center items-center">

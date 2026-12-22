@@ -50,10 +50,10 @@ export const Checkbox = forwardRef<
         {...disableForm ? {} : form.register(props.name!)}
         onClick={changeStatus}
         className={clsx(
-          'cursor-pointer rounded-[4px] select-none w-[24px] h-[24px] shrink-0 justify-center items-center flex text-white',
+          'flex h-[24px] w-[24px] shrink-0 cursor-pointer select-none items-center justify-center rounded-[6px] text-white',
           variant === 'default' || !variant
-            ? 'bg-forth'
-            : 'border-customColor1 border-2 bg-customColor2',
+            ? 'bg-btnPrimary'
+            : 'border-2 border-newTableBorder bg-newBgColorInner',
           className
         )}
       >
@@ -75,7 +75,7 @@ export const Checkbox = forwardRef<
           </div>
         )}
       </div>
-      {!!label && <div>{label}</div>}
+      {!!label && <div className="text-[13px] font-[600] leading-[1.4] text-newTextColor">{label}</div>}
     </div>
   );
 });

@@ -119,12 +119,15 @@ export const FirstBillingComponent = () => {
 
   const showYouTube = () => {
     modals.openModal({
-      title: 'Grow Fast With SocialMKT (Play the video)',
+      title: t(
+        'grow_fast_with_socialmkt_video',
+        'Grow Fast With SocialMKT (Play the video)'
+      ),
       children: (
         <iframe
           className="h-full aspect-video min-w-[800px]"
           src="https://www.youtube.com/embed/BdsCVvEYgHU?si=vvhaZJ8I5oXXvVJS?autoplay=1"
-          title="SocialMKT Tutorial"
+          title={t('socialmkt_tutorial', 'SocialMKT Tutorial')}
           allow="autoplay"
           allowFullScreen
         />
@@ -173,7 +176,12 @@ export const FirstBillingComponent = () => {
         <div className="flex" onClick={showYouTube}>
           <div className="tablet:mb-[32px] cursor-pointer mt-[32px] flex gap-[10px] items-center underline hover:font-[700]">
             <PlatformIcon identifier="youtube" size={20} />
-            <div>See the power of SocialMKT (click here)</div>
+            <div>
+              {t(
+                'see_the_power_of_socialmkt',
+                'See the power of SocialMKT (click here)'
+              )}
+            </div>
           </div>
         </div>
 

@@ -17,16 +17,17 @@ export const AppsComponent: FC<{ canManageApps: boolean }> = ({
     <div className="flex flex-col gap-[20px]">
       <h3 className="text-[18px] font-[600]">{t('apps', 'Apps')}</h3>
       {canManageApps && (
-        <div className="flex gap-[6px]">
+        <div className="flex w-fit gap-[2px] rounded-[10px] border border-newTableBorder bg-newTableHeader p-[3px]">
           {(['apps', 'approved_apps'] as const).map((tab) => (
             <button
               key={tab}
               type="button"
+              aria-pressed={current === tab}
               className={clsx(
-                'cursor-pointer px-[20px] h-[44px] text-[15px] font-[600] rounded-[8px] transition-colors',
+                'h-[36px] cursor-pointer rounded-[7px] px-[16px] text-[13px] font-[500] transition-colors',
                 current === tab
-                  ? 'bg-[#0142FC] text-white'
-                  : 'bg-btnSimple text-customColor18 hover:bg-boxHover hover:text-textColor'
+                  ? 'bg-boxFocused font-[600] text-textItemFocused'
+                  : 'text-textItemBlur hover:bg-boxHover hover:text-newTextColor'
               )}
               onClick={() => setSubTab(tab)}
             >

@@ -1,0 +1,142 @@
+{
+  "checks": [
+    {
+      "name": "i18n: es y en sincronizadas (1549 claves)",
+      "pass": true,
+      "detail": {
+        "esKeys": 1549,
+        "enKeys": 1549,
+        "esOnly": 0,
+        "enOnly": 0,
+        "placeholderMismatches": []
+      }
+    },
+    {
+      "name": "i18n: placeholders equivalentes",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Modal: se abre «Agregar canal» como dialog accesible",
+      "pass": true,
+      "detail": {
+        "title": "Agregar canal",
+        "ariaModal": "true",
+        "radius": "20px",
+        "border": "rgb(226, 231, 240)",
+        "titleSize": "20px",
+        "titleWeight": "600",
+        "closeLabel": "Cerrar",
+        "closeSize": [
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "name": "Modal: título 20/600 y panel radio 20/borde semántico",
+      "pass": true,
+      "detail": {
+        "title": "Agregar canal",
+        "ariaModal": "true",
+        "radius": "20px",
+        "border": "rgb(226, 231, 240)",
+        "titleSize": "20px",
+        "titleWeight": "600",
+        "closeLabel": "Cerrar",
+        "closeSize": [
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "name": "Modal: cierre con nombre «Cerrar» y área 32×32",
+      "pass": true,
+      "detail": {
+        "label": "Cerrar",
+        "size": [
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "name": "Modal: Escape lo cierra y devuelve la vista al calendario",
+      "pass": true
+    },
+    {
+      "name": "OAuth: error de parámetros en español",
+      "pass": true,
+      "detail": [
+        "Error de autorización",
+        "Faltan parámetros obligatorios (client_id, response_type)"
+      ]
+    },
+    {
+      "name": "Select compartido: radio 10, 42px y foco azul del tema",
+      "pass": true,
+      "detail": {
+        "radius": "10px",
+        "height": 42,
+        "fontSize": "14px",
+        "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(1, 66, 252) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "border": "rgb(1, 66, 252)",
+        "label": "Formato de fecha"
+      }
+    },
+    {
+      "name": "Desarrollador: placeholders de OAuth en español",
+      "pass": true,
+      "detail": [
+        "Mi aplicación",
+        "Describe qué hace tu aplicación",
+        "https://tuapp.com/callback"
+      ]
+    },
+    {
+      "name": "Desarrollador: copy del formulario en español",
+      "pass": true
+    },
+    {
+      "name": "Input compartido: etiqueta 13/600, radio 10 y foco azul del tema",
+      "pass": true,
+      "detail": {
+        "radius": "10px",
+        "height": 42,
+        "shadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(1, 66, 252) 0px 0px 0px 2px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "border": "rgb(1, 66, 252)",
+        "labelSize": "13px",
+        "labelWeight": "600",
+        "color": "rgb(1, 14, 87)"
+      }
+    },
+    {
+      "name": "Sin errores de consola en QA de Fase 4",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "static": {
+    "esKeys": 1549,
+    "enKeys": 1549,
+    "esOnly": 0,
+    "enOnly": 0,
+    "placeholderMismatches": []
+  },
+  "modal": {
+    "title": "Agregar canal",
+    "ariaModal": "true",
+    "radius": "20px",
+    "border": "rgb(226, 231, 240)",
+    "titleSize": "20px",
+    "titleWeight": "600",
+    "closeLabel": "Cerrar",
+    "closeSize": [
+      32,
+      32
+    ]
+  },
+  "consoleErrors": [],
+  "failures": []
+}

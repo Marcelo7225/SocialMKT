@@ -1,0 +1,1802 @@
+[
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 64,
+    "kind": "text",
+    "text": "Error Details"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 66,
+    "kind": "text",
+    "text": "Copy Debug Code"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 92,
+    "kind": "text",
+    "text": "Platform"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 96,
+    "kind": "text",
+    "text": "Created"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 100,
+    "kind": "text",
+    "text": "Organization"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 107,
+    "kind": "text",
+    "text": "Users"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 116,
+    "kind": "text",
+    "text": "Post ID"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 121,
+    "kind": "text",
+    "text": "message"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 128,
+    "kind": "text",
+    "text": "body"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 236,
+    "kind": "text",
+    "text": "You do not have access to this page."
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 246,
+    "kind": "text",
+    "text": "Errors"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 254,
+    "kind": "text",
+    "text": "Platform"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 263,
+    "kind": "text",
+    "text": "All platforms"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 273,
+    "kind": "text",
+    "text": "Email contains"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 281,
+    "kind": "placeholder",
+    "text": "user@example.com"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 284,
+    "kind": "text",
+    "text": "Apply"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 297,
+    "kind": "text",
+    "text": "Unknown Error first"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 301,
+    "kind": "text",
+    "text": "Per page"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 319,
+    "kind": "text",
+    "text": "Clear filters"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 326,
+    "kind": "text",
+    "text": "Failed to load errors."
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 328,
+    "kind": "text",
+    "text": "No errors found."
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 332,
+    "kind": "text",
+    "text": "Created"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 333,
+    "kind": "text",
+    "text": "Platform"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 334,
+    "kind": "text",
+    "text": "User / Org"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 335,
+    "kind": "text",
+    "text": "Message"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 336,
+    "kind": "text",
+    "text": "Actions"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 379,
+    "kind": "text",
+    "text": "View"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 381,
+    "kind": "text",
+    "text": "Copy"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 391,
+    "kind": "text",
+    "text": "Page"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 399,
+    "kind": "text",
+    "text": "Previous"
+  },
+  {
+    "file": "admin/admin-errors.component.tsx",
+    "line": 405,
+    "kind": "text",
+    "text": "Next"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 109,
+    "kind": "text",
+    "text": "Count"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 113,
+    "kind": "text",
+    "text": "No data for this timeframe."
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 148,
+    "kind": "text",
+    "text": "You do not have access to this page."
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 156,
+    "kind": "text",
+    "text": "Admin Stats"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 188,
+    "kind": "text",
+    "text": "From"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 212,
+    "kind": "text",
+    "text": "Apply"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 217,
+    "kind": "title",
+    "text": "Only count errors whose message matches \"message\":\"Unknown Error\" (affects the error stats only)"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 224,
+    "kind": "text",
+    "text": "Unknown errors only"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 231,
+    "kind": "text",
+    "text": "Failed to load stats."
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 237,
+    "kind": "label",
+    "text": "Total posts published"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 243,
+    "kind": "label",
+    "text": "Total connected accounts"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 256,
+    "kind": "label",
+    "text": "Unique channels - published (all platforms combined)"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 264,
+    "kind": "label",
+    "text": "Unique channels - scheduled (all platforms combined)"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 272,
+    "kind": "label",
+    "text": "Unique users - published (all platforms combined)"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 280,
+    "kind": "label",
+    "text": "Unique users - scheduled (all platforms combined)"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 288,
+    "kind": "label",
+    "text": "Unique users - active (all sources combined)"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 296,
+    "kind": "label",
+    "text": "Connected clients (all clients combined)"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 306,
+    "kind": "title",
+    "text": "Posts published per social"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 312,
+    "kind": "title",
+    "text": "Connected accounts per social"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 329,
+    "kind": "title",
+    "text": "Unique channels - published"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 337,
+    "kind": "title",
+    "text": "Unique channels - scheduled"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 345,
+    "kind": "title",
+    "text": "Unique users - published"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 353,
+    "kind": "title",
+    "text": "Unique users - scheduled"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 361,
+    "kind": "title",
+    "text": "Active users per source"
+  },
+  {
+    "file": "admin/admin-stats.component.tsx",
+    "line": 369,
+    "kind": "title",
+    "text": "Connected clients per name"
+  },
+  {
+    "file": "agents/agent.chat.tsx",
+    "line": 413,
+    "kind": "text",
+    "text": "Opening manually $"
+  },
+  {
+    "file": "auth/activate.tsx",
+    "line": 149,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "auth/forgot-return.tsx",
+    "line": 63,
+    "kind": "label",
+    "text": "New Password"
+  },
+  {
+    "file": "auth/forgot-return.tsx",
+    "line": 70,
+    "kind": "label",
+    "text": "Repeat Password"
+  },
+  {
+    "file": "auth/forgot.tsx",
+    "line": 51,
+    "kind": "label",
+    "text": "Email"
+  },
+  {
+    "file": "auth/login.tsx",
+    "line": 105,
+    "kind": "label",
+    "text": "Email"
+  },
+  {
+    "file": "auth/login.tsx",
+    "line": 112,
+    "kind": "label",
+    "text": "Password"
+  },
+  {
+    "file": "auth/login.tsx",
+    "line": 147,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "auth/providers/oauth.provider.tsx",
+    "line": 34,
+    "kind": "alt",
+    "text": "genericOauth"
+  },
+  {
+    "file": "auth/providers/oauth.provider.tsx",
+    "line": 41,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "auth/providers/placeholder/wallet.ui.provider.tsx",
+    "line": 26,
+    "kind": "text",
+    "text": "Wallet"
+  },
+  {
+    "file": "auth/register.tsx",
+    "line": 210,
+    "kind": "label",
+    "text": "Email"
+  },
+  {
+    "file": "auth/register.tsx",
+    "line": 217,
+    "kind": "label",
+    "text": "Password"
+  },
+  {
+    "file": "auth/register.tsx",
+    "line": 227,
+    "kind": "label",
+    "text": "Company"
+  },
+  {
+    "file": "auth/register.tsx",
+    "line": 240,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "auth/register.tsx",
+    "line": 248,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "auth/register.tsx",
+    "line": 249,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "auth/register.tsx",
+    "line": 257,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "auth/register.tsx",
+    "line": 271,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "auth/testimonial.component.tsx",
+    "line": 344,
+    "kind": "alt",
+    "text": "SocialMKT"
+  },
+  {
+    "file": "automations/automation.preview.tsx",
+    "line": 94,
+    "kind": "text",
+    "text": "jane.doe"
+  },
+  {
+    "file": "autopost/autopost.tsx",
+    "line": 295,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "autopost/autopost.tsx",
+    "line": 300,
+    "kind": "label",
+    "text": "URL"
+  },
+  {
+    "file": "autopost/autopost.tsx",
+    "line": 305,
+    "kind": "label",
+    "text": "Should we sync the current last post?"
+  },
+  {
+    "file": "autopost/autopost.tsx",
+    "line": 320,
+    "kind": "label",
+    "text": "Autogenerate content"
+  },
+  {
+    "file": "autopost/autopost.tsx",
+    "line": 355,
+    "kind": "label",
+    "text": "Generate Picture?"
+  },
+  {
+    "file": "autopost/autopost.tsx",
+    "line": 370,
+    "kind": "label",
+    "text": "Integrations"
+  },
+  {
+    "file": "billing/lifetime.deal.tsx",
+    "line": 177,
+    "kind": "label",
+    "text": "Code"
+  },
+  {
+    "file": "launches/add.provider.component.tsx",
+    "line": 153,
+    "kind": "label",
+    "text": "URL"
+  },
+  {
+    "file": "launches/ai.image.tsx",
+    "line": 190,
+    "kind": "text",
+    "text": "Image"
+  },
+  {
+    "file": "launches/ai.video.tsx",
+    "line": 254,
+    "kind": "text",
+    "text": "Video"
+  },
+  {
+    "file": "launches/bot.picture.tsx",
+    "line": 80,
+    "kind": "alt",
+    "text": "Bot Picture"
+  },
+  {
+    "file": "launches/connect.link.tsx",
+    "line": 157,
+    "kind": "alt",
+    "text": "SocialMKT"
+  },
+  {
+    "file": "launches/general.preview.component.tsx",
+    "line": 102,
+    "kind": "aria-label",
+    "text": "Verified account"
+  },
+  {
+    "file": "launches/generator/generator.tsx",
+    "line": 228,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "launches/helpers/date.picker.tsx",
+    "line": 262,
+    "kind": "label",
+    "text": "Pick time"
+  },
+  {
+    "file": "launches/helpers/linkedin.component.tsx",
+    "line": 163,
+    "kind": "label",
+    "text": "URL"
+  },
+  {
+    "file": "launches/helpers/linkedin.component.tsx",
+    "line": 166,
+    "kind": "placeholder",
+    "text": "https://www.linkedin.com/company/gitroom"
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 372,
+    "kind": "text",
+    "text": "Alt Text (for accessibility)"
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 378,
+    "kind": "placeholder",
+    "text": "Describe the image/video content..."
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 389,
+    "kind": "text",
+    "text": "Thumbnail:"
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 393,
+    "kind": "alt",
+    "text": "Current thumbnail"
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 406,
+    "kind": "text",
+    "text": "Select Frame"
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 436,
+    "kind": "text",
+    "text": "From Gallery"
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 447,
+    "kind": "text",
+    "text": "Clear"
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 475,
+    "kind": "text",
+    "text": "Back"
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 510,
+    "kind": "text",
+    "text": "Cancel"
+  },
+  {
+    "file": "launches/helpers/media.settings.component.tsx",
+    "line": 516,
+    "kind": "text",
+    "text": "Save Changes"
+  },
+  {
+    "file": "launches/internal.channels.tsx",
+    "line": 178,
+    "kind": "label",
+    "text": "Delay"
+  },
+  {
+    "file": "launches/launches.component.tsx",
+    "line": 765,
+    "kind": "alt",
+    "text": "No channels"
+  },
+  {
+    "file": "launches/launches.component.tsx",
+    "line": 793,
+    "kind": "text",
+    "text": "tier"
+  },
+  {
+    "file": "launches/polonto/polonto.picture.generation.tsx",
+    "line": 90,
+    "kind": "placeholder",
+    "text": "Type your image generation prompt here..."
+  },
+  {
+    "file": "launches/web3/providers/moltbook.provider.tsx",
+    "line": 108,
+    "kind": "placeholder",
+    "text": "MySocialMKTAgent"
+  },
+  {
+    "file": "launches/web3/providers/moltbook.provider.tsx",
+    "line": 116,
+    "kind": "placeholder",
+    "text": "Social media scheduler"
+  },
+  {
+    "file": "layout/impersonate.tsx",
+    "line": 899,
+    "kind": "label",
+    "text": "Email"
+  },
+  {
+    "file": "layout/impersonate.tsx",
+    "line": 903,
+    "kind": "label",
+    "text": "Role"
+  },
+  {
+    "file": "media/media.component.tsx",
+    "line": 393,
+    "kind": "alt",
+    "text": "media"
+  },
+  {
+    "file": "media/media.component.tsx",
+    "line": 690,
+    "kind": "alt",
+    "text": "media"
+  },
+  {
+    "file": "new-launch/dummy.code.component.tsx",
+    "line": 22,
+    "kind": "text",
+    "text": "Copy Code"
+  },
+  {
+    "file": "new-launch/mention.component.tsx",
+    "line": 85,
+    "kind": "text",
+    "text": "We don't have autocomplete for this social media"
+  },
+  {
+    "file": "new-launch/mention.component.tsx",
+    "line": 89,
+    "kind": "text",
+    "text": "Loading..."
+  },
+  {
+    "file": "new-launch/mention.component.tsx",
+    "line": 94,
+    "kind": "text",
+    "text": "No results found"
+  },
+  {
+    "file": "new-launch/mention.component.tsx",
+    "line": 115,
+    "kind": "text",
+    "text": "Loading..."
+  },
+  {
+    "file": "new-launch/providers/continue-provider/facebook/facebook.continue.tsx",
+    "line": 59,
+    "kind": "alt",
+    "text": "profile"
+  },
+  {
+    "file": "new-launch/providers/continue-provider/instagram/instagram.continue.tsx",
+    "line": 71,
+    "kind": "alt",
+    "text": "profile"
+  },
+  {
+    "file": "new-launch/providers/continue-provider/linkedin/linkedin.continue.tsx",
+    "line": 46,
+    "kind": "alt",
+    "text": "profile"
+  },
+  {
+    "file": "new-launch/providers/continue-provider/tumblr/tumblr.continue.tsx",
+    "line": 69,
+    "kind": "text",
+    "text": "followers"
+  },
+  {
+    "file": "new-launch/providers/continue-provider/tumblr/tumblr.continue.tsx",
+    "line": 72,
+    "kind": "text",
+    "text": "Primary"
+  },
+  {
+    "file": "new-launch/providers/continue-provider/youtube/youtube.continue.tsx",
+    "line": 70,
+    "kind": "text",
+    "text": "subscribers"
+  },
+  {
+    "file": "new-launch/providers/devto/devto.provider.tsx",
+    "line": 24,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/devto/devto.provider.tsx",
+    "line": 27,
+    "kind": "label",
+    "text": "Canonical Link"
+  },
+  {
+    "file": "new-launch/providers/devto/devto.provider.tsx",
+    "line": 31,
+    "kind": "label",
+    "text": "Cover picture"
+  },
+  {
+    "file": "new-launch/providers/devto/devto.provider.tsx",
+    "line": 40,
+    "kind": "label",
+    "text": "Tags (Maximum 4)"
+  },
+  {
+    "file": "new-launch/providers/devto/select.organization.tsx",
+    "line": 45,
+    "kind": "label",
+    "text": "Select organization"
+  },
+  {
+    "file": "new-launch/providers/discord/discord.channel.select.tsx",
+    "line": 45,
+    "kind": "label",
+    "text": "Select Channel"
+  },
+  {
+    "file": "new-launch/providers/dribbble/dribbble.teams.tsx",
+    "line": 48,
+    "kind": "label",
+    "text": "Select a team"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 134,
+    "kind": "alt",
+    "text": "social"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 194,
+    "kind": "text",
+    "text": "You & 12 other"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 197,
+    "kind": "text",
+    "text": "20 Comments"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 214,
+    "kind": "text",
+    "text": "Like"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 248,
+    "kind": "text",
+    "text": "Comments"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 263,
+    "kind": "text",
+    "text": "Share"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 269,
+    "kind": "text",
+    "text": "Most relevant"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 291,
+    "kind": "alt",
+    "text": "social"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 332,
+    "kind": "text",
+    "text": "Like"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.preview.tsx",
+    "line": 333,
+    "kind": "text",
+    "text": "Reply"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.provider.tsx",
+    "line": 56,
+    "kind": "label",
+    "text": "Post Type"
+  },
+  {
+    "file": "new-launch/providers/facebook/facebook.provider.tsx",
+    "line": 95,
+    "kind": "label",
+    "text": "Background (applies to text-only posts shorter than 130 characters)"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 72,
+    "kind": "label",
+    "text": "Post Type"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 85,
+    "kind": "label",
+    "text": "Call to Action"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 101,
+    "kind": "label",
+    "text": "Call to Action URL"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 102,
+    "kind": "placeholder",
+    "text": "https://example.com"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 109,
+    "kind": "text",
+    "text": "Event Details"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 111,
+    "kind": "label",
+    "text": "Event Title"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 112,
+    "kind": "placeholder",
+    "text": "Event name"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 117,
+    "kind": "label",
+    "text": "Start Date"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 121,
+    "kind": "label",
+    "text": "End Date"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 125,
+    "kind": "label",
+    "text": "Start Time (optional)"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 130,
+    "kind": "label",
+    "text": "End Time (optional)"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 140,
+    "kind": "text",
+    "text": "Offer Details"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 142,
+    "kind": "label",
+    "text": "Coupon Code (optional)"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 143,
+    "kind": "placeholder",
+    "text": "SAVE20"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 147,
+    "kind": "label",
+    "text": "Redeem Online URL (optional)"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 148,
+    "kind": "placeholder",
+    "text": "https://example.com/redeem"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 152,
+    "kind": "label",
+    "text": "Terms & Conditions (optional)"
+  },
+  {
+    "file": "new-launch/providers/gmb/gmb.provider.tsx",
+    "line": 153,
+    "kind": "placeholder",
+    "text": "Valid until..."
+  },
+  {
+    "file": "new-launch/providers/hashnode/hashnode.provider.tsx",
+    "line": 24,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/hashnode/hashnode.provider.tsx",
+    "line": 25,
+    "kind": "label",
+    "text": "Subtitle"
+  },
+  {
+    "file": "new-launch/providers/hashnode/hashnode.provider.tsx",
+    "line": 28,
+    "kind": "label",
+    "text": "Canonical Link"
+  },
+  {
+    "file": "new-launch/providers/hashnode/hashnode.provider.tsx",
+    "line": 32,
+    "kind": "label",
+    "text": "Cover picture"
+  },
+  {
+    "file": "new-launch/providers/hashnode/hashnode.provider.tsx",
+    "line": 40,
+    "kind": "label",
+    "text": "Tags"
+  },
+  {
+    "file": "new-launch/providers/hashnode/hashnode.publications.tsx",
+    "line": 45,
+    "kind": "label",
+    "text": "Select publication"
+  },
+  {
+    "file": "new-launch/providers/hashnode/hashnode.tags.tsx",
+    "line": 76,
+    "kind": "text",
+    "text": "&nbsp;"
+  },
+  {
+    "file": "new-launch/providers/instagram/instagram.collaborators.tsx",
+    "line": 52,
+    "kind": "label",
+    "text": "Post Type"
+  },
+  {
+    "file": "new-launch/providers/instagram/instagram.collaborators.tsx",
+    "line": 67,
+    "kind": "label",
+    "text": "Collaborators (max 3) - accounts can't be private"
+  },
+  {
+    "file": "new-launch/providers/instagram/instagram.collaborators.tsx",
+    "line": 98,
+    "kind": "label",
+    "text": "Graduation Strategy"
+  },
+  {
+    "file": "new-launch/providers/instagram/instagram.preview.tsx",
+    "line": 64,
+    "kind": "alt",
+    "text": "social"
+  },
+  {
+    "file": "new-launch/providers/instagram/instagram.preview.tsx",
+    "line": 186,
+    "kind": "alt",
+    "text": "social"
+  },
+  {
+    "file": "new-launch/providers/instagram/instagram.preview.tsx",
+    "line": 220,
+    "kind": "text",
+    "text": "8 Likes"
+  },
+  {
+    "file": "new-launch/providers/instagram/instagram.preview.tsx",
+    "line": 221,
+    "kind": "text",
+    "text": "Reply"
+  },
+  {
+    "file": "new-launch/providers/lemmy/subreddit.tsx",
+    "line": 109,
+    "kind": "label",
+    "text": "Community"
+  },
+  {
+    "file": "new-launch/providers/lemmy/subreddit.tsx",
+    "line": 116,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/lemmy/subreddit.tsx",
+    "line": 123,
+    "kind": "label",
+    "text": "URL"
+  },
+  {
+    "file": "new-launch/providers/lemmy/subreddit.tsx",
+    "line": 132,
+    "kind": "placeholder",
+    "text": "Community"
+  },
+  {
+    "file": "new-launch/providers/lemmy/subreddit.tsx",
+    "line": 134,
+    "kind": "label",
+    "text": "Search Community"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 297,
+    "kind": "alt",
+    "text": "social"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 304,
+    "kind": "text",
+    "text": "2,871 followers"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 352,
+    "kind": "text",
+    "text": "4 Comments"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 356,
+    "kind": "text",
+    "text": "8 Reposts"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 373,
+    "kind": "text",
+    "text": "Like"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 389,
+    "kind": "text",
+    "text": "Comments"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 415,
+    "kind": "text",
+    "text": "Repost"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 430,
+    "kind": "text",
+    "text": "Send"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 441,
+    "kind": "alt",
+    "text": "social"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 457,
+    "kind": "text",
+    "text": "Founder"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 468,
+    "kind": "text",
+    "text": "Like"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 508,
+    "kind": "text",
+    "text": "Reply"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.preview.tsx",
+    "line": 510,
+    "kind": "text",
+    "text": "1 reply"
+  },
+  {
+    "file": "new-launch/providers/linkedin/linkedin.provider.tsx",
+    "line": 32,
+    "kind": "placeholder",
+    "text": "slides"
+  },
+  {
+    "file": "new-launch/providers/listmonk/listmonk.provider.tsx",
+    "line": 18,
+    "kind": "label",
+    "text": "Subject"
+  },
+  {
+    "file": "new-launch/providers/listmonk/listmonk.provider.tsx",
+    "line": 19,
+    "kind": "label",
+    "text": "Preview"
+  },
+  {
+    "file": "new-launch/providers/listmonk/select.list.tsx",
+    "line": 45,
+    "kind": "label",
+    "text": "Select List"
+  },
+  {
+    "file": "new-launch/providers/listmonk/select.templates.tsx",
+    "line": 45,
+    "kind": "label",
+    "text": "Select Template"
+  },
+  {
+    "file": "new-launch/providers/medium/medium.provider.tsx",
+    "line": 21,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/medium/medium.provider.tsx",
+    "line": 22,
+    "kind": "label",
+    "text": "Subtitle"
+  },
+  {
+    "file": "new-launch/providers/medium/medium.provider.tsx",
+    "line": 25,
+    "kind": "label",
+    "text": "Canonical Link"
+  },
+  {
+    "file": "new-launch/providers/medium/medium.provider.tsx",
+    "line": 32,
+    "kind": "label",
+    "text": "Topics"
+  },
+  {
+    "file": "new-launch/providers/medium/medium.publications.tsx",
+    "line": 46,
+    "kind": "label",
+    "text": "Select publication"
+  },
+  {
+    "file": "new-launch/providers/mewe/mewe.group.select.tsx",
+    "line": 50,
+    "kind": "label",
+    "text": "Select Group"
+  },
+  {
+    "file": "new-launch/providers/mewe/mewe.provider.tsx",
+    "line": 21,
+    "kind": "label",
+    "text": "Post To"
+  },
+  {
+    "file": "new-launch/providers/mewe/mewe.provider.tsx",
+    "line": 24,
+    "kind": "text",
+    "text": "My Timeline"
+  },
+  {
+    "file": "new-launch/providers/mewe/mewe.provider.tsx",
+    "line": 25,
+    "kind": "text",
+    "text": "Group"
+  },
+  {
+    "file": "new-launch/providers/moltbook/moltbook.provider.tsx",
+    "line": 21,
+    "kind": "placeholder",
+    "text": "general"
+  },
+  {
+    "file": "new-launch/providers/pinterest/pinterest.board.tsx",
+    "line": 49,
+    "kind": "label",
+    "text": "Select board"
+  },
+  {
+    "file": "new-launch/providers/pinterest/pinterest.preview.tsx",
+    "line": 143,
+    "kind": "text",
+    "text": "Save"
+  },
+  {
+    "file": "new-launch/providers/pinterest/pinterest.provider.tsx",
+    "line": 22,
+    "kind": "label",
+    "text": "Select Pin Color"
+  },
+  {
+    "file": "new-launch/providers/reddit/reddit.provider.tsx",
+    "line": 92,
+    "kind": "text",
+    "text": "Please add at least one Subreddit from the settings"
+  },
+  {
+    "file": "new-launch/providers/reddit/subreddit.tsx",
+    "line": 193,
+    "kind": "label",
+    "text": "Subreddit"
+  },
+  {
+    "file": "new-launch/providers/reddit/subreddit.tsx",
+    "line": 207,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/reddit/subreddit.tsx",
+    "line": 216,
+    "kind": "label",
+    "text": "Flair"
+  },
+  {
+    "file": "new-launch/providers/reddit/subreddit.tsx",
+    "line": 231,
+    "kind": "label",
+    "text": "URL"
+  },
+  {
+    "file": "new-launch/providers/reddit/subreddit.tsx",
+    "line": 241,
+    "kind": "placeholder",
+    "text": "/r/selfhosted"
+  },
+  {
+    "file": "new-launch/providers/reddit/subreddit.tsx",
+    "line": 243,
+    "kind": "label",
+    "text": "Search Subreddit"
+  },
+  {
+    "file": "new-launch/providers/skool/skool.group.select.tsx",
+    "line": 45,
+    "kind": "label",
+    "text": "Select Group"
+  },
+  {
+    "file": "new-launch/providers/skool/skool.label.select.tsx",
+    "line": 53,
+    "kind": "label",
+    "text": "Select Label"
+  },
+  {
+    "file": "new-launch/providers/skool/skool.provider.tsx",
+    "line": 24,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/slack/slack.channel.select.tsx",
+    "line": 45,
+    "kind": "label",
+    "text": "Select Channel"
+  },
+  {
+    "file": "new-launch/providers/tiktok/tiktok.preview.tsx",
+    "line": 91,
+    "kind": "alt",
+    "text": "social"
+  },
+  {
+    "file": "new-launch/providers/tiktok/tiktok.preview.tsx",
+    "line": 181,
+    "kind": "alt",
+    "text": "social"
+  },
+  {
+    "file": "new-launch/providers/tiktok/tiktok.provider.tsx",
+    "line": 135,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/tiktok/tiktok.provider.tsx",
+    "line": 172,
+    "kind": "text",
+    "text": "After posting you fill find a notification inside your Inbox about your post (not content studio)"
+  },
+  {
+    "file": "new-launch/providers/tumblr/tumblr.provider.tsx",
+    "line": 16,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/tumblr/tumblr.provider.tsx",
+    "line": 17,
+    "kind": "label",
+    "text": "Link URL"
+  },
+  {
+    "file": "new-launch/providers/tumblr/tumblr.provider.tsx",
+    "line": 18,
+    "kind": "label",
+    "text": "Source URL"
+  },
+  {
+    "file": "new-launch/providers/tumblr/tumblr.provider.tsx",
+    "line": 19,
+    "kind": "label",
+    "text": "Tags"
+  },
+  {
+    "file": "new-launch/providers/twitch/twitch.provider.tsx",
+    "line": 57,
+    "kind": "label",
+    "text": "Message Type"
+  },
+  {
+    "file": "new-launch/providers/twitch/twitch.provider.tsx",
+    "line": 70,
+    "kind": "label",
+    "text": "Announcement Color"
+  },
+  {
+    "file": "new-launch/providers/warpcast/subreddit.tsx",
+    "line": 109,
+    "kind": "label",
+    "text": "Channel"
+  },
+  {
+    "file": "new-launch/providers/warpcast/subreddit.tsx",
+    "line": 116,
+    "kind": "placeholder",
+    "text": "Channel"
+  },
+  {
+    "file": "new-launch/providers/warpcast/subreddit.tsx",
+    "line": 118,
+    "kind": "label",
+    "text": "Search Channel"
+  },
+  {
+    "file": "new-launch/providers/whop/whop.company.select.tsx",
+    "line": 46,
+    "kind": "label",
+    "text": "Select Company"
+  },
+  {
+    "file": "new-launch/providers/whop/whop.experience.select.tsx",
+    "line": 58,
+    "kind": "label",
+    "text": "Select Forum"
+  },
+  {
+    "file": "new-launch/providers/whop/whop.provider.tsx",
+    "line": 34,
+    "kind": "label",
+    "text": "Title (optional)"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.post.type.tsx",
+    "line": 45,
+    "kind": "label",
+    "text": "Select type"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.provider.tsx",
+    "line": 20,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.provider.tsx",
+    "line": 22,
+    "kind": "label",
+    "text": "Status"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.provider.tsx",
+    "line": 23,
+    "kind": "text",
+    "text": "Publish"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.provider.tsx",
+    "line": 24,
+    "kind": "text",
+    "text": "Draft"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.provider.tsx",
+    "line": 25,
+    "kind": "text",
+    "text": "Pending"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.provider.tsx",
+    "line": 26,
+    "kind": "text",
+    "text": "Private"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.provider.tsx",
+    "line": 29,
+    "kind": "label",
+    "text": "Categories"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.provider.tsx",
+    "line": 34,
+    "kind": "label",
+    "text": "WordPress Tags"
+  },
+  {
+    "file": "new-launch/providers/wordpress/wordpress.provider.tsx",
+    "line": 39,
+    "kind": "label",
+    "text": "Cover picture"
+  },
+  {
+    "file": "new-launch/providers/youtube/youtube.preview.tsx",
+    "line": 86,
+    "kind": "alt",
+    "text": "social"
+  },
+  {
+    "file": "new-launch/providers/youtube/youtube.preview.tsx",
+    "line": 92,
+    "kind": "text",
+    "text": "16.7M subscribers"
+  },
+  {
+    "file": "new-launch/providers/youtube/youtube.preview.tsx",
+    "line": 96,
+    "kind": "text",
+    "text": "Subscribe"
+  },
+  {
+    "file": "new-launch/providers/youtube/youtube.provider.tsx",
+    "line": 65,
+    "kind": "label",
+    "text": "Title"
+  },
+  {
+    "file": "new-launch/providers/youtube/youtube.provider.tsx",
+    "line": 86,
+    "kind": "label",
+    "text": "Privacy Status"
+  },
+  {
+    "file": "new-launch/providers/youtube/youtube.provider.tsx",
+    "line": 98,
+    "kind": "label",
+    "text": "Made for kids"
+  },
+  {
+    "file": "new-launch/providers/youtube/youtube.provider.tsx",
+    "line": 109,
+    "kind": "label",
+    "text": "Tags"
+  },
+  {
+    "file": "new-layout/layout.component.tsx",
+    "line": 149,
+    "kind": "aria-label",
+    "text": "Open menu"
+  },
+  {
+    "file": "new-layout/logo.tsx",
+    "line": 9,
+    "kind": "alt",
+    "text": "SocialMKT"
+  },
+  {
+    "file": "new-layout/sentry.feedback.component.tsx",
+    "line": 36,
+    "kind": "aria-label",
+    "text": "Feedback"
+  },
+  {
+    "file": "oauth/self.hosted.component.tsx",
+    "line": 119,
+    "kind": "label",
+    "text": "Instance URL"
+  },
+  {
+    "file": "oauth/self.hosted.component.tsx",
+    "line": 124,
+    "kind": "placeholder",
+    "text": "https://postiz.example.com"
+  },
+  {
+    "file": "oauth/self.hosted.component.tsx",
+    "line": 133,
+    "kind": "label",
+    "text": "API key"
+  },
+  {
+    "file": "oauth/self.hosted.component.tsx",
+    "line": 157,
+    "kind": "label",
+    "text": "Email"
+  },
+  {
+    "file": "oauth/self.hosted.component.tsx",
+    "line": 163,
+    "kind": "placeholder",
+    "text": "you@example.com"
+  },
+  {
+    "file": "onboarding/onboarding.modal.tsx",
+    "line": 734,
+    "kind": "title",
+    "text": "SocialMKT Tutorial"
+  },
+  {
+    "file": "public-api/mcp.client.icons.tsx",
+    "line": 432,
+    "kind": "alt",
+    "text": "NanoClaw"
+  },
+  {
+    "file": "sets/sets.tsx",
+    "line": 38,
+    "kind": "label",
+    "text": "Set Name"
+  },
+  {
+    "file": "sets/sets.tsx",
+    "line": 44,
+    "kind": "placeholder",
+    "text": "Enter a name for this set"
+  },
+  {
+    "file": "settings/github.component.tsx",
+    "line": 38,
+    "kind": "alt",
+    "text": "GitHub"
+  },
+  {
+    "file": "settings/github.component.tsx",
+    "line": 93,
+    "kind": "alt",
+    "text": "GitHub"
+  },
+  {
+    "file": "settings/github.component.tsx",
+    "line": 202,
+    "kind": "alt",
+    "text": "GitHub"
+  },
+  {
+    "file": "settings/signatures.component.tsx",
+    "line": 250,
+    "kind": "label",
+    "text": "Auto add signature?"
+  },
+  {
+    "file": "settings/teams.component.tsx",
+    "line": 99,
+    "kind": "label",
+    "text": "Email"
+  },
+  {
+    "file": "settings/teams.component.tsx",
+    "line": 104,
+    "kind": "label",
+    "text": "Role"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 162,
+    "kind": "text",
+    "text": "Grab a coffee and relax, this may take a while..."
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 164,
+    "kind": "text",
+    "text": "You can also track the progress directly in HeyGen Dashboard."
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 166,
+    "kind": "text",
+    "text": "DO NOT CLOSE THIS WINDOW!"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 177,
+    "kind": "label",
+    "text": "Aspect Ratio"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 178,
+    "kind": "text",
+    "text": "--SELECT--"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 186,
+    "kind": "label",
+    "text": "Generate Captions"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 187,
+    "kind": "text",
+    "text": "--SELECT--"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 195,
+    "kind": "text",
+    "text": "Voice to generate"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 198,
+    "kind": "text",
+    "text": "Generate Voice From My Post Text"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 204,
+    "kind": "text",
+    "text": "Select Avatar"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 229,
+    "kind": "text",
+    "text": "Select Voice"
+  },
+  {
+    "file": "third-parties/providers/heygen.provider.tsx",
+    "line": 240,
+    "kind": "text",
+    "text": "Generate Video"
+  },
+  {
+    "file": "third-parties/third-party.list.component.tsx",
+    "line": 84,
+    "kind": "label",
+    "text": "API Key"
+  },
+  {
+    "file": "ui/logo-text.component.tsx",
+    "line": 20,
+    "kind": "alt",
+    "text": "SocialMKT"
+  },
+  {
+    "file": "ui/logo-text.component.tsx",
+    "line": 32,
+    "kind": "alt",
+    "text": "SocialMKT"
+  },
+  {
+    "file": "ui/logo-text.component.tsx",
+    "line": 44,
+    "kind": "alt",
+    "text": "SocialMKT"
+  },
+  {
+    "file": "ui/logo-text.component.tsx",
+    "line": 51,
+    "kind": "alt",
+    "text": "SocialMKT"
+  },
+  {
+    "file": "videos/providers/image-text-slides.provider.tsx",
+    "line": 100,
+    "kind": "text",
+    "text": "Loading voices..."
+  },
+  {
+    "file": "videos/providers/image-text-slides.provider.tsx",
+    "line": 108,
+    "kind": "text",
+    "text": "Select a Voice"
+  },
+  {
+    "file": "videos/providers/image-text-slides.provider.tsx",
+    "line": 171,
+    "kind": "label",
+    "text": "Prompt"
+  },
+  {
+    "file": "videos/providers/seedance.provider.tsx",
+    "line": 28,
+    "kind": "label",
+    "text": "Prompt"
+  },
+  {
+    "file": "videos/providers/seedance.provider.tsx",
+    "line": 37,
+    "kind": "text",
+    "text": "Images (max 3)"
+  },
+  {
+    "file": "videos/providers/seedance.provider.tsx",
+    "line": 44,
+    "kind": "label",
+    "text": "Media"
+  },
+  {
+    "file": "webhooks/webhooks.tsx",
+    "line": 250,
+    "kind": "label",
+    "text": "Name"
+  },
+  {
+    "file": "webhooks/webhooks.tsx",
+    "line": 255,
+    "kind": "label",
+    "text": "URL"
+  },
+  {
+    "file": "webhooks/webhooks.tsx",
+    "line": 262,
+    "kind": "label",
+    "text": "Integrations"
+  }
+]

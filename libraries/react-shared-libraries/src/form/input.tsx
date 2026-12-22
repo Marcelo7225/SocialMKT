@@ -52,7 +52,7 @@ export const Input: FC<
   return (
     <div className="flex flex-col gap-[6px]">
       {!!label && (
-        <div className={`text-[14px]`}>
+        <div className="text-[13px] font-[600] leading-[1.4]">
           <TranslatedLabel
             label={label}
             translationKey={translationKey}
@@ -62,14 +62,14 @@ export const Input: FC<
       )}
       <div
         className={clsx(
-          'bg-newBgColorInner h-[42px] border-newTableBorder border rounded-[8px] text-textColor placeholder-textColor flex items-center justify-center',
+          'flex h-[42px] items-center justify-center rounded-[10px] border border-newTableBorder bg-newBgColorInner text-newTextColor transition-colors focus-within:border-newTableTextFocused focus-within:ring-2 focus-within:ring-newTableTextFocused',
           className
         )}
       >
         {icon && <div className="ps-[16px]">{icon}</div>}
         <input
           className={clsx(
-            'h-full bg-transparent outline-none flex-1 text-[14px] text-textColor',
+            'h-full flex-1 bg-transparent text-[14px] text-newTextColor outline-none placeholder:text-newTableText',
             icon ? 'pl-[8px] pe-[16px]' : 'px-[16px]'
           )}
           {...(disableForm ? {} : form.register(props.name))}

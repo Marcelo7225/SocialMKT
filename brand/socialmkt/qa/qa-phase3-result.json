@@ -4,8 +4,8 @@
       "name": "Traducciones: es y en tienen las mismas claves",
       "pass": true,
       "detail": {
-        "esKeys": 1482,
-        "enKeys": 1482,
+        "esKeys": 1549,
+        "enKeys": 1549,
         "esOnly": 0,
         "enOnly": 0,
         "placeholderMismatches": []
@@ -112,8 +112,8 @@
     }
   ],
   "static": {
-    "esKeys": 1482,
-    "enKeys": 1482,
+    "esKeys": 1549,
+    "enKeys": 1549,
     "esOnly": 0,
     "enOnly": 0,
     "placeholderMismatches": []
@@ -161,7 +161,8 @@
     "Copiar",
     "Rotar clave",
     "Abrir asistente",
-    "CLI y habilidades de IA"
+    "CLI y habilidades de IA",
+    "Usa la CLI de SocialMKT para automatizar publicaciones desde tu terminal, o instala la habilidad para que tu agente de IA programe publicaciones por ti."
   ],
   "consoleErrors": [],
   "failures": []

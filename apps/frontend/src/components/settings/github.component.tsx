@@ -108,7 +108,7 @@ const ConnectComponent: FC<{
           onChange={(e) => setUrl(e.target.value)}
           name="github"
           label=""
-          placeholder="Full GitHub URL"
+          placeholder={t('github_full_url_placeholder', 'Full GitHub URL')}
         />
         <Button
           className="h-[44px] mt-[7px]"

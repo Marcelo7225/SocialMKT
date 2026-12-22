@@ -3,6 +3,7 @@
 import { FC, FormEvent, useCallback, useState } from 'react';
 import { useFetch } from '@gitroom/helpers/utils/custom.fetch';
 import { Input } from '@gitroom/react/form/input';
+import { useT } from '@gitroom/react/translation/get.transation.service.client';
 
 // Where the consent screen may send the browser after the server answers:
 // the client's callback, a web or app (cursor://) address, never a scheme the
@@ -39,6 +40,7 @@ export const OAuthSelfHosted: FC<{
   onBack: () => void;
 }> = ({ appName, askEmail, params, onBack }) => {
   const fetch = useFetch();
+  const t = useT();
   const [instanceUrl, setInstanceUrl] = useState('');
   const [apiKey, setApiKey] = useState('');
   const [email, setEmail] = useState('');
@@ -80,16 +82,16 @@ export const OAuthSelfHosted: FC<{
 
         setError(
           response.status === 429
-            ? 'Too many attempts, try again later'
+            ? t('oauth_too_many_attempts', 'Too many attempts, try again later')
             : (Array.isArray(data.message) ? data.message[0] : data.message) ||
-                'Could not connect to your instance'
+                t('oauth_connection_failed', 'Could not connect to your instance')
         );
       } catch {
-        setError('Could not connect to your instance');
+        setError(t('oauth_connection_failed', 'Could not connect to your instance'));
       }
       setSubmitting(false);
     },
-    [params, instanceUrl, apiKey, email, askEmail]
+    [params, instanceUrl, apiKey, email, askEmail, t]
   );
 
   return (
@@ -98,10 +100,15 @@ export const OAuthSelfHosted: FC<{
       className="border-t border-[#2A2929] pt-[16px] flex flex-col gap-[16px]"
     >
       <div className="flex flex-col gap-[4px]">
-        <div className="text-[16px] font-semibold">Use self-hosted</div>
+        <div className="text-[16px] font-semibold">
+          {t('oauth_use_self_hosted', 'Use self-hosted')}
+        </div>
         <div className="text-[14px] text-gray-400">
-          {appName} will work with your own SocialMKT instance. SocialMKT Cloud
-          relays its requests, and your API key is stored encrypted.
+          {t(
+            'oauth_self_hosted_description',
+            '{{appName}} will work with your own SocialMKT instance. SocialMKT Cloud relays its requests, and your API key is stored encrypted.',
+            { appName }
+          )}
         </div>
       </div>
 
@@ -128,13 +135,18 @@ export const OAuthSelfHosted: FC<{
           removeError={true}
           value={apiKey}
           onChange={(e) => setApiKey(e.target.value)}
-          placeholder="Settings > Agents / Dev on your instance"
+          placeholder={t(
+            'oauth_api_key_placeholder',
+            'Settings > Agents / Dev on your instance'
+          )}
           autoComplete="off"
           spellCheck={false}
         />
         <div className="text-[12px] text-gray-400">
-          You can also paste the MCP URL from Settings &gt; Agents (Developers or
-          Public API on older versions) in the Instance URL, it includes the key.
+          {t(
+            'oauth_self_hosted_mcp_hint',
+            'You can also paste the MCP URL from Settings > Agents (Developers or Public API on older versions) in the Instance URL, it includes the key.'
+          )}
         </div>
       </div>
 
@@ -152,7 +164,11 @@ export const OAuthSelfHosted: FC<{
             autoComplete="email"
           />
           <div className="text-[12px] text-gray-400">
-            {appName} uses it to identify your account.
+            {t(
+              'oauth_email_help',
+              '{{appName}} uses it to identify your account.',
+              { appName }
+            )}
           </div>
         </div>
       )}
@@ -167,7 +183,9 @@ export const OAuthSelfHosted: FC<{
           }
           className="flex-1 bg-[#0142FC] hover:bg-[#0135CC] disabled:opacity-50 text-white rounded-[8px] py-[10px] px-[16px] text-[14px] font-semibold transition-colors"
         >
-          {submitting ? 'Connecting...' : 'Connect'}
+          {submitting
+            ? t('oauth_connecting', 'Connecting...')
+            : t('oauth_connect', 'Connect')}
         </button>
         <button
           type="button"
@@ -175,12 +193,15 @@ export const OAuthSelfHosted: FC<{
           disabled={submitting}
           className="flex-1 bg-[#2A2929] hover:bg-[#3A3939] disabled:opacity-50 text-white rounded-[8px] py-[10px] px-[16px] text-[14px] font-semibold transition-colors"
         >
-          Back
+          {t('oauth_back', 'Back')}
         </button>
       </div>
 
       <div className="text-[12px] text-gray-400 text-center">
-        Your instance has to be reachable from the internet over https.
+        {t(
+          'oauth_https_note',
+          'Your instance has to be reachable from the internet over https.'
+        )}
       </div>
     </form>
   );

@@ -46,7 +46,7 @@ export const Select: FC<
   }, [form?.formState?.errors?.[props?.name!]?.message, error]);
   return (
     <div className={clsx('flex flex-col', label ? 'gap-[6px]' : '')}>
-      <div className={`text-[14px]`}>
+      <div className="text-[13px] font-[600] leading-[1.4]">
         <TranslatedLabel
           label={label}
           translationKey={translationKey}
@@ -57,7 +57,7 @@ export const Select: FC<
         ref={ref}
         {...(disableForm ? {} : form.register(props.name, extraForm))}
         className={clsx(
-          'h-[42px] bg-newBgColorInner px-[16px] outline-none border-newTableBorder border rounded-[8px] text-[14px]',
+          'h-[42px] rounded-[10px] border border-newTableBorder bg-newBgColorInner px-[16px] text-[14px] text-newTextColor outline-none transition-colors focus:border-newTableTextFocused focus:ring-2 focus:ring-newTableTextFocused',
           className
         )}
         {...rest}

@@ -21,6 +21,7 @@ export const Modal: FC<{
   onChange: (params: { id: string; path: string }) => void;
 }> = (props) => {
   const { type, onChange, close, setLoading } = props;
+  const t = useT();
   const fetch = useFetch();
   const setLocked = useLaunchStore((state) => state.setLocked);
   const form = useForm();
@@ -82,7 +83,7 @@ export const Modal: FC<{
         className="flex flex-col gap-[10px]"
       >
         {createPortal(
-          <>{data?.credits || 0} credits left</>,
+          <>{t('ai_video_credits_left', '{{credits}} credits left', { credits: data?.credits || 0 })}</>,
           document.querySelector('.top-title-content') ||
             document.createElement('div')
         )}
@@ -97,7 +98,7 @@ export const Modal: FC<{
                       onClick={() => setPosition('vertical')}
                       secondary={position === 'horizontal'}
                     >
-                      Vertical (Stories, Reels)
+                      {t('ai_video_vertical', 'Vertical (Stories, Reels)')}
                     </Button>
                   </div>
                   <div className="flex-1 flex mt-[10px] mobile:mt-0">
@@ -106,7 +107,7 @@ export const Modal: FC<{
                       onClick={() => setPosition('horizontal')}
                       secondary={position === 'vertical'}
                     >
-                      Horizontal (Normal Post)
+                      {t('ai_video_horizontal', 'Horizontal (Normal Post)')}
                     </Button>
                   </div>
                 </div>
@@ -115,7 +116,7 @@ export const Modal: FC<{
             </div>
             <div className="flex">
               <Button type="submit" className="flex-1">
-                Generate
+                {t('generate', 'Generate')}
               </Button>
             </div>
           </div>

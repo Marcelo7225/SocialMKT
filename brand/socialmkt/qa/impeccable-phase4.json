@@ -1,0 +1,13 @@
+[
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "C:\\Users\\MarceloOrtega\\Postiz\\SocialMKT\\apps\\frontend\\src\\components\\layout\\organization.selector.tsx",
+    "line": 58,
+    "snippet": "animate-bounce (Tailwind)",
+    "advisory": true
+  }
+]

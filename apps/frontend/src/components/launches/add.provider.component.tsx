@@ -25,16 +25,17 @@ const resolver = classValidatorResolver(ApiKeyDto);
 export const useAddProvider = (update?: () => void, invite?: boolean) => {
   const modal = useModals();
   const fetch = useFetch();
+  const t = useT();
   return useCallback(async () => {
     const data = await (await fetch('/integrations')).json();
     modal.openModal({
-      title: 'Add Channel',
+      title: t('add_channel', 'Add Channel'),
       withCloseButton: true,
       children: (
         <AddProviderComponent invite={!!invite} update={update} {...data} />
       ),
     });
-  }, []);
+  }, [t]);
 };
 export const AddProviderButton: FC<{
   update?: () => void;
@@ -449,11 +450,16 @@ const ChromeExtensionWarning: FC<{
           )}
         </li>
         <li>
-          We will store your cookies securely to facilitate the connection.
+          {t(
+            'extension_cookie_storage',
+            'We will store your cookies securely to facilitate the connection.'
+          )}
         </li>
         <li>
-          SocialMKT does not take responsibility for any issues arising or account
-          termination due to the use of this method.
+          {t(
+            'extension_responsibility_notice',
+            'SocialMKT does not take responsibility for any issues arising or account termination due to the use of this method.'
+          )}
         </li>
       </ul>
       <div className="flex gap-[10px] mt-[8px]">

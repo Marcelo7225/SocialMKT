@@ -9,6 +9,7 @@ import {
   OAuthSelfHosted,
 } from '@gitroom/frontend/components/oauth/self.hosted.component';
 import useSWR from 'swr';
+import { useT } from '@gitroom/react/translation/get.transation.service.client';
 
 const useCurrentUser = (logged: boolean) => {
   const fetch = useFetch();
@@ -27,6 +28,7 @@ const useOrganizations = (logged: boolean) => {
 };
 
 export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
+  const t = useT();
   const searchParams = useSearchParams();
   const fetch = useFetch();
   const [appInfo, setAppInfo] = useState<any>(null);
@@ -51,12 +53,17 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
 
   useEffect(() => {
     if (!clientId || !responseType) {
-      setError('Missing required parameters (client_id, response_type)');
+      setError(
+        t(
+          'oauth_missing_parameters',
+          'Missing required parameters (client_id, response_type)'
+        )
+      );
       setLoading(false);
       return;
     }
     if (responseType !== 'code') {
-      setError('Only response_type=code is supported');
+      setError(t('oauth_only_code_supported', 'Only response_type=code is supported'));
       setLoading(false);
       return;
     }
@@ -77,14 +84,16 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
       .then((r) => r.json())
       .then((data) => {
         if (data.statusCode && data.statusCode >= 400) {
-          setError(data.message || 'Invalid OAuth request');
+          setError(data.message || t('oauth_invalid_request', 'Invalid OAuth request'));
         } else {
           setAppInfo(data);
         }
         setLoading(false);
       })
       .catch(() => {
-        setError('Failed to validate OAuth request');
+        setError(
+          t('oauth_validate_failed', 'Failed to validate OAuth request')
+        );
         setLoading(false);
       });
   }, [
@@ -95,6 +104,7 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
     codeChallenge,
     codeChallengeMethod,
     resource,
+    t,
   ]);
 
   const handleAction = useCallback(
@@ -122,10 +132,14 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
         if (redirect) {
           window.location.href = redirect;
         } else {
-          setError(result.message || 'Failed to process authorization');
+          setError(
+            result.message || t('oauth_process_failed', 'Failed to process authorization')
+          );
         }
       } catch {
-        setError('Failed to process authorization');
+        setError(
+          t('oauth_process_failed', 'Failed to process authorization')
+        );
         setSubmitting(false);
       }
     },
@@ -136,6 +150,7 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
       codeChallenge,
       codeChallengeMethod,
       organization,
+      t,
     ]
   );
 
@@ -158,7 +173,7 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
             <Logo />
           </div>
           <div className="text-[16px] text-gray-400">
-            Please wait...
+            {t('oauth_please_wait', 'Please wait...')}
           </div>
           <div className="mt-[32px] flex justify-center">
             <div className="w-[48px] h-[48px] border-[3px] border-newTableTextFocused border-t-transparent rounded-full animate-spin" />
@@ -193,7 +208,7 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
             </svg>
           </div>
           <div className="text-[28px] font-semibold mb-[12px]">
-            Authorization Error
+            {t('oauth_authorization_error', 'Authorization Error')}
           </div>
           <div className="text-[16px] text-gray-400 max-w-[400px]">
             {error}
@@ -260,19 +275,21 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
             <>
               <div className="border-t border-[#2A2929] pt-[16px]">
                 <div className="text-[14px] text-gray-400 mb-[12px]">
-                  This application is requesting access to your SocialMKT
-                  account. It will be able to:
+                  {t(
+                    'oauth_access_request',
+                    'This application is requesting access to your SocialMKT account. It will be able to:'
+                  )}
                 </div>
                 <ul className="text-[14px] list-disc list-inside space-y-[4px]">
-                  <li>Access your integrations and channels</li>
-                  <li>Create and schedule posts on your behalf</li>
-                  <li>Read your post analytics</li>
+                  <li>{t('oauth_scope_integrations', 'Access your integrations and channels')}</li>
+                  <li>{t('oauth_scope_posts', 'Create and schedule posts on your behalf')}</li>
+                  <li>{t('oauth_scope_analytics', 'Read your post analytics')}</li>
                 </ul>
               </div>
 
               {logged && (
                 <div className="text-[14px] text-gray-400">
-                  Access will be granted to the organization{' '}
+                  {t('oauth_access_granted_to', 'Access will be granted to the organization')}{' '}
                   <span className="text-white font-semibold">
                     {organization?.name || '...'}
                   </span>
@@ -286,14 +303,14 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
                     disabled={submitting || !organization}
                     className="flex-1 bg-[#0142FC] hover:bg-[#0135CC] disabled:opacity-50 text-white rounded-[8px] py-[10px] px-[16px] text-[14px] font-semibold transition-colors"
                   >
-                    Authorize
+                    {t('oauth_authorize', 'Authorize')}
                   </button>
                   <button
                     onClick={() => handleAction('deny')}
                     disabled={submitting}
                     className="flex-1 bg-[#2A2929] hover:bg-[#3A3939] disabled:opacity-50 text-white rounded-[8px] py-[10px] px-[16px] text-[14px] font-semibold transition-colors"
                   >
-                    Deny
+                    {t('oauth_deny', 'Deny')}
                   </button>
                 </div>
               ) : (
@@ -301,7 +318,7 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
                   onClick={signIn}
                   className="bg-[#0142FC] hover:bg-[#0135CC] text-white rounded-[8px] py-[10px] px-[16px] text-[14px] font-semibold transition-colors"
                 >
-                  Sign in to SocialMKT
+                  {t('oauth_sign_in_to', 'Sign in to SocialMKT')}
                 </button>
               )}
 
@@ -311,7 +328,7 @@ export const OAuthAuthorize: FC<{ logged: boolean }> = ({ logged }) => {
                   disabled={submitting}
                   className="text-[14px] text-gray-400 hover:text-white disabled:opacity-50 transition-colors"
                 >
-                  Use self-hosted
+                  {t('oauth_use_self_hosted', 'Use self-hosted')}
                 </button>
               )}
             </>

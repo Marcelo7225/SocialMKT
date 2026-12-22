@@ -96,6 +96,7 @@ export const ApiModal: FC<{
 
 export const ThirdPartyListComponent: FC<{ reload: () => void }> = (props) => {
   const fetch = useFetch();
+  const t = useT();
   const modals = useModals();
   const { reload } = props;
 
@@ -115,7 +116,7 @@ export const ThirdPartyListComponent: FC<{ reload: () => void }> = (props) => {
   const addApiKey = useCallback(
     (title: string, identifier: string) => () => {
       modals.openModal({
-        title: `Add API key for ${title}`,
+        title: t('add_api_key_for', 'Add API key for {{title}}', { title }),
         withCloseButton: false,
         children: (
           <ApiModal identifier={identifier} title={title} update={reload} />
@@ -144,7 +145,7 @@ export const ThirdPartyListComponent: FC<{ reload: () => void }> = (props) => {
               : addApiKey(p.title, p.identifier)
           }
           key={p.identifier}
-          className="w-full h-full p-[20px] mobile:p-[14px] min-h-[100px] text-[14px] bg-newTableHeader hover:bg-newTableBorder rounded-[8px] transition-all text-textColor relative flex flex-col gap-[15px] cursor-pointer"
+          className="relative flex h-full min-h-[100px] w-full cursor-pointer flex-col gap-[15px] rounded-[12px] border border-newTableBorder bg-newTableHeader p-[20px] text-[14px] text-newTextColor transition-colors hover:border-newTableTextFocused hover:bg-boxHover mobile:p-[14px]"
         >
           <div>
             <img
@@ -152,10 +153,10 @@ export const ThirdPartyListComponent: FC<{ reload: () => void }> = (props) => {
               src={`/icons/third-party/${p.identifier}.png`}
             />
           </div>
-          <div className="whitespace-pre-wrap text-left text-lg">{p.title}</div>
-          <div className="whitespace-pre-wrap text-left">{p.description}</div>
+          <div className="whitespace-pre-wrap text-left text-[16px] font-[600] leading-[1.4]">{p.title}</div>
+          <div className="whitespace-pre-wrap text-left text-[13px] leading-[1.5] text-newTableText">{p.description}</div>
           <div className="w-full flex">
-            <Button className="w-full">Add</Button>
+            <Button className="w-full">{t('add', 'Add')}</Button>
           </div>
         </div>
       ))}
