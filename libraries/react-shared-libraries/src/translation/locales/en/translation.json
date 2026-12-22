@@ -1222,5 +1222,11 @@
   "select_or_upload_pictures_max_1gb": "Select or upload pictures (maximum 1 GB per upload).",
   "analytics_empty_title": "No analytics for this channel yet",
   "analytics_empty_description": "If you expected to see data, try reconnecting the channel.",
-  "agent_message_placeholder": "Type a message…"
+  "agent_message_placeholder": "Type a message…",
+  "page_subtitle_calendar": "Plan, schedule and review your content.",
+  "page_subtitle_agent": "Chat with your agent to create and schedule posts.",
+  "page_subtitle_analytics": "Check the performance of your channels.",
+  "page_subtitle_media": "Store and reuse your images and videos.",
+  "page_subtitle_settings": "Manage your account, team and integrations.",
+  "analytics_period": "Analytics period"
 }

@@ -1243,5 +1243,11 @@
   "upload_size_limit_exceeded": "Se superó el límite de tamaño. Máximo 1 GB por sesión de carga.",
   "search_media_by_name": "Buscar por nombre de archivo",
   "processing": "Procesando...",
-  "could_not_optimize_file": "No se pudo optimizar el archivo; se usará el original."
+  "could_not_optimize_file": "No se pudo optimizar el archivo; se usará el original.",
+  "page_subtitle_calendar": "Planifica, programa y revisa tu contenido.",
+  "page_subtitle_agent": "Conversa con tu agente para crear y programar publicaciones.",
+  "page_subtitle_analytics": "Consulta el rendimiento de tus canales.",
+  "page_subtitle_media": "Guarda y reutiliza tus imágenes y videos.",
+  "page_subtitle_settings": "Administra tu cuenta, tu equipo y tus integraciones.",
+  "analytics_period": "Periodo de analíticas"
 }

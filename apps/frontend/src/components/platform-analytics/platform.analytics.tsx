@@ -303,17 +303,22 @@ export const PlatformAnalytics = () => {
                   {dayjs().format('MMM D, YYYY')}
                 </div>
               </div>
-              <div className="flex p-[4px] border border-newTableBorder rounded-[8px] text-[14px] font-[500]">
+              <div
+                role="group"
+                aria-label={t('analytics_period', 'Analytics period')}
+                className="flex rounded-[10px] border border-newTableBorder bg-newTableHeader p-[3px] text-[13px] font-[500]"
+              >
                 {options.map((option) => (
                   <button
                     type="button"
                     key={option.key}
                     onClick={() => setKey(option.key)}
+                    aria-pressed={keys === option.key}
                     className={clsx(
-                      'pt-[6px] pb-[5px] px-[12px] min-w-[80px] text-center rounded-[6px] mobile:flex-1 mobile:min-w-0',
+                      'min-w-[80px] rounded-[7px] px-[12px] py-[6px] text-center transition-colors mobile:min-w-0 mobile:flex-1',
                       keys === option.key
-                        ? 'text-textItemFocused bg-boxFocused'
-                        : 'text-textItemBlur'
+                        ? 'bg-boxFocused font-[600] text-textItemFocused'
+                        : 'text-textItemBlur hover:bg-boxHover hover:text-newTextColor'
                     )}
                   >
                     {option.value}

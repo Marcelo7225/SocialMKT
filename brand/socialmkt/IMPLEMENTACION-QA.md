@@ -127,6 +127,21 @@ Regresión: QA funcional **32/32**, QA del muro **23/23**, sin errores de consol
 
 Capturas: [Calendario claro](capturas/18-fase1-calendario-claro.png), [Calendario oscuro](capturas/19-fase1-calendario-oscuro.png), [Analíticas claro](capturas/20-fase1-analiticas-claro.png), [Analíticas oscuro](capturas/21-fase1-analiticas-oscuro.png), [Ajustes claro](capturas/22-fase1-ajustes-claro.png), [Ajustes oscuro](capturas/23-fase1-ajustes-oscuro.png), [Agent claro](capturas/24-fase1-agent-claro.png), [Agent oscuro](capturas/25-fase1-agent-oscuro.png), [Medios claro](capturas/26-fase1-medios-claro.png), [Medios oscuro](capturas/27-fase1-medios-oscuro.png).
 
+### Fase 2 — cabeceras con propósito y controles — 27/27 PASS
+
+**Fecha:** 2026-12-22. **Alcance:** las mismas cinco vistas interiores, en claro y oscuro, a 1280×1024. No se cambiaron rutas, datos, acciones ni lógica.
+
+Evidencia cruda en `qa-phase2-result.json` (script local `demo-local/qa/qa-phase2.mjs`):
+
+- **Cabecera con propósito:** debajo del título se añade una línea de 13 px/400. Calendario: «Planifica, programa y revisa tu contenido». Agent: «Conversa con tu agente para crear y programar publicaciones». Analíticas: «Consulta el rendimiento de tus canales». Medios: «Guarda y reutiliza tus imágenes y videos». Configuración: «Administra tu cuenta, tu equipo y tus integraciones». La cabecera conserva 80 px, el título sigue en 24/600 y no hay desbordes.
+- **CTA principal:** en Calendario la única CTA azul visible es «Crear publicación»; en Agent, «Iniciar un nuevo chat»; en Analíticas, «Reconectar canal»; en Medios, «Subir». Configuración no lleva CTA porque guarda automáticamente. El hover primario quedó unificado en `--smk-blue-hover` (`#0135CC`) y se midió en `rgb(1, 53, 204)`.
+- **Selector de periodo de Analíticas:** es un grupo con nombre accesible («Periodo de analíticas»), botones con `aria-pressed`, contenedor de radio 10, texto 13 px, activo 600 e inactivo 500. Cambiar de 7 a 30 días actualiza el estado de selección. Al pasar el puntero por la opción activa se conserva su fondo y texto (`rgb(230, 237, 255)` / `rgb(1, 14, 87)`), sin perder el indicador.
+- **Límite de esta pasada:** no se renombraron ni se rediseñaron los formularios compartidos, listados/tablas, avisos o modales generales. El rediseño de esos patrones y las 226 claves sin español de flujos avanzados siguen pendientes.
+
+Regresión: Fase 1 **23/23**, QA funcional **32/32** y QA del muro **23/23**. TypeScript y build Next.js correctos. En una primera corrida funcional inmediatamente posterior al reinicio apareció un 502 transitorio de `/api/copilot/chat`; el backend tenía el mismo PID y 0 reinicios, y la corrida repetida con el backend caliente terminó con **0 errores de consola**. El detector de Impeccable volvió a mostrar solo los 2 warnings preexistentes de fuentes de respaldo.
+
+Capturas: [Calendario claro](capturas/28-fase2-calendario-claro.png), [Calendario oscuro](capturas/29-fase2-calendario-oscuro.png), [Analíticas claro](capturas/30-fase2-analiticas-claro.png), [Analíticas oscuro](capturas/31-fase2-analiticas-oscuro.png), [Ajustes claro](capturas/32-fase2-ajustes-claro.png), [Ajustes oscuro](capturas/33-fase2-ajustes-oscuro.png), [Agent claro](capturas/34-fase2-agent-claro.png), [Agent oscuro](capturas/35-fase2-agent-oscuro.png), [Medios claro](capturas/36-fase2-medios-claro.png), [Medios oscuro](capturas/37-fase2-medios-oscuro.png).
+
 ## Contraste medido
 
 **Método:** luminancia relativa sRGB y fórmula WCAG 2.1. Umbral 4.5:1 para texto normal y 3:1 para indicadores de foco no textuales. Se usaron valores computados reales de la app (`qa-result.json`), no solo la paleta. **30 pares, 0 fallas.** El detalle está en `contraste.json` y `contraste-tabla.md`.
@@ -178,5 +193,5 @@ Dos notas de uso:
 5. **Alcance de QA.** QA local con el build de producción en el contenedor demo. No se desplegó a un entorno público ni se probaron navegadores distintos de Chromium. Las pantallas fuera del piloto no tienen QA visual de este cambio.
 6. **Backend/orquestador no recompilados en el demo.** Las cadenas fuente ya usan SocialMKT, pero `pnpm run build:backend` falla con 3 errores TypeScript en líneas que este cambio no tocó (`ioRedis.get` en `no.auth.integrations.controller.ts` y `getAutoLinkPreview`/`updateAutoLinkPreview` en `organization.service.ts`). Se restauró el `dist` original del backend desde la imagen para mantener el demo operativo; los correos/mensajes del backend aún no reflejan el renombre hasta resolver esos errores ajenos al nombre.
 7. **Pausa sin botón.** Por decisión expresa del cliente se retiró el botón pausa/play: la marquesina se pausa con hover y con `prefers-reduced-motion`. No hay un control persistente activable por teclado; si se requiere cumplimiento estricto de WCAG 2.2.2, conviene reponer un control de pausa visible.
-8. **Fase 2 no iniciada.** Los patrones de Senda Funel para cabeceras con propósito, CTA única, tabs/filtros, formularios y listados se quedan para después de revisar esta primera entrega. En esta pasada solo se hicieron los puntos 1–6.
-9. **QA de Fase 1.** Se hicieron 23 comprobaciones automatizadas sobre las cinco vistas interiores en claro/oscuro a 1280×1024. No se probaron móvil, zoom ni todos los flujos avanzados en esta pasada.
+8. **Fase 2 — alcance ejecutado y límite.** Se añadieron los subtítulos de propósito en la cabecera, se auditó la CTA principal de cada vista y se afinó el selector de periodo de Analíticas. No se rehicieron formularios compartidos, listados/tablas, avisos ni modales generales: los campos compartidos se usan también en login y no se tocaron para no afectar el acceso aprobado.
+9. **QA de Fase 1 y Fase 2.** Se hicieron 23 y 26 comprobaciones automatizadas respectivamente sobre las cinco vistas interiores en claro/oscuro a 1280×1024. No se probaron móvil, zoom ni todos los flujos avanzados en estas pasadas.

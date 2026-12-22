@@ -1,0 +1,368 @@
+{
+  "checks": [
+    {
+      "name": "Calendario: subtítulo de propósito visible",
+      "pass": true,
+      "detail": {
+        "h1": "Calendario",
+        "sub": "Planifica, programa y revisa tu contenido."
+      }
+    },
+    {
+      "name": "Calendario: subtítulo 13px/400 sin truncar",
+      "pass": true,
+      "detail": {
+        "size": "13px",
+        "weight": "400",
+        "truncated": false
+      }
+    },
+    {
+      "name": "Calendario: cabecera conserva 80px y sin overflow",
+      "pass": true,
+      "detail": {
+        "header": 80,
+        "overflowX": false
+      }
+    },
+    {
+      "name": "Calendario: una sola CTA primaria visible",
+      "pass": true,
+      "detail": [
+        {
+          "text": "Crear publicación",
+          "tag": "BUTTON"
+        }
+      ]
+    },
+    {
+      "name": "Agent: subtítulo de propósito visible",
+      "pass": true,
+      "detail": {
+        "h1": "Agent",
+        "sub": "Conversa con tu agente para crear y programar publicaciones."
+      }
+    },
+    {
+      "name": "Agent: subtítulo 13px/400 sin truncar",
+      "pass": true,
+      "detail": {
+        "size": "13px",
+        "weight": "400",
+        "truncated": false
+      }
+    },
+    {
+      "name": "Agent: cabecera conserva 80px y sin overflow",
+      "pass": true,
+      "detail": {
+        "header": 80,
+        "overflowX": false
+      }
+    },
+    {
+      "name": "Agent: una sola CTA primaria visible",
+      "pass": true,
+      "detail": [
+        {
+          "text": "Iniciar un nuevo chat",
+          "tag": "A"
+        }
+      ]
+    },
+    {
+      "name": "Analíticas: subtítulo de propósito visible",
+      "pass": true,
+      "detail": {
+        "h1": "Analíticas",
+        "sub": "Consulta el rendimiento de tus canales."
+      }
+    },
+    {
+      "name": "Analíticas: subtítulo 13px/400 sin truncar",
+      "pass": true,
+      "detail": {
+        "size": "13px",
+        "weight": "400",
+        "truncated": false
+      }
+    },
+    {
+      "name": "Analíticas: cabecera conserva 80px y sin overflow",
+      "pass": true,
+      "detail": {
+        "header": 80,
+        "overflowX": false
+      }
+    },
+    {
+      "name": "Analíticas: una sola CTA primaria visible",
+      "pass": true,
+      "detail": [
+        {
+          "text": "Reconectar canal",
+          "tag": "BUTTON"
+        }
+      ]
+    },
+    {
+      "name": "Medios: subtítulo de propósito visible",
+      "pass": true,
+      "detail": {
+        "h1": "Medios",
+        "sub": "Guarda y reutiliza tus imágenes y videos."
+      }
+    },
+    {
+      "name": "Medios: subtítulo 13px/400 sin truncar",
+      "pass": true,
+      "detail": {
+        "size": "13px",
+        "weight": "400",
+        "truncated": false
+      }
+    },
+    {
+      "name": "Medios: cabecera conserva 80px y sin overflow",
+      "pass": true,
+      "detail": {
+        "header": 80,
+        "overflowX": false
+      }
+    },
+    {
+      "name": "Medios: una sola CTA primaria visible",
+      "pass": true,
+      "detail": [
+        {
+          "text": "Subir",
+          "tag": "BUTTON"
+        }
+      ]
+    },
+    {
+      "name": "Configuración: subtítulo de propósito visible",
+      "pass": true,
+      "detail": {
+        "h1": "Configuración",
+        "sub": "Administra tu cuenta, tu equipo y tus integraciones."
+      }
+    },
+    {
+      "name": "Configuración: subtítulo 13px/400 sin truncar",
+      "pass": true,
+      "detail": {
+        "size": "13px",
+        "weight": "400",
+        "truncated": false
+      }
+    },
+    {
+      "name": "Configuración: cabecera conserva 80px y sin overflow",
+      "pass": true,
+      "detail": {
+        "header": 80,
+        "overflowX": false
+      }
+    },
+    {
+      "name": "Configuración: sin CTA forzada (guardado automático)",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Analíticas: periodo es grupo accesible con estado pressed",
+      "pass": true,
+      "detail": {
+        "label": "Periodo de analíticas",
+        "count": 2,
+        "pressed": [
+          "true",
+          "false"
+        ],
+        "texts": [
+          "7 días",
+          "30 días"
+        ],
+        "radius": "10px",
+        "bg": "rgb(244, 246, 250)",
+        "weights": [
+          "600",
+          "500"
+        ]
+      }
+    },
+    {
+      "name": "Analíticas: periodo 13px, contenedor unificado",
+      "pass": true,
+      "detail": {
+        "label": "Periodo de analíticas",
+        "count": 2,
+        "pressed": [
+          "true",
+          "false"
+        ],
+        "texts": [
+          "7 días",
+          "30 días"
+        ],
+        "radius": "10px",
+        "bg": "rgb(244, 246, 250)",
+        "weights": [
+          "600",
+          "500"
+        ]
+      }
+    },
+    {
+      "name": "Analíticas: el periodo activo conserva su indicador al hover",
+      "pass": true,
+      "detail": {
+        "before": {
+          "x": 1124,
+          "y": 136.25,
+          "bg": "rgb(230, 237, 255)",
+          "color": "rgb(1, 14, 87)",
+          "weight": "600"
+        },
+        "hover": {
+          "bg": "rgb(230, 237, 255)",
+          "color": "rgb(1, 14, 87)",
+          "weight": "600"
+        }
+      }
+    },
+    {
+      "name": "Analíticas: el selector cambia de periodo sin perder accesibilidad",
+      "pass": true,
+      "detail": [
+        "false",
+        "true"
+      ]
+    },
+    {
+      "name": "Calendario: CTA Crear publicación es el único botón azul visible",
+      "pass": true,
+      "detail": {
+        "x": 230,
+        "y": 229,
+        "bg": "rgb(1, 66, 252)"
+      }
+    },
+    {
+      "name": "Calendario: CTA tiene estado hover azul oscuro",
+      "pass": true,
+      "detail": "rgb(1, 53, 204)"
+    },
+    {
+      "name": "Sin errores de consola en las vistas de Fase 2",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "pages": [
+    {
+      "name": "Calendario",
+      "route": "/launches?startDate=2026-12-14&endDate=2026-12-20&display=week",
+      "h1": "Calendario",
+      "titleSize": "24px",
+      "titleWeight": "600",
+      "sub": "Planifica, programa y revisa tu contenido.",
+      "subSize": "13px",
+      "subWeight": "400",
+      "subColor": "rgb(75, 88, 124)",
+      "subTruncated": false,
+      "headerHeight": 80,
+      "primary": [
+        {
+          "text": "Crear publicación",
+          "tag": "BUTTON"
+        }
+      ],
+      "overflowX": false
+    },
+    {
+      "name": "Agent",
+      "route": "/agents/new",
+      "h1": "Agent",
+      "titleSize": "24px",
+      "titleWeight": "600",
+      "sub": "Conversa con tu agente para crear y programar publicaciones.",
+      "subSize": "13px",
+      "subWeight": "400",
+      "subColor": "rgb(75, 88, 124)",
+      "subTruncated": false,
+      "headerHeight": 80,
+      "primary": [
+        {
+          "text": "Iniciar un nuevo chat",
+          "tag": "A"
+        }
+      ],
+      "overflowX": false
+    },
+    {
+      "name": "Analíticas",
+      "route": "/analytics",
+      "h1": "Analíticas",
+      "titleSize": "24px",
+      "titleWeight": "600",
+      "sub": "Consulta el rendimiento de tus canales.",
+      "subSize": "13px",
+      "subWeight": "400",
+      "subColor": "rgb(75, 88, 124)",
+      "subTruncated": false,
+      "headerHeight": 80,
+      "primary": [
+        {
+          "text": "Reconectar canal",
+          "tag": "BUTTON"
+        }
+      ],
+      "overflowX": false
+    },
+    {
+      "name": "Medios",
+      "route": "/media",
+      "h1": "Medios",
+      "titleSize": "24px",
+      "titleWeight": "600",
+      "sub": "Guarda y reutiliza tus imágenes y videos.",
+      "subSize": "13px",
+      "subWeight": "400",
+      "subColor": "rgb(75, 88, 124)",
+      "subTruncated": false,
+      "headerHeight": 80,
+      "primary": [
+        {
+          "text": "Subir",
+          "tag": "BUTTON"
+        }
+      ],
+      "overflowX": false
+    },
+    {
+      "name": "Configuración",
+      "route": "/settings",
+      "h1": "Configuración",
+      "titleSize": "24px",
+      "titleWeight": "600",
+      "sub": "Administra tu cuenta, tu equipo y tus integraciones.",
+      "subSize": "13px",
+      "subWeight": "400",
+      "subColor": "rgb(75, 88, 124)",
+      "subTruncated": false,
+      "headerHeight": 80,
+      "primary": [],
+      "overflowX": false
+    }
+  ],
+  "analyticsPrimary": [
+    {
+      "text": "Reconectar canal",
+      "tag": "BUTTON"
+    }
+  ],
+  "consoleErrors": [],
+  "failures": []
+}
