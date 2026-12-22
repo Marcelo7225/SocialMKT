@@ -205,8 +205,9 @@ export const PlugItem: FC<{
           <div className="text-[20px] mb-[8px] flex-1">{plug.title}</div>
           {!!data && (
             <div onClick={(e) => e.stopPropagation()}>
-              <Slider
-                value={activated ? 'on' : 'off'}
+                <Slider
+                  label={plug.title}
+                  value={activated ? 'on' : 'off'}
                 onChange={changeActivated}
                 fill={true}
               />

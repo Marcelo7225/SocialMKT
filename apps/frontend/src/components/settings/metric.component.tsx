@@ -61,7 +61,14 @@ const MetricComponent = () => {
       <div className="text-[16px] font-[600] leading-[1.4]">
         {t('date_metrics', 'Date format')}
       </div>
-      <Select name="metric" disableForm={true} label="" onChange={changeMetric} value={currentMetric ? 'US' : 'GLOBAL'}>
+      <Select
+        name="metric"
+        disableForm={true}
+        label=""
+        aria-label={t('date_metrics', 'Date format')}
+        onChange={changeMetric}
+        value={currentMetric ? 'US' : 'GLOBAL'}
+      >
         {dateMetrics.map((metric) => (
           <option
             key={metric.value}
@@ -79,6 +86,7 @@ const MetricComponent = () => {
         name="timezone"
         disableForm={true}
         label=""
+        aria-label={t('timezone', 'Timezone')}
         onChange={changeTimezone}
         value={timezone}
       >

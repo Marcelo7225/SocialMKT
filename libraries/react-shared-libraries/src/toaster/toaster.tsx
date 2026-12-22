@@ -32,8 +32,10 @@ export const Toaster = () => {
   }
   return (
     <div
+      role="status"
+      aria-live="polite"
       className={clsx(
-        'animate-fadeDown rounded-[8px] gap-[18px] flex items-center overflow-hidden bg-customColor8 p-[16px] min-w-[319px] fixed start-[50%] text-white z-[900] top-[32px] -translate-x-[50%] h-[56px]',
+        'animate-fadeDown rounded-[12px] border border-newTableBorder bg-newBgColorInner gap-[12px] flex items-center overflow-hidden px-[16px] py-[12px] min-w-[319px] max-w-[calc(100vw-24px)] fixed start-[50%] text-newTextColor z-[900] top-[24px] -translate-x-[50%] min-h-[56px]',
         toasterType === 'success' ? 'shadow-greenToast' : 'shadow-yellowToast'
       )}
     >
@@ -66,7 +68,7 @@ export const Toaster = () => {
           </svg>
         )}
       </div>
-      <div className="flex-1 text-textColor">{toasterText}</div>
+      <div className="flex-1 text-newTextColor">{toasterText}</div>
       <svg
         xmlns="http://www.w3.org/2000/svg"
         width="60"

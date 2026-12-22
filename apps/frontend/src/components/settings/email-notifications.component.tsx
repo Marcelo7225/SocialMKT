@@ -133,6 +133,7 @@ const EmailNotificationsComponent = () => {
           </div>
         </div>
         <Slider
+          label={t('success_emails', 'Success Emails')}
           value={localSettings.sendSuccessEmails ? 'on' : 'off'}
           onChange={handleSuccessEmailsChange}
           fill={true}
@@ -151,6 +152,7 @@ const EmailNotificationsComponent = () => {
           </div>
         </div>
         <Slider
+          label={t('failure_emails', 'Failure Emails')}
           value={localSettings.sendFailureEmails ? 'on' : 'off'}
           onChange={handleFailureEmailsChange}
           fill={true}
@@ -169,6 +171,7 @@ const EmailNotificationsComponent = () => {
           </div>
         </div>
         <Slider
+          label={t('streak_emails', 'Streak Reminder Emails')}
           value={localSettings.sendStreakEmails ? 'on' : 'off'}
           onChange={handleStreakEmailsChange}
           fill={true}
@@ -187,6 +190,7 @@ const EmailNotificationsComponent = () => {
           </div>
         </div>
         <Slider
+          label={t('info_emails', 'Channel Status Emails')}
           value={localSettings.sendInfoEmails ? 'on' : 'off'}
           onChange={handleInfoEmailsChange}
           fill={true}
@@ -197,4 +201,3 @@ const EmailNotificationsComponent = () => {
 };
 
 export default EmailNotificationsComponent;
-

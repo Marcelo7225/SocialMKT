@@ -77,6 +77,7 @@ const AutoLinkPreviewComponent = () => {
           </div>
         </div>
         <Slider
+          label={t('auto_link_preview', 'Automatic link preview cards')}
           value={enabled ? 'on' : 'off'}
           onChange={handleChange}
           fill={true}

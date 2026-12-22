@@ -154,6 +154,7 @@ const Plug: FC<{
         <div className="flex-1">{plug.title}</div>
         <div>
           <Slider
+            label={plug.title}
             value={active ? 'on' : 'off'}
             onChange={(p) =>
               setValue(`plug--${plug.identifier}--active`, p === 'on')

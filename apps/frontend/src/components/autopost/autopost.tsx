@@ -105,8 +105,9 @@ export const Autopost: FC = () => {
                     </div>
                   </div>
                   <div>
-                    <Slider
-                      value={p.active ? 'on' : 'off'}
+                  <Slider
+                    label={p.title}
+                    value={p.active ? 'on' : 'off'}
                       onChange={changeActive(p)}
                       fill={true}
                     />

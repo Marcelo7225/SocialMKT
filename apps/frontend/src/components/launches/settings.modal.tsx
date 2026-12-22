@@ -18,6 +18,7 @@ export const Element: FC<{
       <div>{setting.title}</div>
       <div className="text-[14px]">{setting.description}</div>
       <Slider
+        label={setting.title}
         value={value === true ? 'on' : 'off'}
         onChange={() => {
           setValue(!value);

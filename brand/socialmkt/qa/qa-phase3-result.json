@@ -1,0 +1,168 @@
+{
+  "checks": [
+    {
+      "name": "Traducciones: es y en tienen las mismas claves",
+      "pass": true,
+      "detail": {
+        "esKeys": 1482,
+        "enKeys": 1482,
+        "esOnly": 0,
+        "enOnly": 0,
+        "placeholderMismatches": []
+      }
+    },
+    {
+      "name": "Traducciones: placeholders {{...}} coinciden entre es y en",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Traducciones nuevas: muestra en español",
+      "pass": true
+    },
+    {
+      "name": "Formularios: switches de Ajustes con nombre accesible",
+      "pass": true,
+      "detail": [
+        {
+          "label": "Publicaciones exitosas",
+          "checked": "true"
+        },
+        {
+          "label": "Publicaciones fallidas",
+          "checked": "true"
+        },
+        {
+          "label": "Recordatorio de racha",
+          "checked": "true"
+        },
+        {
+          "label": "Estado de los canales",
+          "checked": "true"
+        },
+        {
+          "label": "Tarjetas automáticas de vista previa de enlaces",
+          "checked": "false"
+        }
+      ]
+    },
+    {
+      "name": "Formularios: selects de Ajustes con nombre accesible",
+      "pass": true,
+      "detail": [
+        {
+          "name": "metric",
+          "label": "Formato de fecha"
+        },
+        {
+          "name": "timezone",
+          "label": "Zona horaria"
+        },
+        {
+          "name": "shortlink",
+          "label": "Preferencia de enlaces cortos"
+        }
+      ]
+    },
+    {
+      "name": "Avisos: toast visible, en español y como región status polite",
+      "pass": true,
+      "detail": {
+        "text": "Configuración actualizada",
+        "role": "status",
+        "live": "polite",
+        "bg": "rgb(254, 254, 254)",
+        "border": "rgb(226, 231, 240)",
+        "radius": "12px",
+        "color": "rgb(1, 14, 87)"
+      }
+    },
+    {
+      "name": "Ajustes: el switch de email restaura su estado original tras la prueba",
+      "pass": true,
+      "detail": {
+        "initialChecked": "true",
+        "restoredChecked": "true"
+      }
+    },
+    {
+      "name": "Flujo avanzado: pestaña Agentes / Dev usa las traducciones nuevas",
+      "pass": true,
+      "detail": [
+        "Calendario",
+        "Agent",
+        "Analíticas",
+        "Medios",
+        "Configuración",
+        "Configuración",
+        "Administra tu cuenta, tu equipo y tus integraciones.",
+        "Configuración global",
+        "Agentes / Dev",
+        "Equipos",
+        "Webhooks",
+        "Publicación automática",
+        "Conjuntos",
+        "Firmas"
+      ]
+    },
+    {
+      "name": "Sin errores de consola en la QA de Fase 3",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "static": {
+    "esKeys": 1482,
+    "enKeys": 1482,
+    "esOnly": 0,
+    "enOnly": 0,
+    "placeholderMismatches": []
+  },
+  "toast": {
+    "text": "Configuración actualizada",
+    "role": "status",
+    "live": "polite",
+    "bg": "rgb(254, 254, 254)",
+    "border": "rgb(226, 231, 240)",
+    "radius": "12px",
+    "color": "rgb(1, 14, 87)"
+  },
+  "toastScreenshot": "C:\\Users\\MarceloOrtega\\Postiz\\demo-local\\qa\\capturas\\fase3-toast-ajustes.png",
+  "agentsTabSample": [
+    "Calendario",
+    "Agent",
+    "Analíticas",
+    "Medios",
+    "Configuración",
+    "Configuración",
+    "Administra tu cuenta, tu equipo y tus integraciones.",
+    "Configuración global",
+    "Agentes / Dev",
+    "Equipos",
+    "Webhooks",
+    "Publicación automática",
+    "Conjuntos",
+    "Firmas",
+    "Integraciones",
+    "Enchufes",
+    "Apps",
+    "Cerrar sesión de SocialMKT",
+    "Agentes",
+    "Usa tu clave de API para automatizar tu propia cuenta.",
+    "Si estás creando un producto que programa publicaciones en nombre de otros usuarios de SocialMKT,",
+    "crea una aplicación OAuth en la",
+    "y recibirás un token con prefijo pos_ que funciona con la API, MCP y la CLI, igual que una clave de API.",
+    "Clave de API",
+    "Usa la API de SocialMKT para integrarla con tus herramientas.",
+    "Documentación",
+    "Nodo de N8N",
+    "ed8a7",
+    "Revelar",
+    "Copiar",
+    "Rotar clave",
+    "Abrir asistente",
+    "CLI y habilidades de IA"
+  ],
+  "consoleErrors": [],
+  "failures": []
+}
