@@ -4,8 +4,8 @@
       "name": "Traducciones: es y en tienen las mismas claves",
       "pass": true,
       "detail": {
-        "esKeys": 1549,
-        "enKeys": 1549,
+        "esKeys": 1554,
+        "enKeys": 1554,
         "esOnly": 0,
         "enOnly": 0,
         "placeholderMismatches": []
@@ -112,8 +112,8 @@
     }
   ],
   "static": {
-    "esKeys": 1549,
-    "enKeys": 1549,
+    "esKeys": 1554,
+    "enKeys": 1554,
     "esOnly": 0,
     "enOnly": 0,
     "placeholderMismatches": []

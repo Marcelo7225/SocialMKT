@@ -1,11 +1,11 @@
 {
   "checks": [
     {
-      "name": "i18n: es y en sincronizadas (1549 claves)",
+      "name": "i18n: es y en sincronizadas (1554 claves)",
       "pass": true,
       "detail": {
-        "esKeys": 1549,
-        "enKeys": 1549,
+        "esKeys": 1554,
+        "enKeys": 1554,
         "esOnly": 0,
         "enOnly": 0,
         "placeholderMismatches": []
@@ -60,6 +60,18 @@
           32
         ]
       }
+    },
+    {
+      "name": "Modal: tooltips de proveedores en español",
+      "pass": true,
+      "detail": [
+        "X",
+        "Instagram (Facebook Business)",
+        "Bluesky",
+        "Nostr",
+        "Whop",
+        ""
+      ]
     },
     {
       "name": "Modal: Escape lo cierra y devuelve la vista al calendario",
@@ -118,8 +130,8 @@
     }
   ],
   "static": {
-    "esKeys": 1549,
-    "enKeys": 1549,
+    "esKeys": 1554,
+    "enKeys": 1554,
     "esOnly": 0,
     "enOnly": 0,
     "placeholderMismatches": []
@@ -137,6 +149,7 @@
       32
     ]
   },
+  "tooltipX": "Se iniciará sesión en tu cuenta actual de X. Si quieres usar otra cuenta, cámbiala primero en X.",
   "consoleErrors": [],
   "failures": []
 }

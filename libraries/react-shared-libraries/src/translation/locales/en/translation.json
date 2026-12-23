@@ -1547,5 +1547,10 @@
   "developers": "Developers",
   "provider_not_found": "Provider \"{{provider}}\" not found",
   "provider_has_no_settings": "This provider has no configurable settings.",
-  "use": "Use"
+  "use": "Use",
+  "provider_tooltip_x": "You will be logged in into your current account, if you would like a different account, change it first on X",
+  "provider_tooltip_instagram": "Instagram must be business and connected to a Facebook page",
+  "provider_tooltip_bluesky": "We don’t currently support two-factor authentication. If it’s enabled on Bluesky, you’ll need to disable it.",
+  "provider_tooltip_nostr": "Make sure you private a HEX key of your Nostr private key, you can get it from websites like iris.to",
+  "provider_tooltip_whop": "Schedule posts to forums"
 }

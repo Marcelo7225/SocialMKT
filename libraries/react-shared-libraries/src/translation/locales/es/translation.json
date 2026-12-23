@@ -1547,5 +1547,10 @@
   "developers": "Desarrolladores",
   "provider_not_found": "Proveedor «{{provider}}» no encontrado",
   "provider_has_no_settings": "Este proveedor no tiene ajustes configurables.",
-  "use": "Usar"
+  "use": "Usar",
+  "provider_tooltip_x": "Se iniciará sesión en tu cuenta actual de X. Si quieres usar otra cuenta, cámbiala primero en X.",
+  "provider_tooltip_instagram": "Instagram debe ser una cuenta empresarial y estar vinculada a una página de Facebook.",
+  "provider_tooltip_bluesky": "Actualmente no admitimos la autenticación en dos pasos. Si la tienes activada en Bluesky, deberás desactivarla.",
+  "provider_tooltip_nostr": "Asegúrate de proporcionar una clave HEX de tu clave privada de Nostr; puedes obtenerla en sitios como iris.to.",
+  "provider_tooltip_whop": "Programa publicaciones en foros."
 }

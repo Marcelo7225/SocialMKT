@@ -747,7 +747,10 @@ export const AddProviderComponent: FC<{
                 {...(!!item.toolTip
                   ? {
                       'data-tooltip-id': 'tooltip',
-                      'data-tooltip-content': item.toolTip,
+                      'data-tooltip-content': t(
+                        `provider_tooltip_${item.identifier}`,
+                        item.toolTip
+                      ),
                     }
                   : {})}
                 className={clsx(
